@@ -20,7 +20,7 @@ final class Looted {
     /** Côté du carré noir ; le logo en occupe l'intérieur. */
     static final int BOX = 15;
 
-    record Spot(int x, int z, String name, String model, List<Map<String, Integer>> found) {}
+    record Spot(int x, int z, String name, String model, List<Map<String, Integer>> found, boolean spotted) {}
 
     private record Group(int x, int y, List<Spot> spots) {}
 
@@ -56,6 +56,8 @@ final class Looted {
         Group over = null;
         for (Group o : groups) {
             icon(g, o.spots.getFirst().model, BOX, o.x - BOX / 2, o.y - BOX / 2);
+            // Un lieu seulement repere est grise : on sait qu'il est la, pas ce qu'il contient.
+            if (o.spots.stream().allMatch(s -> s.spotted)) g.fill(o.x - BOX / 2, o.y - BOX / 2, o.x + BOX / 2 + 1, o.y + BOX / 2 + 1, 0xA0101014);
             if (o.spots.size() > 1) g.text(font, "" + o.spots.size(), o.x + BOX / 2 + 2 - font.width("" + o.spots.size()), o.y + 1, Ui.TEXT);
             if (Math.abs(mouseX - o.x) <= BOX / 2 && Math.abs(mouseY - o.y) <= BOX / 2) over = o;
         }
@@ -88,6 +90,11 @@ final class Looted {
             return out;
         }
         Spot s = l.getFirst();
+        if (s.spotted) {
+            out.add(Component.literal(Lang.t("Conteneur fouillable", "Searchable container")).withStyle(ChatFormatting.GOLD));
+            out.add(Component.literal(Lang.t("Repere, pas encore fouille", "Spotted, not searched yet")).withStyle(ChatFormatting.GRAY));
+            return out;
+        }
         int n = s.found.size();
         out.add(Component.literal(s.name).withStyle(ChatFormatting.GOLD));
         out.add(Component.literal(Lang.t("Fouillé " + n + " fois", "Searched " + n + (n > 1 ? " times" : " time"))).withStyle(ChatFormatting.GRAY));

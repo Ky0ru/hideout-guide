@@ -56,6 +56,8 @@ public final class Containers {
         public long dernier;
         /** Contenu à chaque fouille, une par raid. */
         public List<Map<String, Integer>> contenus = new ArrayList<>();
+        /** Repere en se baladant, pas encore ouvert : position connue, contenu inconnu. */
+        public boolean repere;
     }
 
     /** Part des fouilles où l'item était présent. */
@@ -213,6 +215,63 @@ public final class Containers {
     /** Écarte les pièces de personnages et les repères invisibles du serveur. */
     public static boolean furniture(String model) {
         return !model.isEmpty() && !model.startsWith("qore:") && !model.startsWith("minecraft:") && !model.contains("/");
+    }
+
+    /** Modeles de decor fouillables connus, en secours quand le pack de langue du serveur n'est pas charge. */
+    private static final java.util.Set<String> SEARCHABLE = java.util.Set.of(
+            "cash_register", "duffel_bag", "filing_cabinet", "floor_stash", "hoarder_nest", "kitchen_cupboard",
+            "locker_dented", "mailboxes_wall", "medical_cabinet", "nightstand", "pc_tower", "ration_crate",
+            "sideboard", "tool_box", "trash_bin", "uaz_van", "wall_unit", "weapon_crate");
+
+    /** Un decor est fouillable si le serveur l'annonce (cle de langue (searchable)), s'il est connu, ou si le joueur en a deja ouvert un. */
+    public static boolean searchable(String model) {
+        if (!model.startsWith("hideout:") || !furniture(model)) return false;
+        String base = model.substring("hideout:".length()).replaceAll("_[0-9]+$", "");
+        if (SEARCHABLE.contains(base)) return true;
+        String key = "qore.items." + base + "_loot.name";
+        if (Language.getInstance().has(key) && Language.getInstance().getOrDefault(key).matches(".*\\((searchable|fouillable)\\).*")) return true;
+        for (Box b : all()) if (!b.contenus.isEmpty() && !moving(b) && b.modele.equals(model)) return true;
+        return false;
+    }
+
+    private static int spotTick;
+
+    /** En se baladant, repertorie tout seul les conteneurs fouillables autour du joueur, sans les ouvrir. */
+    static void spot(Minecraft mc) {
+        if (mc.level == null || mc.player == null || GuideMap.atlas.current() == null) return;
+        if (spotTick++ % 20 != 0) return;
+        int map = GuideMap.atlas.current().id;
+        boolean added = false;
+        for (Entity e : mc.level.entitiesForRendering()) {
+            if (!(e instanceof Display.ItemDisplay) || e.position().distanceTo(mc.player.position()) > 48) continue;
+            String model = decorOf(e);
+            if (!searchable(model)) continue;
+            BlockPos at = e.blockPosition();
+            Box b = new Box();
+            b.carte = map;
+            b.x = at.getX();
+            b.y = at.getY();
+            b.z = at.getZ();
+            b.type = "decor";
+            b.modele = model;
+            b.repere = true;
+            b.dernier = System.currentTimeMillis();
+            if (noteSpot(b)) added = true;
+        }
+        if (added) save();
+    }
+
+    /** N'ajoute un repere que si rien de connu (fouille ou deja repere) n'occupe deja cette place. */
+    private static boolean noteSpot(Box b) {
+        for (Box old : all()) if (old.carte == b.carte && old.modele.equals(b.modele)
+                && Math.abs(old.x - b.x) <= 1 && Math.abs(old.y - b.y) <= 1 && Math.abs(old.z - b.z) <= 1) return false;
+        boxes.add(b);
+        return true;
+    }
+
+    /** Nombre de conteneurs repperes mais pas encore fouilles, chez le joueur. */
+    public static long spotted() {
+        return boxes.stream().filter(b -> b.repere && b.contenus.isEmpty() && !moving(b)).count();
     }
 
     /** Décor le plus proche : le serveur dessine ses meubles avec des items affichés. */
@@ -548,8 +607,9 @@ public final class Containers {
     static List<Looted.Spot> mine(int carte) {
         List<Looted.Spot> out = new ArrayList<>();
         for (Box b : boxes) {
-            if (b.carte != carte || b.contenus.isEmpty() || moving(b)) continue;
-            out.add(new Looted.Spot(b.x, b.z, label(b), b.modele, List.copyOf(b.contenus)));
+            if (b.carte != carte || moving(b)) continue;
+            if (!b.contenus.isEmpty()) out.add(new Looted.Spot(b.x, b.z, label(b), b.modele, List.copyOf(b.contenus), false));
+            else if (b.repere) out.add(new Looted.Spot(b.x, b.z, Lang.t("Repere", "Spotted"), b.modele, List.of(), true));
         }
         return out;
     }

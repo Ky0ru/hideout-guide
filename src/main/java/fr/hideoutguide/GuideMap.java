@@ -158,6 +158,7 @@ public final class GuideMap {
         }
         Exits.tick(mc);
         Containers.tick(mc);
+        Containers.spot(mc);
         Locks.tick(mc);
         if (ticks % 40 == 0 && atlas.identify()) LOG.info("Carte reconnue : {}", atlas.current().name);
         if (ticks % 1200 == 0) save();

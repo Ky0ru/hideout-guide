@@ -192,6 +192,9 @@ public class ApiTest {
         check(Containers.safe("Conteneur sécurisé") && !Containers.safe("Conteneur") && Containers.safe("ToiToiToi · Conteneur sécuri...") && !Containers.safe("ToiToiToi · Sac de soldat") && !Containers.safe("ConteneurConteneurToiToiConteneur"), "conteneur sécurisé reconnu");
         check(Bag.weight("Poids\uDB80\uDC4E1.5 kg") == 1.5 && Bag.weight("Weight: 250 g") == 0.25 && Bag.weight("Portée 90 m") == 0, "poids lu sur l'item");
         check(Containers.vehicle("hideout:moskvich_wreck") && Containers.vehicle("hideout:lada_wreck_red_slab") && Containers.vehicle("hideout:tractor_trailer") && !Containers.vehicle("hideout:tool_box") && !Containers.vehicle("hideout:cardboard_box"), "voitures reconnues, pas les petits meubles");
+        check(Containers.searchable("hideout:ration_crate") && Containers.searchable("hideout:weapon_crate_2") && Containers.searchable("hideout:tool_box")
+                && !Containers.searchable("hideout:cardboard_box") && !Containers.searchable("minecraft:chest") && !Containers.searchable("qore:outline_box") && !Containers.searchable("hideout:mob/body"),
+                "conteneurs fouillables reconnus par leur modele");
         check(Containers.car("hideout:moskvich_wreck_loot").equals("Épave de Moskvich") && Containers.car("hideout:volga_taxi_wreck").equals("Épave de taxi Volga"), "nom des épaves");
         check(fr.hideoutguide.Echo.useful("minecraft:block.stone.step", net.minecraft.sounds.SoundSource.PLAYERS) && !fr.hideoutguide.Echo.useful("hideout:amb.hub.canal.loop", net.minecraft.sounds.SoundSource.AMBIENT) && !fr.hideoutguide.Echo.useful("minecraft:block.pointed_dripstone.drip_water", net.minecraft.sounds.SoundSource.BLOCKS), "bruits utiles triés");
         fr.hideoutguide.Silhouette.load("{\"a\":{\"score\":1,\"parts\":{\"q:x\":[1,0,0,2,0,1,0,3,0,0,1,4]}},\"b\":{\"parts\":{\"q:x\":[1]}}}");

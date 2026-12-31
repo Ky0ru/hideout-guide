@@ -159,9 +159,9 @@ public class Scenario {
         return ChestMenu.sixRows(78, Minecraft.getInstance().player.getInventory(), c);
     }
     static void exits(String when) throws Exception {
-        var e = Class.forName("fr.hideoutguide.Exits"); var n = e.getDeclaredMethod("name", fr.hideoutguide.Atlas.Point.class); n.setAccessible(true); var o = e.getDeclaredMethod("mine", fr.hideoutguide.Atlas.Point.class); o.setAccessible(true); var r = e.getDeclaredMethod("radio"); r.setAccessible(true);
+        var e = Class.forName("fr.hideoutguide.Exits"); var n = e.getDeclaredMethod("name", fr.hideoutguide.Atlas.Point.class); n.setAccessible(true); var o = e.getDeclaredMethod("mine", fr.hideoutguide.Atlas.Point.class); o.setAccessible(true);
         StringBuilder s = new StringBuilder(); for (var p : atlas().visible()) if (p.exit()) s.append(p.x).append(',').append(p.z).append(' ').append(n.invoke(null, p)).append(' ').append(o.invoke(null, p)).append(" ; ");
-        System.out.println("HGTEST noms sorties " + when + "=" + s + " radio=" + r.invoke(null));
+        System.out.println("HGTEST noms sorties " + when + "=" + s);
     }
     static ItemStack model(ItemStack s, String id) { s.set(DataComponents.ITEM_MODEL, net.minecraft.resources.Identifier.parse(id)); return s; }
     public static void tick(Minecraft mc) {
@@ -245,7 +245,18 @@ public class Scenario {
             case 7000 -> { fr.hideoutguide.HideoutGuide.serverMessage("Ami_1 est prêt !");
                 for (String n : List.of("Ami_1", "Ennemi")) { var rp = new net.minecraft.client.player.RemotePlayer(mc.level, new com.mojang.authlib.GameProfile(java.util.UUID.nameUUIDFromBytes(n.getBytes()), n)); rp.setId(n.equals("Ennemi") ? 990001 : 990002); rp.setPos(mc.player.getX() + (n.equals("Ennemi") ? -12 : 12), mc.player.getY(), mc.player.getZ() + 8); mc.level.addEntity(rp); }
                 var hf = Class.forName("fr.hideoutguide.Allies").getDeclaredMethod("here", net.minecraft.client.Minecraft.class); hf.setAccessible(true); System.out.println("HGTEST allies=" + ((List<net.minecraft.world.entity.player.Player>) hf.invoke(null, mc)).stream().map(p -> p.getGameProfile().name()).toList());
-                step = 70001; wait = 20; }
+                step = 69990; wait = 20; }
+            case 69990 -> { var bx = fr.hideoutguide.Containers.class.getDeclaredField("boxes"); bx.setAccessible(true);
+                var box = new fr.hideoutguide.Containers.Box(); box.carte = atlas().current() == null ? 0 : atlas().current().id; box.x = mc.player.getBlockX() + 2; box.y = mc.player.getBlockY(); box.z = mc.player.getBlockZ() + 2; box.modele = "hideout:ration_crate"; box.type = "decor"; box.repere = true; box.dernier = System.currentTimeMillis();
+                ((List<fr.hideoutguide.Containers.Box>) bx.get(null)).add(box);
+                System.out.println("HGTEST reperes=" + fr.hideoutguide.Containers.spotted() + " searchable ration=" + fr.hideoutguide.Containers.searchable("hideout:ration_crate") + " carton=" + fr.hideoutguide.Containers.searchable("hideout:cardboard_box"));
+                var st = new fr.hideoutguide.StatsScreen(null); mc.gui.setScreen(st); step = 69991; wait = 15; }
+            case 69991 -> { Screenshot.grab(mc, false);
+                var m = fr.hideoutguide.Containers.class.getDeclaredMethod("mine", int.class); m.setAccessible(true); var spots = (List<?>) m.invoke(null, atlas().current() == null ? 0 : atlas().current().id);
+                boolean rep = spots.stream().anyMatch(s -> { try { var f = s.getClass().getDeclaredField("spotted"); f.setAccessible(true); return f.getBoolean(s); } catch (Exception e) { return false; } });
+                System.out.println("HGTEST mine spots=" + spots.size() + " dont repere=" + rep); if (!rep) System.out.println("HGTEST ERREUR repere absent de la carte");
+                if (!data().looted()) data().toggleLooted(); mc.gui.setScreen(new fr.hideoutguide.MapScreen()); step = 69992; wait = 15; }
+            case 69992 -> { Screenshot.grab(mc, false); mc.gui.setScreen(null); step = 70001; wait = 10; }
             case 70001 -> { Screenshot.grab(mc, false); mc.gui.setScreen(new fr.hideoutguide.MapScreen()); step = 70002; wait = 15; }
             case 70002 -> { Screenshot.grab(mc, false); var bf = Class.forName("fr.hideoutguide.Details").getDeclaredField("bundled"); bf.setAccessible(true); var cf = fr.hideoutguide.Atlas.class.getDeclaredField("current"); cf.setAccessible(true); var af = fr.hideoutguide.Atlas.class.getDeclaredField("areas"); af.setAccessible(true); beforeArea = cf.get(atlas()); for (var a : (List<?>) af.get(atlas())) { var idf = a.getClass().getDeclaredField("id"); idf.setAccessible(true); if (idf.getInt(a) == bf.getInt(null)) cf.set(atlas(), a); }
                 var st = new fr.hideoutguide.StatsScreen(null); mc.gui.setScreen(st); st.open("loot"); step = 70003; wait = 15; }

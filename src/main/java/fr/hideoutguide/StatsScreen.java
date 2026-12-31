@@ -175,7 +175,8 @@ public final class StatsScreen extends Screen {
         long out = all.stream().filter(r -> r.sorti).count();
         String[][] tiles = {{Lang.t("Tes raids", "Your raids"), "" + all.size()}, {Lang.t("Extraits", "Extracted"), all.isEmpty() ? "-" : Math.round(100f * out / all.size()) + "%"},
                 {title("departs"), "" + spawns.size()}, {title("sorties"), "" + exits.size()}, {Lang.t("Mobs croisés", "Mobs met"), "" + sights.size()},
-                {Lang.t("Fouilles", "Searches"), "" + kinds.stream().mapToInt(Containers.Kind::opened).sum()}};
+                {Lang.t("Fouilles", "Searches"), "" + kinds.stream().mapToInt(Containers.Kind::opened).sum()},
+                {Lang.t("Reperes", "Spotted"), "" + Containers.spotted()}};
         int w = (width - 2 * SIDE + 4) / tiles.length;
         for (int i = 0; i < tiles.length; i++) {
             int x = SIDE + i * w;
