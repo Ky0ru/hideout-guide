@@ -1,0 +1,2 @@
+# Cartes livrées avec le mod : un nom de fichier .map par ligne
+raid.map

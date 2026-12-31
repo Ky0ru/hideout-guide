@@ -1,0 +1,698 @@
+{
+ "Banya" : {
+  "1" : {
+   "duree" : "24h",
+   "items" : [
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "steel pipe"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "soap"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "towel"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "sheet metal"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "matches"
+    }
+   ],
+   "kopeks" : 200,
+   "nom" : "Banya",
+   "requis" : {
+    "Water Collector" : 2
+   }
+  }
+ },
+ "Bunk Room" : {
+  "1" : {
+   "duree" : "30m",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "rags"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "sleeping bag"
+    }
+   ],
+   "kopeks" : 0,
+   "nom" : "Dortoir",
+   "requis" : {}
+  },
+  "2" : {
+   "duree" : "6h",
+   "items" : [
+    {
+     "count" : 4,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 9,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "sleeping bag"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "toilet paper"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Dortoir",
+   "requis" : {}
+  }
+ },
+ "Generator" : {
+  "2" : {
+   "duree" : "8h",
+   "items" : [
+    {
+     "count" : 1,
+     "detail" : " (trouvé en raid)",
+     "item" : "car battery"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "jerrycan"
+    },
+    {
+     "count" : 4,
+     "detail" : "",
+     "item" : "tangled wire"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "fuse"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rubber hose"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "machine oil"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Générateur",
+   "requis" : {}
+  }
+ },
+ "Greenhouse" : {
+  "1" : {
+   "duree" : "12h",
+   "items" : [
+    {
+     "count" : 3,
+     "detail" : "",
+     "item" : "seeds"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "tarpaulin"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "glass jar"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "light bulb"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Serre",
+   "requis" : {
+    "Ventilation" : 1,
+    "Water Collector" : 2
+   }
+  }
+ },
+ "Kennel" : {
+  "1" : {
+   "duree" : "2h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "rags"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "tushonka"
+    }
+   ],
+   "kopeks" : 0,
+   "nom" : "Chenil",
+   "requis" : {}
+  }
+ },
+ "Kitchen" : {
+  "2" : {
+   "duree" : "8h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "sugar"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "glass jar"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rubber hose"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "sheet metal"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Cuisine",
+   "requis" : {
+    "Generator" : 1,
+    "Water Collector" : 1
+   }
+  }
+ },
+ "Lighting" : {
+  "1" : {
+   "duree" : "2h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "light bulb"
+    },
+    {
+     "count" : 4,
+     "detail" : "",
+     "item" : "tangled wire"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "insulating tape"
+    }
+   ],
+   "kopeks" : 0,
+   "nom" : "Éclairage",
+   "requis" : {
+    "Generator" : 1
+   }
+  }
+ },
+ "Med Station" : {
+  "2" : {
+   "duree" : "10h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "soap"
+    },
+    {
+     "count" : 3,
+     "detail" : "",
+     "item" : "rags"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "light bulb"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "medical scissors"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "Spirt"
+    }
+   ],
+   "kopeks" : 200,
+   "nom" : "Poste médical",
+   "requis" : {
+    "Generator" : 1
+   }
+  }
+ },
+ "Moonshine Still" : {
+  "1" : {
+   "duree" : "24h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "copper tube"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "glass jar"
+    },
+    {
+     "count" : 3,
+     "detail" : "",
+     "item" : "sugar"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "steel pipe"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "matches"
+    }
+   ],
+   "kopeks" : 200,
+   "nom" : "Alambic",
+   "requis" : {
+    "Kitchen" : 2,
+    "Water Collector" : 2
+   }
+  }
+ },
+ "Pigeon Loft" : {
+  "1" : {
+   "duree" : "4h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 3,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 3,
+     "detail" : "",
+     "item" : "mouldy bread"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Pigeonnier",
+   "requis" : {}
+  }
+ },
+ "Radio Room" : {
+  "2" : {
+   "duree" : "12h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : " (trouvé en raid)",
+     "item" : "vacuum tube"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "walkie talkie"
+    },
+    {
+     "count" : 5,
+     "detail" : "",
+     "item" : "tangled wire"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "insulating tape"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Salle radio",
+   "requis" : {
+    "Lighting" : 1,
+    "Workbench" : 3
+   }
+  }
+ },
+ "Red Corner" : {
+  "1" : {
+   "duree" : "10m",
+   "items" : [
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "wooden cross"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "melted candle"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "matches"
+    }
+   ],
+   "kopeks" : 0,
+   "nom" : "Coin rouge",
+   "requis" : {}
+  }
+ },
+ "Security Door" : {
+  "1" : {
+   "duree" : "30m",
+   "items" : [
+    {
+     "count" : 5,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 6,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "broken chain"
+    }
+   ],
+   "kopeks" : 0,
+   "nom" : "Porte blindée",
+   "requis" : {}
+  },
+  "2" : {
+   "duree" : "12h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "sheet metal"
+    },
+    {
+     "count" : 12,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "cement"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "steel pipe"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Porte blindée",
+   "requis" : {}
+  }
+ },
+ "Shooting Range" : {
+  "1" : {
+   "duree" : "8h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rags"
+    },
+    {
+     "count" : 6,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "light bulb"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Stand de tir",
+   "requis" : {
+    "Lighting" : 1,
+    "Workbench" : 2
+   }
+  }
+ },
+ "Stash" : {
+  "3" : {
+   "duree" : "24h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "sheet metal"
+    },
+    {
+     "count" : 18,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "insulating tape"
+    }
+   ],
+   "kopeks" : 300,
+   "nom" : "Planque",
+   "requis" : {
+    "Workbench" : 2
+   }
+  }
+ },
+ "Training Corner" : {
+  "2" : {
+   "duree" : "10h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "steel pipe"
+    },
+    {
+     "count" : 9,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "cement"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rope"
+    }
+   ],
+   "kopeks" : 200,
+   "nom" : "Coin d'entraînement",
+   "requis" : {
+    "Workbench" : 2
+   }
+  }
+ },
+ "Ventilation" : {
+  "1" : {
+   "duree" : "6h",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "rags"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rubber hose"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "insulating tape"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "sheet metal"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Ventilation",
+   "requis" : {
+    "Generator" : 1
+   }
+  }
+ },
+ "Water Collector" : {
+  "1" : {
+   "duree" : "30m",
+   "items" : [
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "tarpaulin"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "glass jar"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rubber hose"
+    }
+   ],
+   "kopeks" : 0,
+   "requis" : {}
+  },
+  "2" : {
+   "duree" : "6h",
+   "items" : [
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "steel pipe"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "rubber hose"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "Ruban adhésif"
+    },
+    {
+     "count" : 4,
+     "detail" : "",
+     "item" : "Pantocide"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Collecteur d'eau",
+   "requis" : {
+    "Generator" : 1
+   }
+  }
+ },
+ "Workbench" : {
+  "1" : {
+   "duree" : "1m 30s",
+   "items" : [
+    {
+     "count" : 2,
+     "detail" : "",
+     "item" : "planks"
+    },
+    {
+     "count" : 6,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "hammer"
+    }
+   ],
+   "kopeks" : 0,
+   "requis" : {}
+  },
+  "2" : {
+   "duree" : "8h",
+   "items" : [
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "steel pipe"
+    },
+    {
+     "count" : 12,
+     "detail" : "",
+     "item" : "nuts and bolts"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "machine oil"
+    },
+    {
+     "count" : 1,
+     "detail" : "",
+     "item" : "pliers"
+    }
+   ],
+   "kopeks" : 100,
+   "nom" : "Établi",
+   "requis" : {
+    "Generator" : 1
+   }
+  }
+ }
+}

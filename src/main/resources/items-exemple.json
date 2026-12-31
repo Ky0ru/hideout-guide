@@ -1,0 +1,9 @@
+{
+  "touches": {
+    "classer": "key.keyboard.k",
+    "capturer": "key.keyboard.j",
+    "progression": "key.keyboard.h",
+    "panneau": "key.keyboard.l"
+  },
+  "items": []
+}

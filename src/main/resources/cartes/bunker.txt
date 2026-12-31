@@ -1,0 +1,14 @@
+# Modules du bunker : x y z = nom français ; nom anglais   (relevés en jeu, le bunker est le même pour tous)
+0.5 68.9 -15.1 = Porte blindée ; Security Door
+9.9 65.6 -17.5 = Éclairage ; Lighting
+-8.9 67.1 -19.5 = Planque ; Stash
+9.9 67.1 -26.5 = Générateur ; Generator
+-8.9 65.6 -29.5 = Ventilation ; Ventilation
+-7.5 65.6 3.1 = Coin rouge ; Red Corner
+-16.5 67.0 5.1 = Cuisine ; Kitchen
+-25.5 65.6 9.9 = Dortoir ; Bunk Room
+-28.5 67.0 5.1 = Poste médical ; Med Station
+-7.9 67.0 21.5 = Salle radio ; Radio Room
+-3.1 61.0 41.5 = Collecteur d'eau ; Water Collector
+-7.9 59.6 44.5 = Serre ; Greenhouse
+-3.1 59.6 51.5 = Banya ; Banya

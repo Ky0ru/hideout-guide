@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"hgtest","version":"0.0.1","environment":"client","mixins":["hgtest.mixins.json"],"depends":{"hideoutguide":"*"}}

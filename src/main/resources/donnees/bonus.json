@@ -1,0 +1,402 @@
+{
+ "fr" : {
+  "Banya" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : +10 de santé, le froid mord moins"
+     },
+     {
+      "gris" : false,
+      "texte" : "Utilise 1 par raid : Allume-feu"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Bunk Room" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : la stamina revient 20% plus vite"
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : la stamina revient 30% plus vite"
+     },
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : faim et soif 10% plus lentes"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Generator" : {
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : true,
+      "texte" : "Brûle moins de carburant quand peu de courant est tiré"
+     },
+     {
+      "gris" : false,
+      "texte" : "Produit 10 de courant"
+     },
+     {
+      "gris" : false,
+      "texte" : "Fonctionne avec Jerrican d'essence (120h) à pleine charge, moins si peu de courant est tiré"
+     }
+    ],
+    "requis" : "Ventilation 2, Dortoir 3, Éclairage 2, Établi 3"
+   }
+  },
+  "Greenhouse" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Un toutes les 3h, en garde 6 : Bocal de cornichons, Caviar de courgettes, Semetchki x3"
+     },
+     {
+      "gris" : false,
+      "texte" : "Fonctionne avec Bouteille d'eau (6h)"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 2 de courant"
+     }
+    ],
+    "requis" : "Cuisine 3"
+   }
+  },
+  "Kennel" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Bien nourri, il rapporte de la ferraille ; envoie-le chercher"
+     },
+     {
+      "gris" : false,
+      "texte" : "Un toutes les 6h, en garde 4 : Clou Tordu x6, Câble Emmêlé x2, Chiffons x2, Pile, Ruban isolant"
+     },
+     {
+      "gris" : false,
+      "texte" : "Fonctionne avec Touchonka (24h)"
+     },
+     {
+      "gris" : false,
+      "texte" : "Fabrique : Ruban adhésif"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Kitchen" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Kacha : faim et soif 30 % plus lentes pendant 20 min"
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : du thé, tu bouges 4% plus vite"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : "Alambic 1"
+   }
+  },
+  "Lighting" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Des lampes dans les espaces communs"
+     },
+     {
+      "gris" : false,
+      "texte" : "Tâches hors ligne 10% plus rapides"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : "Dortoir 3, Cuisine 3, Salle radio 2, Stand de tir 1, Établi 3"
+   }
+  },
+  "Med Station" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Utiliser : arrête les saignements, immobilise les fractures, calme la douleur"
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Utiliser : radiation -100"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Moonshine Still" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     },
+     {
+      "gris" : false,
+      "texte" : "Fabrique : Samogon"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Pigeon Loft" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Les pigeons rapportent un butin au hasard"
+     },
+     {
+      "gris" : false,
+      "texte" : "Fabrique : Clou Tordu"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Radio Room" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Bavardages : clés d'appartements, de garages"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 2 de courant"
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Balayage : clés de bureaux, de magasins"
+     }
+    ],
+    "requis" : "Pigeonnier 3"
+   }
+  },
+  "Red Corner" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : fouille 5% plus vite, le sprint coûte moins"
+     },
+     {
+      "gris" : false,
+      "texte" : "Utilise 1 par raid : Bougie Fondue"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Security Door" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Isole l'abri de la mine"
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Une porte d'acier, verrouillée de l'intérieur"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Shooting Range" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Prochain raid : recharge 6% plus vite, visée plus stable"
+     },
+     {
+      "gris" : false,
+      "texte" : "Utilise 10 par raid, au choix parmi : Balles 9x18, Chevrotine calibre 12, Cartouches 5.45x39, Cartouches 7.62x54R"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Stash" : {
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Rangées de planque : +2"
+     }
+    ],
+    "requis" : ""
+   },
+   "3" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Rangées de planque : +3"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Training Corner" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Charge portée : +2 kg"
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Charge portée : +4 kg"
+     },
+     {
+      "gris" : false,
+      "texte" : "Stamina max : +5"
+     }
+    ],
+    "requis" : ""
+   }
+  },
+  "Ventilation" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "En rentrant : Gris -4"
+     },
+     {
+      "gris" : false,
+      "texte" : "Air propre tant qu'il tourne"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : "Serre 1, Spirt, Poste médical 3, Samogon, Collecteur d'eau 3"
+   }
+  },
+  "Water Collector" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Un toutes les 6h, en garde 3 :"
+     },
+     {
+      "gris" : false,
+      "texte" : "Bouteille d'eau"
+     }
+    ],
+    "requis" : "Cuisine 2"
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Un toutes les 3h, en garde 6 :"
+     },
+     {
+      "gris" : false,
+      "texte" : "Bouteille d'eau"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : "Banya 1, Serre 1, Alambic 1"
+   }
+  },
+  "Workbench" : {
+   "1" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Fabrique des soins, des outils ou des bocaux vides. Garde l'établi ouvert."
+     }
+    ],
+    "requis" : ""
+   },
+   "2" : {
+    "bonus" : [
+     {
+      "gris" : false,
+      "texte" : "Fabrication rapide en 15% de temps en moins"
+     },
+     {
+      "gris" : false,
+      "texte" : "Presse à recharger : balles de pistolet"
+     },
+     {
+      "gris" : false,
+      "texte" : "Consomme 1 de courant"
+     }
+    ],
+    "requis" : "Stand de tir 1, Planque 3, Coin d'entraînement 2"
+   }
+  }
+ }
+}

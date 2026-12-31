@@ -1,0 +1,16 @@
+/build/
+/logs/
+/config/
+/anciennes-versions/
+/apercu*.png
+# Jamais de clé ni de données personnelles dans le projet
+cle-api.txt
+api.json
+api-exemples.json
+!/src/gametest/api.json
+
+# Outil de test local, jamais publié
+src/pilote/
+pilote.ps1
+src/paquets/
+paquets.ps1

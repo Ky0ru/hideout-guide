@@ -1,0 +1,5 @@
+{
+  "minicarte": "entière",
+  "waypoints": true,
+  "points": [ { "nom": "Loot", "x": 140, "z": 100, "carte": 0 } ]
+}

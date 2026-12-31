@@ -1,0 +1,4089 @@
+{
+ "abalakov_rucksack" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 30000,
+    "troc" : [
+     "2× Amphotéricine B",
+     "2× Jerrican d'essence",
+     "2× Vodka"
+    ],
+    "vente" : 15000
+   }
+  },
+  "nom" : "Sac d'expédition Abalakov",
+  "stats" : {
+   "Contenu" : "35",
+   "Poids" : "2.4 kg"
+  },
+  "type" : "SAC"
+ },
+ "activated_charcoal" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Karbolène",
+  "stats" : {
+   "Poids" : "10 g",
+   "Utilisations" : "5"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "adhesive_plaster" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 6
+   },
+   "Infirmerie" : {
+    "achat" : 20,
+    "vente" : 10
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 6
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 6
+   },
+   "Ruban adhésif" : {
+    "vente" : 6
+   }
+  },
+  "nom" : "Pansements",
+  "stats" : {
+   "Poids" : "10 g"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 10
+ },
+ "ai2_kit" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Kit AI-2",
+  "stats" : {
+   "Poids" : "0.1 kg",
+   "Utilisations" : "4"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "airdrop_flare" : {
+  "marchands" : {},
+  "nom" : "Fusée de largage",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "ARME"
+ },
+ "ak74" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 10000
+   }
+  },
+  "nom" : "AK-74",
+  "stats" : {
+   "Cadence de tir" : "600 coups/min",
+   "Chargeur" : "30 · Cartouches 5.45x39",
+   "Munitions" : "Cartouches 5.45x39, Cartouches 5.45x39 BP",
+   "Optique" : "Lunette 1P78 \"Kachtan\"",
+   "Poids" : "3.8 kg",
+   "Portée" : "120 m",
+   "Rechargement" : "2.2 s"
+  },
+  "type" : "ARME",
+  "valeur" : 10000
+ },
+ "aks74u" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 12000,
+    "vente" : 6000
+   }
+  },
+  "nom" : "AKS-74U",
+  "stats" : {
+   "Cadence de tir" : "600 coups/min",
+   "Chargeur" : "30",
+   "Munitions" : "Cartouches 5.45x39, Cartouches 5.45x39 BP",
+   "Poids" : "2.7 kg",
+   "Portée" : "90 m",
+   "Rechargement" : "2.2 s"
+  },
+  "type" : "ARME"
+ },
+ "ammo_12ga_buckshot" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 20,
+    "vente" : 10
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 6
+   }
+  },
+  "nom" : "Chevrotine calibre 12",
+  "stats" : {
+   "Dégâts" : "12 × 8",
+   "Poids" : "50 g",
+   "Pénétration" : "4"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 10
+ },
+ "ammo_12ga_flechette" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Cartouche à fléchettes calibre 12",
+  "stats" : {
+   "Dégâts" : "15 × 6",
+   "Poids" : "50 g",
+   "Pénétration" : "30"
+  },
+  "type" : "RESSOURCE"
+ },
+ "ammo_12ga_slug" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 33,
+    "vente" : 17
+   }
+  },
+  "nom" : "Cartouche à balle calibre 12",
+  "stats" : {
+   "Dégâts" : "75",
+   "Poids" : "50 g",
+   "Pénétration" : "26"
+  },
+  "type" : "RESSOURCE"
+ },
+ "ammo_26mm_flare" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 60,
+    "vente" : 30
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 19
+   }
+  },
+  "nom" : "Cartouche éclairante 26 mm",
+  "stats" : {
+   "Dégâts" : "30",
+   "Poids" : "60 g",
+   "Pénétration" : "2"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 30
+ },
+ "ammo_26mm_shot" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 70,
+    "vente" : 35
+   }
+  },
+  "nom" : "Cartouche de grenaille artisanale 26 mm",
+  "stats" : {
+   "Dégâts" : "11 × 6",
+   "Poids" : "70 g",
+   "Pénétration" : "3"
+  },
+  "type" : "RESSOURCE"
+ },
+ "ammo_545x39" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 35,
+    "vente" : 17
+   }
+  },
+  "nom" : "Cartouches 5.45x39",
+  "stats" : {
+   "Dégâts" : "26",
+   "Poids" : "11 g",
+   "Pénétration" : "38"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 17
+ },
+ "ammo_545x39_bp" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 90,
+    "vente" : 45
+   }
+  },
+  "nom" : "Cartouches 5.45x39 BP",
+  "stats" : {
+   "Dégâts" : "24",
+   "Poids" : "11 g",
+   "Pénétration" : "47"
+  },
+  "type" : "RESSOURCE"
+ },
+ "ammo_762x54r" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Cartouches 7.62x54R",
+  "stats" : {
+   "Dégâts" : "90",
+   "Poids" : "30 g",
+   "Pénétration" : "40"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "ammo_9x18" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 20,
+    "vente" : 10
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 6
+   }
+  },
+  "nom" : "Balles 9x18",
+  "stats" : {
+   "Dégâts" : "18",
+   "Poids" : "10 g",
+   "Pénétration" : "10"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 10
+ },
+ "antibiotics" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "vente" : 600
+   }
+  },
+  "nom" : "Antibiotiques",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 600
+ },
+ "antifungal_ampoule" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 4000,
+    "vente" : 2000
+   },
+   "Le conteneur de Zhanna" : {
+    "achat" : 6000,
+    "vente" : 1320
+   }
+  },
+  "nom" : "Amphotéricine B",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "RESSOURCE"
+ },
+ "antifungal_tablets" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 800,
+    "vente" : 400
+   }
+  },
+  "nom" : "Fluconazole",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "10"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 400
+ },
+ "antiseptic_cream" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Vert brillant",
+  "stats" : {
+   "Poids" : "50 g",
+   "Utilisations" : "5"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "armored_trousers" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2500,
+    "vente" : 1250
+   }
+  },
+  "nom" : "Pantalon blindé",
+  "stats" : {
+   "Classe" : "3",
+   "Contondant" : "48 %",
+   "Durabilité" : "35",
+   "Poids" : "3 kg",
+   "Vitesse" : "-2 %",
+   "Zones" : "Jambes"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "army_boots" : {
+  "effets" : [
+   "2 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 300,
+    "vente" : 150
+   }
+  },
+  "nom" : "Bottes en kirza",
+  "stats" : {
+   "Poids" : "1.8 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "army_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 4000,
+    "vente" : 2000
+   }
+  },
+  "nom" : "Casque 6B7",
+  "stats" : {
+   "Audition" : "-10 %",
+   "Classe" : "3",
+   "Contondant" : "44 %",
+   "Durabilité" : "35",
+   "Poids" : "1.4 kg",
+   "Ricochet" : "20 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE",
+  "valeur" : 2000
+ },
+ "army_kneepads" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 600,
+    "vente" : 300
+   }
+  },
+  "nom" : "Pantalon Afghanka",
+  "stats" : {
+   "Classe" : "2",
+   "Contondant" : "62 %",
+   "Durabilité" : "25",
+   "Poids" : "1.3 kg",
+   "Zones" : "Jambes"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "army_ration" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Ration IRP",
+  "stats" : {
+   "Poids" : "0.8 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 200
+ },
+ "army_vest" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 14000,
+    "troc" : [
+     "1× Amphotéricine B",
+     "1× Jerrican d'essence"
+    ],
+    "vente" : 7000
+   }
+  },
+  "nom" : "Gilet 6B5",
+  "stats" : {
+   "Classe" : "4",
+   "Contondant" : "33 %",
+   "Durabilité" : "60",
+   "Poids" : "9 kg",
+   "Vitesse" : "-6 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "assault_vest" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 5000
+   }
+  },
+  "nom" : "Gilet d'assaut",
+  "stats" : {
+   "Classe" : "4",
+   "Contondant" : "33 %",
+   "Durabilité" : "60",
+   "Poids" : "9 kg",
+   "Vitesse" : "-6 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "avoska" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 300,
+    "vente" : 150
+   }
+  },
+  "nom" : "Filet à provisions",
+  "stats" : {
+   "Contenu" : "6",
+   "Poids" : "50 g"
+  },
+  "type" : "SAC"
+ },
+ "axe" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 600,
+    "vente" : 300
+   }
+  },
+  "nom" : "Hache",
+  "stats" : {
+   "Durabilité" : "300",
+   "Dégâts" : "45-60",
+   "Poids" : "2.5 kg",
+   "Pénétration" : "14",
+   "Vitesse d'attaque" : "1.1/s"
+  },
+  "type" : "ARME"
+ },
+ "backpack" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Sac à dos",
+  "stats" : {
+   "Contenu" : "12",
+   "Poids" : "0.6 kg"
+  },
+  "type" : "SAC"
+ },
+ "bandage" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 300,
+    "vente" : 150
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   }
+  },
+  "nom" : "Bandage",
+  "stats" : {
+   "Poids" : "50 g",
+   "Utilisations" : "3"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 150
+ },
+ "bandana" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Bandana",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "CASQUE",
+  "valeur" : 50
+ },
+ "baseball_bat" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 300,
+    "vente" : 150
+   }
+  },
+  "nom" : "Batte de baseball",
+  "stats" : {
+   "Durabilité" : "200",
+   "Dégâts" : "25-35",
+   "Poids" : "1.2 kg",
+   "Pénétration" : "3",
+   "Vitesse d'attaque" : "1.6/s"
+  },
+  "type" : "ARME",
+  "valeur" : 150
+ },
+ "battery" : {
+  "marchands" : {},
+  "nom" : "Pile",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "beanie" : {
+  "effets" : [
+   "2 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 50
+   }
+  },
+  "nom" : "Bonnet",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "bent_nail" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 1
+   }
+  },
+  "nom" : "Clou Tordu",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1
+ },
+ "bike_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 200
+   }
+  },
+  "nom" : "Casque de vélo",
+  "stats" : {
+   "Audition" : "-5 %",
+   "Classe" : "1",
+   "Contondant" : "78 %",
+   "Durabilité" : "20",
+   "Poids" : "0.6 kg",
+   "Ricochet" : "5 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE",
+  "valeur" : 200
+ },
+ "binoculars" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Jumelles BPTs 10x50",
+  "stats" : {
+   "Poids" : "1 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1000
+ },
+ "blueprint" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 1000
+   }
+  },
+  "nom" : "Plan technique",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "bolt_cutters" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 2000,
+    "vente" : 1000
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 660
+   }
+  },
+  "nom" : "Cisaille coupe-boulons",
+  "stats" : {
+   "Poids" : "2.5 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1000
+ },
+ "bolt_steel" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Boulon d'acier",
+  "stats" : {
+   "Dégâts" : "60",
+   "Poids" : "60 g",
+   "Pénétration" : "24"
+  },
+  "type" : "RESSOURCE"
+ },
+ "bolts" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 5
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 15
+   }
+  },
+  "nom" : "Écrous et boulons",
+  "stats" : {
+   "Poids" : "10 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 5
+ },
+ "bow" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 148
+   },
+   "Dépôt" : {
+    "achat" : 450,
+    "vente" : 225
+   },
+   "Huile machine" : {
+    "vente" : 225
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 148
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 148
+   },
+   "Ruban adhésif" : {
+    "vente" : 148
+   },
+   "Tuyau en caoutchouc" : {
+    "vente" : 225
+   }
+  },
+  "nom" : "Arc",
+  "stats" : {
+   "Poids" : "1 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 225
+ },
+ "brass_knuckles" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Poing américain",
+  "stats" : {
+   "Durabilité" : "300",
+   "Dégâts" : "15-20",
+   "Poids" : "0.6 kg",
+   "Pénétration" : "3",
+   "Vitesse d'attaque" : "2.4/s"
+  },
+  "type" : "ARME"
+ },
+ "brezent_jacket" : {
+  "effets" : [
+   "5 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 600,
+    "vente" : 300
+   }
+  },
+  "nom" : "Veste en brezent",
+  "stats" : {
+   "Poids" : "1.8 kg"
+  },
+  "type" : "PLASTRON"
+ },
+ "brezent_trousers" : {
+  "effets" : [
+   "2 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 500,
+    "vente" : 250
+   }
+  },
+  "nom" : "Pantalon en brezent",
+  "stats" : {
+   "Poids" : "1.4 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "broken_chain" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 16
+   },
+   "Dépôt" : {
+    "vente" : 25
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 16
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 16
+   },
+   "Ruban adhésif" : {
+    "vente" : 16
+   }
+  },
+  "nom" : "Chaîne Cassée",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "canned_food_soup" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Sarrasin au bœuf",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "canned_meat" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Touchonka",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "canned_vegetables" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Caviar de courgettes",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 25
+ },
+ "car_battery" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 1500
+   }
+  },
+  "nom" : "Batterie de voiture",
+  "stats" : {
+   "Poids" : "14 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1500
+ },
+ "car_keys" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Clés de voiture",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "RESSOURCE"
+ },
+ "cargo_pants" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Pantalon cargo",
+  "stats" : {
+   "Poids" : "0.8 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "cement_bag" : {
+  "marchands" : {
+   "Graines" : {
+    "vente" : 500
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 1500,
+    "vente" : 500
+   }
+  },
+  "nom" : "Ciment",
+  "stats" : {
+   "Poids" : "25 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 500
+ },
+ "chainsaw" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 5000,
+    "vente" : 2500
+   }
+  },
+  "nom" : "Tronçonneuse",
+  "stats" : {
+   "Durabilité" : "150",
+   "Dégâts" : "20-25",
+   "Poids" : "6 kg",
+   "Pénétration" : "6",
+   "Vitesse d'attaque" : "4/s"
+  },
+  "type" : "ARME"
+ },
+ "circuit_board" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   }
+  },
+  "nom" : "Circuit imprimé",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "cognac" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 1000
+   }
+  },
+  "nom" : "Cognac arménien",
+  "stats" : {
+   "Poids" : "0.9 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "combat_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 4500,
+    "vente" : 2250
+   }
+  },
+  "nom" : "Casque de combat",
+  "stats" : {
+   "Audition" : "-15 %",
+   "Classe" : "3",
+   "Contondant" : "44 %",
+   "Durabilité" : "30",
+   "Poids" : "1.4 kg",
+   "Ricochet" : "20 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE",
+  "valeur" : 2250
+ },
+ "compass" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 198
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 600,
+    "vente" : 300
+   }
+  },
+  "nom" : "Boussole",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 300
+ },
+ "copper_tube" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Tube en cuivre",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "crate_army" : {
+  "marchands" : {},
+  "nom" : "Caisse militaire",
+  "stats" : {
+   "Poids" : "3 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "crate_bag" : {
+  "marchands" : {},
+  "nom" : "Sac de Chelnok",
+  "stats" : {
+   "Poids" : "1.5 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "crate_key_army" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "achat" : 3400
+   }
+  },
+  "nom" : "Clé de scellé",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "crate_key_bag" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "achat" : 1600
+   }
+  },
+  "nom" : "Clé de cadenas",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "crate_key_strongbox" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "achat" : 6700
+   }
+  },
+  "nom" : "Clé de coffre",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "crate_strongbox" : {
+  "marchands" : {},
+  "nom" : "Coffre de Vovan",
+  "stats" : {
+   "Poids" : "4 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "crossbow" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 700,
+    "vente" : 350
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 231
+   }
+  },
+  "nom" : "Arbalète",
+  "stats" : {
+   "Poids" : "3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 350
+ },
+ "crossbow_bolt" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 33,
+    "vente" : 17
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 10
+   }
+  },
+  "nom" : "Carreau d'arbalète",
+  "stats" : {
+   "Dégâts" : "50",
+   "Poids" : "50 g",
+   "Pénétration" : "14"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 17
+ },
+ "crowbar" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 500,
+    "vente" : 250
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 165
+   }
+  },
+  "nom" : "Pied-de-biche renforcé",
+  "stats" : {
+   "Durabilité" : "500",
+   "Dégâts" : "30-40",
+   "Poids" : "2 kg",
+   "Pénétration" : "8",
+   "Vitesse d'attaque" : "1.4/s"
+  },
+  "type" : "ARME",
+  "valeur" : 250
+ },
+ "deck_of_cards" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Jeu de cartes",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "disinfectant" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 500,
+    "vente" : 250
+   }
+  },
+  "nom" : "Spirt",
+  "stats" : {
+   "Poids" : "0.5 kg",
+   "Utilisations" : "5"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 250
+ },
+ "dollar_bundle" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 3000
+   }
+  },
+  "nom" : "Liasse de dollars",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "duct_tape" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 400,
+    "vente" : 200
+   },
+   "Huile machine" : {
+    "vente" : 200
+   }
+  },
+  "nom" : "Ruban adhésif",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 200
+ },
+ "electric_motor" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 500
+   }
+  },
+  "nom" : "Moteur électrique",
+  "stats" : {
+   "Poids" : "3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 500
+ },
+ "energy_bar" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 33
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 33
+   },
+   "Ruban adhésif" : {
+    "vente" : 33
+   }
+  },
+  "nom" : "Chocolat Alionka",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "extraction_flare" : {
+  "marchands" : {},
+  "nom" : "Fusée d'extraction",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "ARME"
+ },
+ "faded_coin" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 1
+   }
+  },
+  "nom" : "Vieilles pièces",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "filter_cartridge" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 500
+   }
+  },
+  "nom" : "Cartouche filtrante",
+  "stats" : {
+   "Poids" : "4 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "fire_extinguisher" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Extincteur",
+  "stats" : {
+   "Poids" : "6 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "fire_starter" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Allume-feu",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "fizzy_drink" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 33
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 33
+   },
+   "Ruban adhésif" : {
+    "vente" : 33
+   }
+  },
+  "nom" : "Limonade Bouratino",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "flashlight" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 800,
+    "vente" : 400
+   }
+  },
+  "nom" : "Lampe torche",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "OUTILS"
+ },
+ "frag_grenade" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 2500,
+    "vente" : 1250
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 825
+   }
+  },
+  "nom" : "Grenade à fragmentation",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "ARME",
+  "valeur" : 1250
+ },
+ "fuel_canister" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 2000,
+    "vente" : 1000
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 660
+   }
+  },
+  "nom" : "Jerrican d'essence",
+  "stats" : {
+   "Carburant" : "5 L",
+   "Poids" : "5 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1000
+ },
+ "fuel_canister_empty" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 500,
+    "vente" : 250
+   }
+  },
+  "nom" : "Jerrican vide",
+  "stats" : {
+   "Carburant" : "5 L",
+   "Poids" : "1.2 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "fuse" : {
+  "marchands" : {},
+  "nom" : "Fusible",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "gas_mask" : {
+  "effets" : [
+   "1 Chaleur",
+   "50 Protection anti-radiations"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Masque à gaz",
+  "stats" : {
+   "Poids" : "1 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "geiger_counter" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "troc" : [
+     "2× Montre",
+     "2× Médaillon"
+    ],
+    "vente" : 1320
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 4000,
+    "vente" : 2000
+   }
+  },
+  "nom" : "Compteur Geiger",
+  "stats" : {
+   "Poids" : "0.6 kg"
+  },
+  "type" : "OUTILS"
+ },
+ "glass_jar" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "vente" : 25
+   }
+  },
+  "nom" : "Bocal en verre",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "gold_crowns_tin" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 15000
+   }
+  },
+  "nom" : "Couronnes en or dans une boîte",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "grapple_hook" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Grappin",
+  "stats" : {
+   "Poids" : "1.8 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "haloperidol" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 1500,
+    "vente" : 750
+   }
+  },
+  "nom" : "Halopéridol",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "hammer" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 300,
+    "vente" : 150
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   }
+  },
+  "nom" : "Marteau",
+  "stats" : {
+   "Durabilité" : "250",
+   "Dégâts" : "20-30",
+   "Poids" : "1.5 kg",
+   "Pénétration" : "6",
+   "Vitesse d'attaque" : "1.8/s"
+  },
+  "type" : "ARME",
+  "valeur" : 150
+ },
+ "harmonica" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Harmonica",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "hat" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Chapeau",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "hazmat_boots" : {
+  "effets" : [
+   "1 Chaleur",
+   "10 Protection anti-radiations"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2500,
+    "vente" : 1250
+   }
+  },
+  "nom" : "Bottes nbc",
+  "stats" : {
+   "Poids" : "1.2 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "hazmat_chestplate" : {
+  "effets" : [
+   "4 Chaleur",
+   "35 Protection anti-radiations"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2500,
+    "vente" : 1250
+   }
+  },
+  "nom" : "Veste nbc",
+  "stats" : {
+   "Classe" : "1",
+   "Contondant" : "75 %",
+   "Durabilité" : "30",
+   "Poids" : "2.6 kg",
+   "Vitesse" : "-2 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "hazmat_helmet" : {
+  "effets" : [
+   "2 Chaleur",
+   "30 Protection anti-radiations"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2500,
+    "vente" : 1250
+   }
+  },
+  "nom" : "Capuche nbc",
+  "stats" : {
+   "Audition" : "-10 %",
+   "Classe" : "1",
+   "Contondant" : "75 %",
+   "Durabilité" : "25",
+   "Poids" : "1.4 kg",
+   "Ricochet" : "5 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "hazmat_leggings" : {
+  "effets" : [
+   "2 Chaleur",
+   "20 Protection anti-radiations"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2500,
+    "vente" : 1250
+   }
+  },
+  "nom" : "Pantalon nbc",
+  "stats" : {
+   "Classe" : "1",
+   "Contondant" : "80 %",
+   "Durabilité" : "20",
+   "Poids" : "2 kg",
+   "Vitesse" : "-1 %",
+   "Zones" : "Jambes"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "heavy_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 14000,
+    "troc" : [
+     "1× Jerrican d'essence",
+     "2× Vodka"
+    ],
+    "vente" : 7000
+   }
+  },
+  "nom" : "Casque lourd",
+  "stats" : {
+   "Audition" : "-25 %",
+   "Classe" : "4",
+   "Contondant" : "36 %",
+   "Durabilité" : "40",
+   "Poids" : "2.2 kg",
+   "Ricochet" : "30 %",
+   "Vitesse" : "-1 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "homemade_arrow" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 20,
+    "vente" : 10
+   }
+  },
+  "nom" : "Flèche artisanale",
+  "stats" : {
+   "Dégâts" : "25",
+   "Poids" : "50 g",
+   "Pénétration" : "6"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 10
+ },
+ "hoodie" : {
+  "effets" : [
+   "3 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Sweat à capuche",
+  "stats" : {
+   "Poids" : "0.8 kg"
+  },
+  "type" : "PLASTRON"
+ },
+ "hv_fuse" : {
+  "marchands" : {},
+  "nom" : "Fusible HT",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 600
+ },
+ "insulating_tape" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 300,
+    "vente" : 100
+   }
+  },
+  "nom" : "Ruban isolant",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 100
+ },
+ "ir_thermometer" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 5000,
+    "vente" : 2500
+   }
+  },
+  "nom" : "Thermomètre IR",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "OUTILS"
+ },
+ "izh43" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 1200,
+    "vente" : 600
+   }
+  },
+  "nom" : "IZh-43 à canons sciés",
+  "stats" : {
+   "Cadence de tir" : "200 coups/min",
+   "Chargeur" : "2",
+   "Munitions" : "Chevrotine calibre 12, Cartouche à balle calibre 12",
+   "Poids" : "2.2 kg",
+   "Portée" : "12 m",
+   "Rechargement" : "2 s"
+  },
+  "type" : "ARME"
+ },
+ "izh81" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 4500,
+    "vente" : 2250
+   }
+  },
+  "nom" : "Fusil à pompe IZh-81",
+  "stats" : {
+   "Cadence de tir" : "67 coups/min",
+   "Chargeur" : "5",
+   "Munitions" : "Chevrotine calibre 12, Cartouche à balle calibre 12, Cartouche à fléchettes calibre 12",
+   "Poids" : "3.5 kg",
+   "Portée" : "20 m",
+   "Rechargement" : "0.6 s / balle"
+  },
+  "type" : "ARME"
+ },
+ "jeans" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Jean",
+  "stats" : {
+   "Poids" : "0.7 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "kasha_jar" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Bocal de kacha",
+  "stats" : {
+   "Poids" : "0.8 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 100
+ },
+ "kedr" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 5000,
+    "vente" : 2500
+   }
+  },
+  "nom" : "PM Kedr",
+  "stats" : {
+   "Cadence de tir" : "800 coups/min",
+   "Chargeur" : "20",
+   "Munitions" : "Balles 9x18",
+   "Poids" : "1.6 kg",
+   "Portée" : "20 m",
+   "Rechargement" : "2 s"
+  },
+  "type" : "ARME",
+  "valeur" : 2500
+ },
+ "key_d03_armoury" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 1500
+   }
+  },
+  "nom" : "Clé de l'armurerie",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "2"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_cashier" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 300
+   }
+  },
+  "nom" : "Clé du guichet",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 300
+ },
+ "key_d03_cellar_14" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Clé de la cave du Dom 14",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_cellar_9" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Clé de la cave du Dom 9",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_cells" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 300
+   }
+  },
+  "nom" : "Clés des cellules",
+  "stats" : {
+   "Poids" : "0.2 kg",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_chairman" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 400
+   }
+  },
+  "nom" : "Clé du bureau du président",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_chief_office" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 500
+   }
+  },
+  "nom" : "Clé du bureau du chef",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "3"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_director" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 400
+   }
+  },
+  "nom" : "Clé du bureau du directeur",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_dispatcher" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 300
+   }
+  },
+  "nom" : "Clé du régulateur",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_dom11_flat_27" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Clé de l'appartement 27 du Dom 11",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_dom14_flat_14" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Clé de l'appartement 14 du Dom 14",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_dom7_flat_17" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Clé de l'appartement 17 du Dom 7",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_dom9_flat_10" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Clé de l'appartement 10 du Dom 9",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_garage_12" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Clé du garage 12",
+  "stats" : {
+   "Poids" : "30 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_garage_7" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Clé du garage 7",
+  "stats" : {
+   "Poids" : "30 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_garage_9" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Clé du garage 9",
+  "stats" : {
+   "Poids" : "30 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "key_d03_morgue" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 300
+   }
+  },
+  "nom" : "Clé du cadenas de la morgue",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_payroll" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 750
+   }
+  },
+  "nom" : "Clé du conteneur de la paie",
+  "stats" : {
+   "Poids" : "30 g",
+   "Utilisations" : "3"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_pharmacy" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 1250
+   }
+  },
+  "nom" : "Clé de la réserve de la pharmacie",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "3"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_roof" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 300
+   }
+  },
+  "nom" : "Clés des trappes du toit",
+  "stats" : {
+   "Poids" : "0.2 kg",
+   "Utilisations" : "5"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_sacristy" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 600
+   }
+  },
+  "nom" : "Clé de la sacristie",
+  "stats" : {
+   "Poids" : "30 g",
+   "Utilisations" : "3"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_security" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 1250
+   }
+  },
+  "nom" : "Clé du local de sécurité",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "3"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_snt_board" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 250
+   }
+  },
+  "nom" : "Clé de la maison de l'association",
+  "stats" : {
+   "Poids" : "30 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_substation" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 750
+   }
+  },
+  "nom" : "Clé du poste électrique",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "key_d03_warehouse_cage" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 300
+   }
+  },
+  "nom" : "Clé de la cage de l'entrepôt",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "1"
+  },
+  "type" : "RESSOURCE"
+ },
+ "leather_gloves" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Gants en cuir",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "light_bulb" : {
+  "marchands" : {},
+  "nom" : "Ampoule",
+  "stats" : {
+   "Poids" : "30 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "lighter" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 99
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 300,
+    "vente" : 150
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 99
+   },
+   "Ruban adhésif" : {
+    "vente" : 99
+   }
+  },
+  "nom" : "Briquet",
+  "stats" : {
+   "Poids" : "50 g",
+   "Utilisations" : "20"
+  },
+  "type" : "OUTILS",
+  "valeur" : 150
+ },
+ "locket" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 600
+   },
+   "Ruban adhésif" : {
+    "vente" : 600
+   }
+  },
+  "nom" : "Médaillon",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 600
+ },
+ "lockpick" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Crochet de serrurier",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "machete" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 500,
+    "vente" : 250
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 143
+   }
+  },
+  "nom" : "Machette",
+  "stats" : {
+   "Durabilité" : "200",
+   "Dégâts" : "25-35",
+   "Poids" : "1 kg",
+   "Pénétration" : "10",
+   "Vitesse d'attaque" : "1.8/s"
+  },
+  "type" : "ARME",
+  "valeur" : 250
+ },
+ "machine_oil" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Huile machine",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "makarov" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 800,
+    "vente" : 400
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 264
+   }
+  },
+  "nom" : "Pistolet Makarov",
+  "stats" : {
+   "Cadence de tir" : "200 coups/min",
+   "Chargeur" : "8 · Balles 9x18",
+   "Munitions" : "Balles 9x18",
+   "Poids" : "0.8 kg",
+   "Portée" : "20 m",
+   "Rechargement" : "1.5 s"
+  },
+  "type" : "ARME",
+  "valeur" : 400
+ },
+ "map" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Carte",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "matches" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Allumettes",
+  "stats" : {
+   "Poids" : "10 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "medal_courage" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 1000
+   },
+   "Ruban adhésif" : {
+    "vente" : 1000
+   }
+  },
+  "nom" : "Médaille du courage",
+  "stats" : {
+   "Poids" : "30 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1000
+ },
+ "medic_kit" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 4000,
+    "vente" : 2000
+   },
+   "Le conteneur de Zhanna" : {
+    "achat" : 6000,
+    "vente" : 1320
+   }
+  },
+  "nom" : "Kit chirurgical",
+  "stats" : {
+   "Poids" : "1.5 kg",
+   "Utilisations" : "5"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 2000
+ },
+ "medical_scissors" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Ciseaux médicaux",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 100
+ },
+ "medkit" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 600,
+    "vente" : 300
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 66
+   }
+  },
+  "nom" : "Trousse de secours auto",
+  "stats" : {
+   "Poids" : "0.6 kg",
+   "Utilisations" : "3"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 300
+ },
+ "melted_candle" : {
+  "marchands" : {},
+  "nom" : "Bougie Fondue",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 10
+ },
+ "militsiya_boots" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Bottes de la Militsiya",
+  "stats" : {
+   "Poids" : "1.4 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "militsiya_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Casque Sfera",
+  "stats" : {
+   "Audition" : "-20 %",
+   "Classe" : "2",
+   "Contondant" : "58 %",
+   "Durabilité" : "35",
+   "Poids" : "2.4 kg",
+   "Ricochet" : "20 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "militsiya_trousers" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 300,
+    "vente" : 150
+   }
+  },
+  "nom" : "Pantalon de la Militsiya",
+  "stats" : {
+   "Classe" : "1",
+   "Contondant" : "80 %",
+   "Durabilité" : "20",
+   "Poids" : "0.8 kg",
+   "Zones" : "Jambes"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "militsiya_vest" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 3000,
+    "vente" : 1500
+   }
+  },
+  "nom" : "Gilet de la Militsiya",
+  "stats" : {
+   "Classe" : "2",
+   "Contondant" : "58 %",
+   "Durabilité" : "40",
+   "Poids" : "3.5 kg",
+   "Vitesse" : "-1 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "miner_hard_hat" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 1200,
+    "vente" : 600
+   }
+  },
+  "nom" : "Casque de mineur",
+  "stats" : {
+   "Batterie" : "100 %",
+   "Classe" : "1",
+   "Contondant" : "80 %",
+   "Durabilité" : "15",
+   "Poids" : "0.7 kg",
+   "Ricochet" : "5 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "moldy_bread" : {
+  "marchands" : {},
+  "nom" : "Pain moisi",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "mosin" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 11000,
+    "vente" : 5500
+   }
+  },
+  "nom" : "Fusil Mosin",
+  "stats" : {
+   "Cadence de tir" : "40 coups/min",
+   "Chargeur" : "5 · Cartouches 7.62x54R",
+   "Munitions" : "Cartouches 7.62x54R",
+   "Poids" : "4.8 kg",
+   "Portée" : "192 m",
+   "Rechargement" : "0.7 s / balle"
+  },
+  "type" : "ARME",
+  "valeur" : 5500
+ },
+ "mosin_obrez" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 7500,
+    "vente" : 3750
+   },
+   "Le conteneur de Zhanna" : {
+    "troc" : [
+     "4× Médaille du courage",
+     "1× Cognac arménien"
+    ],
+    "vente" : 2475
+   }
+  },
+  "nom" : "Obrez Mosin",
+  "stats" : {
+   "Cadence de tir" : "40 coups/min",
+   "Chargeur" : "5",
+   "Munitions" : "Cartouches 7.62x54R",
+   "Poids" : "4 kg",
+   "Portée" : "40 m",
+   "Rechargement" : "2.5 s"
+  },
+  "type" : "ARME"
+ },
+ "motorcycle_helmet" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Casque de moto",
+  "stats" : {
+   "Audition" : "-15 %",
+   "Classe" : "2",
+   "Contondant" : "50 %",
+   "Durabilité" : "25",
+   "Poids" : "1.5 kg",
+   "Ricochet" : "10 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "multimeter_ts4342" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 4000
+   }
+  },
+  "nom" : "Multimètre Ts4342",
+  "stats" : {
+   "Poids" : "0.8 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "nail_baseball_bat" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 800,
+    "vente" : 400
+   }
+  },
+  "nom" : "Batte cloutée",
+  "stats" : {
+   "Durabilité" : "150",
+   "Dégâts" : "35-45",
+   "Poids" : "1.8 kg",
+   "Pénétration" : "8",
+   "Vitesse d'attaque" : "1.5/s"
+  },
+  "type" : "ARME"
+ },
+ "nail_strip" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 10,
+    "vente" : 5
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 3
+   }
+  },
+  "nom" : "Bande de clous",
+  "stats" : {
+   "Dégâts" : "10",
+   "Poids" : "0.1 kg",
+   "Pénétration" : "8"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 5
+ },
+ "nail_strip_hardened" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 20,
+    "vente" : 10
+   }
+  },
+  "nom" : "Bande de clous trempés",
+  "stats" : {
+   "Dégâts" : "10",
+   "Poids" : "0.1 kg",
+   "Pénétration" : "28"
+  },
+  "type" : "RESSOURCE"
+ },
+ "nailgun" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Cloueur",
+  "stats" : {
+   "Cadence de tir" : "400 coups/min",
+   "Chargeur" : "20",
+   "Poids" : "2 kg",
+   "Portée" : "15 m",
+   "Rechargement" : "2 s"
+  },
+  "type" : "ARME"
+ },
+ "nanomachines_syringe" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "vente" : 4000
+   }
+  },
+  "nom" : "Seringue de nanomachines",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "night_vision_goggles" : {
+  "marchands" : {},
+  "nom" : "Lunettes de vision nocturne PNV-57",
+  "stats" : {
+   "Batterie" : "100 %",
+   "Poids" : "0.9 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "old_boot" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 5
+   }
+  },
+  "nom" : "Vieille Botte",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "optic_kashtan" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 4500,
+    "vente" : 2250
+   }
+  },
+  "nom" : "Lunette 1P78 \"Kachtan\"",
+  "stats" : {
+   "Compatible" : "AK-74, AKS-74U, SVD Dragunov",
+   "Grossissement" : "2.8x",
+   "Poids" : "0.5 kg"
+  },
+  "type" : "ACCESSOIRE"
+ },
+ "optic_posp" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 4500
+   }
+  },
+  "nom" : "Lunette POSP 8x42V",
+  "stats" : {
+   "Grossissement" : "8x",
+   "Poids" : "0.8 kg"
+  },
+  "type" : "ACCESSOIRE"
+ },
+ "optic_posp_3_12" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 5500
+   }
+  },
+  "nom" : "Lunette POSP 3-12x42V",
+  "stats" : {
+   "Grossissement" : "3-12x",
+   "Poids" : "0.9 kg"
+  },
+  "type" : "ACCESSOIRE"
+ },
+ "optic_pso1" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 3500
+   }
+  },
+  "nom" : "Lunette PSO-1",
+  "stats" : {
+   "Compatible" : "AK-74, AKS-74U, SVD Dragunov",
+   "Grossissement" : "4x",
+   "Poids" : "0.6 kg"
+  },
+  "type" : "ACCESSOIRE"
+ },
+ "optic_pu" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 5500,
+    "vente" : 2750
+   }
+  },
+  "nom" : "Lunette PU",
+  "stats" : {
+   "Grossissement" : "3.5x",
+   "Poids" : "0.3 kg"
+  },
+  "type" : "ACCESSOIRE"
+ },
+ "pack_carlboro" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 1000
+   },
+   "Infirmerie" : {
+    "vente" : 1000
+   },
+   "La kassa" : {
+    "achat" : 1100,
+    "vente" : 1000
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 1000
+   },
+   "Les réserves du Komendant" : {
+    "vente" : 1000
+   }
+  },
+  "nom" : "Paquet de Carlboro",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 1000
+ },
+ "pack_lucky_strife" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 100
+   },
+   "Infirmerie" : {
+    "vente" : 100
+   },
+   "La kassa" : {
+    "achat" : 110,
+    "vente" : 100
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 100
+   },
+   "Les réserves du Komendant" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Paquet de Lucky Strife",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 100
+ },
+ "pack_sobriety" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 10000
+   },
+   "Infirmerie" : {
+    "vente" : 10000
+   },
+   "La kassa" : {
+    "achat" : 11000,
+    "vente" : 10000
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 10000
+   },
+   "Les réserves du Komendant" : {
+    "vente" : 10000
+   },
+   "Ruban adhésif" : {
+    "vente" : 10000
+   },
+   "Tuyau en caoutchouc" : {
+    "vente" : 10000
+   }
+  },
+  "nom" : "Paquet de Sobriety",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 10000
+ },
+ "pack_sobriety_open" : {
+  "marchands" : {},
+  "nom" : "Paquet de Sobriety ouvert",
+  "stats" : {
+   "Poids" : "20 g",
+   "Utilisations" : "20"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "painkiller" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 200,
+    "vente" : 100
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 66
+   }
+  },
+  "nom" : "Analgine",
+  "stats" : {
+   "Poids" : "10 g",
+   "Utilisations" : "10"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 100
+ },
+ "paracord" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Paracorde",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "petushok_beanie" : {
+  "effets" : [
+   "3 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Bonnet Petouchok",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "pickles_jar" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Bocal de cornichons",
+  "stats" : {
+   "Poids" : "1 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "planks" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 25
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 75
+   },
+   "Écrous et boulons" : {
+    "achat" : 75
+   }
+  },
+  "nom" : "Planches",
+  "stats" : {
+   "Poids" : "1 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "plate_carrier" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 2000
+   }
+  },
+  "nom" : "Porte-plaques",
+  "stats" : {
+   "Classe" : "3",
+   "Contondant" : "42 %",
+   "Durabilité" : "45",
+   "Poids" : "6.5 kg",
+   "Vitesse" : "-3 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "pliers" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 200
+   }
+  },
+  "nom" : "Pince universelle",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 200
+ },
+ "police_vest" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 1500
+   }
+  },
+  "nom" : "Gilet de police",
+  "stats" : {
+   "Classe" : "2",
+   "Contondant" : "58 %",
+   "Durabilité" : "40",
+   "Poids" : "3.5 kg",
+   "Vitesse" : "-1 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "prototype_grenade" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 3000
+   }
+  },
+  "nom" : "Grenade prototype",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "ARME"
+ },
+ "prussian_blue" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Ferrocine",
+  "stats" : {
+   "Poids" : "50 g",
+   "Utilisations" : "6"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "rags" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 20,
+    "vente" : 10
+   }
+  },
+  "nom" : "Chiffons",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 10
+ },
+ "raven_feather" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 5
+   }
+  },
+  "nom" : "Plume de corbeau",
+  "stats" : {
+   "Poids" : "10 g"
+  },
+  "type" : "RESSOURCE"
+ },
+ "rd54_pack" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 10000,
+    "troc" : [
+     "1× Jerrican d'essence",
+     "3× Vodka"
+    ],
+    "vente" : 5000
+   }
+  },
+  "nom" : "Sac de parachutiste RD-54",
+  "stats" : {
+   "Contenu" : "24",
+   "Poids" : "1.8 kg"
+  },
+  "type" : "SAC"
+ },
+ "rebar_club" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Massue d'armature",
+  "stats" : {
+   "Durabilité" : "400",
+   "Dégâts" : "30-45",
+   "Poids" : "1.5 kg",
+   "Pénétration" : "4",
+   "Vitesse d'attaque" : "1.3/s"
+  },
+  "type" : "ARME",
+  "valeur" : 100
+ },
+ "respirator" : {
+  "effets" : [
+   "20 Protection anti-radiations"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 300,
+    "vente" : 150
+   }
+  },
+  "nom" : "Respirateur Lepestok",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "CASQUE"
+ },
+ "riot_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 1000
+   }
+  },
+  "nom" : "Casque anti-émeute",
+  "stats" : {
+   "Audition" : "-10 %",
+   "Classe" : "2",
+   "Contondant" : "62 %",
+   "Durabilité" : "30",
+   "Poids" : "1.2 kg",
+   "Ricochet" : "10 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "rope" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 300,
+    "vente" : 150
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 99
+   },
+   "Ruban adhésif" : {
+    "vente" : 99
+   }
+  },
+  "nom" : "Corde",
+  "stats" : {
+   "Poids" : "2 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "rubber_boots" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Bottes en caoutchouc",
+  "stats" : {
+   "Poids" : "2 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "rubber_hose" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 450,
+    "vente" : 150
+   }
+  },
+  "nom" : "Tuyau en caoutchouc",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 150
+ },
+ "rusty_key" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 50
+   },
+   "Le conteneur de Zhanna" : {
+    "achat" : 100,
+    "vente" : 50
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 50
+   },
+   "Ruban adhésif" : {
+    "vente" : 50
+   }
+  },
+  "nom" : "Clé Rouillée",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 50
+ },
+ "rye_bread" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Pain de seigle",
+  "stats" : {
+   "Poids" : "0.5 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "sable_juggernaut_plate" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 15000
+   }
+  },
+  "nom" : "Plaque Juggernaut Sable",
+  "stats" : {
+   "Classe" : "5",
+   "Contondant" : "25 %",
+   "Durabilité" : "85",
+   "Poids" : "14 kg",
+   "Vitesse" : "-12 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "saiga12" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 10000,
+    "vente" : 5000
+   }
+  },
+  "nom" : "Saiga-12",
+  "stats" : {
+   "Cadence de tir" : "150 coups/min",
+   "Chargeur" : "5",
+   "Munitions" : "Chevrotine calibre 12, Cartouche à balle calibre 12, Cartouche à fléchettes calibre 12",
+   "Poids" : "3.6 kg",
+   "Portée" : "20 m",
+   "Rechargement" : "2.2 s"
+  },
+  "type" : "ARME",
+  "valeur" : 5000
+ },
+ "samogon" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "vente" : 100
+   }
+  },
+  "nom" : "Samogon",
+  "stats" : {
+   "Poids" : "0.9 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 100
+ },
+ "scarf" : {
+  "effets" : [
+   "3 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Écharpe",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "screwdriver" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Tournevis",
+  "stats" : {
+   "Durabilité" : "80",
+   "Dégâts" : "14-18",
+   "Poids" : "0.3 kg",
+   "Pénétration" : "22",
+   "Vitesse d'attaque" : "2.8/s"
+  },
+  "type" : "ARME"
+ },
+ "seeds" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 20,
+    "vente" : 10
+   }
+  },
+  "nom" : "Graines",
+  "stats" : {
+   "Poids" : "10 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 10
+ },
+ "sgushchyonka" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Lait concentré",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "shashka" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 1500,
+    "vente" : 750
+   }
+  },
+  "nom" : "Chachka",
+  "stats" : {
+   "Durabilité" : "300",
+   "Dégâts" : "35-45",
+   "Poids" : "1 kg",
+   "Pénétration" : "12",
+   "Vitesse d'attaque" : "1.8/s"
+  },
+  "type" : "ARME"
+ },
+ "sheet_metal" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 600,
+    "vente" : 200
+   }
+  },
+  "nom" : "Tôle",
+  "stats" : {
+   "Poids" : "3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 200
+ },
+ "sidor" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Sac de soldat",
+  "stats" : {
+   "Contenu" : "15",
+   "Poids" : "0.9 kg"
+  },
+  "type" : "SAC"
+ },
+ "signal_flare" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Fusée de détresse",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "sleeping_bag" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2000,
+    "vente" : 1000
+   }
+  },
+  "nom" : "Sac de couchage",
+  "stats" : {
+   "Poids" : "2 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 1000
+ },
+ "smoke_grenade" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Grenade fumigène",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "ARME"
+ },
+ "soap" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Savon",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 100
+ },
+ "soft_vest" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 800,
+    "vente" : 400
+   }
+  },
+  "nom" : "Gilet souple",
+  "stats" : {
+   "Classe" : "1",
+   "Contondant" : "75 %",
+   "Durabilité" : "30",
+   "Poids" : "2 kg",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "solar_backpack" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 5000
+   }
+  },
+  "nom" : "Sac à dos solaire",
+  "stats" : {
+   "Contenu" : "24",
+   "Poids" : "2.2 kg"
+  },
+  "type" : "SAC"
+ },
+ "splint" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Attelle",
+  "stats" : {
+   "Poids" : "0.3 kg",
+   "Utilisations" : "2"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 100
+ },
+ "sprats" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Sprats à l'huile",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "spsh44" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 1500,
+    "vente" : 750
+   }
+  },
+  "nom" : "Pistolet lance-fusées SPSh-44",
+  "stats" : {
+   "Cadence de tir" : "120 coups/min",
+   "Chargeur" : "1",
+   "Munitions" : "Cartouche éclairante 26 mm, Cartouche de grenaille artisanale 26 mm",
+   "Poids" : "1.1 kg",
+   "Portée" : "30 m",
+   "Rechargement" : "2 s"
+  },
+  "type" : "ARME"
+ },
+ "steel_pipe" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 300,
+    "vente" : 100
+   }
+  },
+  "nom" : "Tuyau en acier",
+  "stats" : {
+   "Poids" : "1.5 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 100
+ },
+ "sugar" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Sucre",
+  "stats" : {
+   "Poids" : "1 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 150
+ },
+ "sunglasses" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Lunettes de soleil",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "CASQUE"
+ },
+ "survivor_boots" : {
+  "effets" : [
+   "2 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Bottes survivant",
+  "stats" : {
+   "Poids" : "0.9 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "survivor_chestplate" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 2500,
+    "vente" : 1250
+   }
+  },
+  "nom" : "Veste survivant",
+  "stats" : {
+   "Classe" : "2",
+   "Contondant" : "62 %",
+   "Durabilité" : "35",
+   "Poids" : "2.2 kg",
+   "Vitesse" : "-1 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "survivor_helmet" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Capuche survivant",
+  "stats" : {
+   "Audition" : "-5 %",
+   "Classe" : "1",
+   "Contondant" : "75 %",
+   "Durabilité" : "20",
+   "Poids" : "1 kg",
+   "Ricochet" : "5 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "survivor_leggings" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Pantalon survivant",
+  "stats" : {
+   "Classe" : "1",
+   "Contondant" : "78 %",
+   "Durabilité" : "20",
+   "Poids" : "1.6 kg",
+   "Zones" : "Jambes"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "svd" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 12000
+   }
+  },
+  "nom" : "SVD Dragunov",
+  "stats" : {
+   "Cadence de tir" : "120 coups/min",
+   "Chargeur" : "10",
+   "Munitions" : "Cartouches 7.62x54R",
+   "Poids" : "4.3 kg",
+   "Portée" : "192 m",
+   "Rechargement" : "2.2 s"
+  },
+  "type" : "ARME"
+ },
+ "swiss_army_knife" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 99
+   },
+   "Dépôt" : {
+    "achat" : 300,
+    "vente" : 150
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 99
+   },
+   "Ruban adhésif" : {
+    "vente" : 99
+   },
+   "Tuyau en caoutchouc" : {
+    "vente" : 150
+   }
+  },
+  "nom" : "Couteau suisse",
+  "stats" : {
+   "Durabilité" : "150",
+   "Dégâts" : "15-21",
+   "Poids" : "0.2 kg",
+   "Pénétration" : "18",
+   "Vitesse d'attaque" : "2.8/s"
+  },
+  "type" : "ARME",
+  "valeur" : 150
+ },
+ "syringe" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Seringue de Promédol",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "tactical_boots" : {
+  "effets" : [
+   "1 Chaleur",
+   "3 à 6 Vitesse de déplacement"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Rangers tactiques",
+  "stats" : {
+   "Poids" : "1.2 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "tangled_wire" : {
+  "marchands" : {
+   "Dépôt" : {
+    "vente" : 25
+   }
+  },
+  "nom" : "Câble Emmêlé",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 25
+ },
+ "tarpaulin" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 600,
+    "vente" : 200
+   }
+  },
+  "nom" : "Bâche",
+  "stats" : {
+   "Poids" : "2 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 200
+ },
+ "tent" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 4000,
+    "vente" : 2000
+   }
+  },
+  "nom" : "Tente",
+  "stats" : {
+   "Poids" : "5 kg"
+  },
+  "type" : "RESSOURCE"
+ },
+ "tin_cuirass" : {
+  "effets" : [
+   "-3 Chaleur"
+  ],
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 3000,
+    "vente" : 1500
+   }
+  },
+  "nom" : "Cuirasse panneau routier",
+  "stats" : {
+   "Classe" : "3",
+   "Contondant" : "48 %",
+   "Durabilité" : "50",
+   "Poids" : "10 kg",
+   "Vitesse" : "-7 %",
+   "Zones" : "Torse"
+  },
+  "type" : "PLASTRON"
+ },
+ "tin_greaves" : {
+  "effets" : [
+   "-1 Chaleur"
+  ],
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Jambières portières",
+  "stats" : {
+   "Classe" : "2",
+   "Contondant" : "65 %",
+   "Durabilité" : "25",
+   "Poids" : "4 kg",
+   "Vitesse" : "-2 %",
+   "Zones" : "Jambes"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "tin_helm" : {
+  "effets" : [
+   "-1 Chaleur"
+  ],
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 800,
+    "vente" : 400
+   }
+  },
+  "nom" : "Casque-marmite",
+  "stats" : {
+   "Audition" : "-30 %",
+   "Classe" : "2",
+   "Contondant" : "65 %",
+   "Durabilité" : "20",
+   "Poids" : "1.8 kg",
+   "Ricochet" : "15 %",
+   "Zones" : "Tête"
+  },
+  "type" : "CASQUE"
+ },
+ "tin_shells" : {
+  "effets" : [
+   "-1 Chaleur"
+  ],
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 600,
+    "vente" : 300
+   }
+  },
+  "nom" : "Coques de tôle",
+  "stats" : {
+   "Poids" : "2.2 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "toilet_paper" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Papier toilette",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 100
+ },
+ "torn_shorts" : {
+  "effets" : [
+   "-2 Chaleur",
+   "3 Vitesse de déplacement"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 50,
+    "vente" : 25
+   }
+  },
+  "nom" : "Short déchiré",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "tourist_rucksack" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 4000,
+    "vente" : 2000
+   }
+  },
+  "nom" : "Sac de rando Ermak",
+  "stats" : {
+   "Contenu" : "20",
+   "Poids" : "1.5 kg"
+  },
+  "type" : "SAC"
+ },
+ "tourniquet" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 600,
+    "vente" : 300
+   }
+  },
+  "nom" : "Garrot d'Esmarch",
+  "stats" : {
+   "Poids" : "0.2 kg",
+   "Utilisations" : "3"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "towel" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Serviette",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 50
+ },
+ "track_pants" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Pantalon de survêt",
+  "stats" : {
+   "Poids" : "0.4 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "trail_mix" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 20,
+    "vente" : 10
+   }
+  },
+  "nom" : "Semetchki",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "tshirt" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Futbolka",
+  "stats" : {
+   "Poids" : "0.2 kg"
+  },
+  "type" : "PLASTRON"
+ },
+ "ushanka" : {
+  "effets" : [
+   "5 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Chapka",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "vacuum_sealed_pork" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Salo",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "CONSOMMABLE"
+ },
+ "vacuum_tube" : {
+  "marchands" : {},
+  "nom" : "Lampe à vide",
+  "stats" : {
+   "Poids" : "30 g"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 200
+ },
+ "valenki" : {
+  "effets" : [
+   "5 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 500,
+    "vente" : 250
+   }
+  },
+  "nom" : "Valenki",
+  "stats" : {
+   "Poids" : "1.4 kg"
+  },
+  "type" : "BOTTES"
+ },
+ "varenki_jeans" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Jean Varionki",
+  "stats" : {
+   "Poids" : "0.7 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "vatnye_shtany" : {
+  "effets" : [
+   "4 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 400,
+    "vente" : 200
+   }
+  },
+  "nom" : "Pantalon matelassé",
+  "stats" : {
+   "Poids" : "1.1 kg"
+  },
+  "type" : "JAMBIÈRES"
+ },
+ "vdv_beret" : {
+  "effets" : [
+   "1 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Béret de parachutiste",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "CASQUE"
+ },
+ "vodka" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 99
+   },
+   "Infirmerie" : {
+    "vente" : 150
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 99
+   },
+   "Ruban adhésif" : {
+    "vente" : 99
+   }
+  },
+  "nom" : "Vodka",
+  "stats" : {
+   "Poids" : "0.9 kg"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 150
+ },
+ "walkie_talkie" : {
+  "marchands" : {},
+  "nom" : "Talkie-walkie",
+  "stats" : {
+   "Poids" : "0.6 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 2000
+ },
+ "watch" : {
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "achat" : 1000,
+    "vente" : 500
+   }
+  },
+  "nom" : "Montre",
+  "stats" : {
+   "Poids" : "0.1 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 500
+ },
+ "water_bottle" : {
+  "marchands" : {
+   "Clé de cadenas" : {
+    "vente" : 33
+   },
+   "Graines" : {
+    "vente" : 50
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   },
+   "Paquet de Sobriety" : {
+    "vente" : 33
+   },
+   "Ruban adhésif" : {
+    "vente" : 33
+   }
+  },
+  "nom" : "Bouteille d'eau",
+  "stats" : {
+   "Poids" : "1 kg",
+   "Utilisations" : "5"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
+ },
+ "water_purification_tablet" : {
+  "marchands" : {
+   "Infirmerie" : {
+    "achat" : 33,
+    "vente" : 17
+   }
+  },
+  "nom" : "Pantocide",
+  "stats" : {
+   "Poids" : "5 g"
+  },
+  "type" : "CONSOMMABLE",
+  "valeur" : 17
+ },
+ "whistle" : {
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Sifflet",
+  "stats" : {
+   "Poids" : "50 g"
+  },
+  "type" : "RESSOURCE"
+ },
+ "windbreaker_jacket" : {
+  "effets" : [
+   "2 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 100,
+    "vente" : 50
+   }
+  },
+  "nom" : "Coupe-vent",
+  "stats" : {
+   "Poids" : "0.9 kg"
+  },
+  "type" : "PLASTRON"
+ },
+ "wooden_cross" : {
+  "marchands" : {},
+  "nom" : "Croix en bois",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "RESSOURCE",
+  "valeur" : 50
+ },
+ "work_shirt" : {
+  "effets" : [
+   "2 Chaleur"
+  ],
+  "marchands" : {
+   "Les réserves du Komendant" : {
+    "achat" : 200,
+    "vente" : 100
+   }
+  },
+  "nom" : "Chemise de travail",
+  "stats" : {
+   "Poids" : "0.3 kg"
+  },
+  "type" : "PLASTRON"
+ },
+ "wrench" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 400,
+    "vente" : 200
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 132
+   }
+  },
+  "nom" : "Clé lourde",
+  "stats" : {
+   "Durabilité" : "400",
+   "Dégâts" : "20-30",
+   "Poids" : "1.2 kg",
+   "Pénétration" : "4",
+   "Vitesse d'attaque" : "1.6/s"
+  },
+  "type" : "ARME",
+  "valeur" : 200
+ },
+ "zip_tie" : {
+  "marchands" : {
+   "Dépôt" : {
+    "achat" : 10,
+    "vente" : 5
+   }
+  },
+  "nom" : "Collier de serrage",
+  "stats" : {
+   "Poids" : "20 g"
+  },
+  "type" : "RESSOURCE"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "hideoutguide",
+  "version": "0.21.0",
+  "name": "Hideout Guide",
+  "description": "Indique en raid si un item est à garder, à garder pour plus tard ou à vendre.",
+  "environment": "client",
+  "entrypoints": { "client": ["fr.hideoutguide.HideoutGuide"] },
+  "mixins": ["hideoutguide.mixins.json"],
+  "depends": { "fabricloader": ">=0.21.0", "minecraft": "~26.3", "java": ">=25" }
+}

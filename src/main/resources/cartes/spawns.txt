@@ -1,0 +1,6 @@
+# Départs de raid relevés en jeu : x z
+112 500
+330 18
+30 180
+360 503
+8 332

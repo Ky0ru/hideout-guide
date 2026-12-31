@@ -1,0 +1,11 @@
+# Items qu'aucun marchand n'achète ni n'échange dans la liste officielle du serveur, et qui ne se consomment ni ne s'équipent.
+# Laissés de côté parce qu'un module les demande : bougie fondue, pain moisi, croix en bois. Faute d'être sûr : journal intime, photos de famille, billet de dollar, bon de compagnie, fusible, coffres et clés.
+# Le mod retire l'étiquette tout seul si un marchand, une quête ou un module se met à le demander.
+book
+broken_compass
+pack_carlboro_empty
+pack_lucky_strife_empty
+pack_sobriety_empty
+teddy_bear
+tooth_brush
+trash_bag

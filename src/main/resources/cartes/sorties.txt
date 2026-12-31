@@ -1,0 +1,7 @@
+# Sorties de raid : carte x z   (relevées en jeu, là où la barre « Extraction » ou le repère de la radio apparaît)
+raid.map 268 509
+raid.map 419 299
+raid.map 3 240
+raid.map 374 362
+raid.map 507 129
+raid.map 252 86

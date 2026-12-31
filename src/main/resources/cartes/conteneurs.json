@@ -1,0 +1,1389 @@
+[
+ {
+  "contenus" : [
+   {
+    "Balles 9x18" : 9,
+    "Jumelles BPTs 10x50" : 1,
+    "Paquet de Lucky Strife" : 5
+   },
+   {
+    "Bandage" : 1,
+    "Pantalon de survêt" : 1
+   },
+   {
+    "Paquet de Lucky Strife" : 4
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 3,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 34,
+  "y" : 67,
+  "z" : 244
+ },
+ {
+  "contenus" : [
+   {
+    "Cartouche éclairante 26 mm" : 3,
+    "Fusée de largage" : 1,
+    "Médaillon" : 1,
+    "Paquet de Carlboro" : 1,
+    "Paquet de Sobriety" : 1,
+    "Sac de Chelnok" : 1
+   },
+   {
+    "Coffre de Vovan" : 1,
+    "Médaille du courage" : 1,
+    "Paquet de Sobriety" : 1,
+    "Sac de Chelnok" : 1
+   },
+   {
+    "Carte" : 1,
+    "Chevrotine calibre 12" : 1,
+    "Cigarette Sobriety" : 3,
+    "Fluconazole" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:hoarder_nest",
+  "nom" : "",
+  "raids" : 3,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 21,
+  "y" : 67,
+  "z" : 251
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "qore:outline_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:barrier",
+  "x" : 104,
+  "y" : 66,
+  "z" : 362
+ },
+ {
+  "contenus" : [
+   {
+    "Boîte de Sobriety vide" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "qore:outline_box",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:slime",
+  "x" : 156,
+  "y" : 64,
+  "z" : 380
+ },
+ {
+  "contenus" : [
+   {
+    "Croix en bois" : 1,
+    "Filet à provisions" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 162,
+  "y" : 66,
+  "z" : 385
+ },
+ {
+  "contenus" : [
+   {
+    "Analgine" : 1,
+    "Cartouche éclairante 26 mm" : 3,
+    "Coffre de Vovan" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:hoarder_nest",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 209,
+  "y" : 63,
+  "z" : 438
+ },
+ {
+  "contenus" : [
+   {
+    "Boussole" : 1,
+    "Cigarette Sobriety" : 1,
+    "Pain de seigle" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 257,
+  "y" : 66,
+  "z" : 433
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik",
+  "raids" : 1,
+  "titre" : "Gribnik",
+  "type" : "corps",
+  "x" : 256,
+  "y" : 66,
+  "z" : 434
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 257,
+  "y" : 66,
+  "z" : 440
+ },
+ {
+  "contenus" : [
+   {
+    "Couteau suisse" : 1,
+    "Pain moisi" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 235,
+  "y" : 65,
+  "z" : 432
+ },
+ {
+  "contenus" : [
+   {
+    "Écrous et boulons" : 8
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:tool_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 354,
+  "y" : 65,
+  "z" : 369
+ },
+ {
+  "contenus" : [
+   {
+    "Bandage" : 1,
+    "Chevrotine calibre 12" : 4,
+    "Paquet de Lucky Strife" : 4
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 357,
+  "y" : 65,
+  "z" : 368
+ },
+ {
+  "contenus" : [
+   {
+    "Boîte de Sobriety vide" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 320,
+  "y" : 66,
+  "z" : 359
+ },
+ {
+  "contenus" : [
+   {
+    "Bandage" : 1,
+    "Bande de clous" : 6,
+    "Montre" : 1,
+    "Paquet de Lucky Strife" : 5,
+    "Sac de Chelnok" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 372,
+  "y" : 53,
+  "z" : 423
+ },
+ {
+  "contenus" : [
+   {
+    "Briquet" : 1,
+    "Paquet de Sobriety ouvert" : 1,
+    "Sprats à l'huile" : 1,
+    "Vodka" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Drowner",
+  "raids" : 1,
+  "titre" : "Drowner",
+  "type" : "corps",
+  "x" : 389,
+  "y" : 51,
+  "z" : 426
+ },
+ {
+  "contenus" : [
+   {
+    "Clé lourde" : 1,
+    "Écrous et boulons" : 3
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:tool_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 384,
+  "y" : 53,
+  "z" : 432
+ },
+ {
+  "contenus" : [
+   {
+    "Balles 9x18" : 10,
+    "Bande de clous" : 5,
+    "Futbolka" : 1,
+    "Montre" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 393,
+  "y" : 53,
+  "z" : 431
+ },
+ {
+  "contenus" : [
+   {
+    "Cartouche à balle calibre 12" : 3,
+    "Cartouches 7.62x54R" : 5
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:weapon_crate",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Caisse",
+  "type" : "decor",
+  "x" : 430,
+  "y" : 53,
+  "z" : 351
+ },
+ {
+  "contenus" : [
+   {
+    "Bandage" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:ration_crate",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Caisse",
+  "type" : "decor",
+  "x" : 431,
+  "y" : 53,
+  "z" : 349
+ },
+ {
+  "contenus" : [
+   {
+    "Balles 9x18" : 8,
+    "Pantalon de la Militsiya" : 1,
+    "Pistolet Makarov" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:steel_locker",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 431,
+  "y" : 53,
+  "z" : 346
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:tool_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 388,
+  "y" : 53,
+  "z" : 253
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:filing_cabinet",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 383,
+  "y" : 53,
+  "z" : 258
+ },
+ {
+  "contenus" : [
+   {
+    "Balles 9x18" : 12,
+    "Bouteille d'eau" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 393,
+  "y" : 53,
+  "z" : 214
+ },
+ {
+  "contenus" : [
+   {
+    "Bandana" : 1,
+    "Pansements" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 393,
+  "y" : 53,
+  "z" : 240
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 460,
+  "y" : 67,
+  "z" : 141
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "qore:probe",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:barrier",
+  "x" : 103,
+  "y" : 66,
+  "z" : 362
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 88,
+  "y" : 66,
+  "z" : 367
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "qore:outline_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:barrier",
+  "x" : 121,
+  "y" : 66,
+  "z" : 384
+ },
+ {
+  "contenus" : [
+   {
+    "Pain de seigle" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 152,
+  "y" : 66,
+  "z" : 400
+ },
+ {
+  "contenus" : [
+   {
+    "Pain de seigle" : 1,
+    "Pain moisi" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 161,
+  "y" : 66,
+  "z" : 399
+ },
+ {
+  "contenus" : [
+   {
+    "Pain moisi" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 148,
+  "y" : 66,
+  "z" : 401
+ },
+ {
+  "contenus" : [
+   {
+    "Pansements" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 146,
+  "y" : 66,
+  "z" : 388
+ },
+ {
+  "contenus" : [
+   {
+    "Clé lourde" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "qore:outline_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:brown_stained_glass_pane",
+  "x" : 262,
+  "y" : 64,
+  "z" : 486
+ },
+ {
+  "contenus" : [
+   {
+    "Vieille Botte" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "qore:outline_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:waxed_exposed_cut_copper_stairs",
+  "x" : 308,
+  "y" : 65,
+  "z" : 451
+ },
+ {
+  "contenus" : [
+   {
+    "Balles 9x18" : 10,
+    "Pistolet Makarov" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "qore:outline_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:barrier",
+  "x" : 328,
+  "y" : 66,
+  "z" : 478
+ },
+ {
+  "contenus" : [
+   {
+    "Clou Tordu" : 2,
+    "Collier de serrage" : 1,
+    "Ruban adhésif" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:tool_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 335,
+  "y" : 65,
+  "z" : 485
+ },
+ {
+  "contenus" : [
+   {
+    "Bandana" : 1,
+    "Briquet" : 1,
+    "Cigarette Sobriety" : 1,
+    "Clou Tordu" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 324,
+  "y" : 66,
+  "z" : 443
+ },
+ {
+  "contenus" : [
+   {
+    "Couteau suisse" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 319,
+  "y" : 66,
+  "z" : 436
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:lada_wreck",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Habitacle",
+  "type" : "decor",
+  "x" : 320,
+  "y" : 65,
+  "z" : 456
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 384,
+  "y" : 67,
+  "z" : 412
+ },
+ {
+  "contenus" : [
+   {
+    "Clou Tordu" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 384,
+  "y" : 67,
+  "z" : 385
+ },
+ {
+  "contenus" : [
+   {
+    "Cigarette Sobriety" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 108,
+  "y" : 66,
+  "z" : 415
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:ambulance_uaz",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 123,
+  "y" : 65,
+  "z" : 384
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 104,
+  "y" : 66,
+  "z" : 373
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:skin_figure/right_forearm",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:barrier",
+  "x" : 103,
+  "y" : 66,
+  "z" : 362
+ },
+ {
+  "contenus" : [
+   {
+    "Bandana" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 100,
+  "y" : 66,
+  "z" : 351
+ },
+ {
+  "contenus" : [
+   {
+    "Batterie de voiture" : 1,
+    "Sac de Chelnok" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:moskvich_wreck",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 109,
+  "y" : 64,
+  "z" : 313
+ },
+ {
+  "contenus" : [
+   {},
+   {
+    "Paquet de Lucky Strife" : 2
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:uaz_van_grey",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 56,
+  "y" : 67,
+  "z" : 274
+ },
+ {
+  "contenus" : [
+   {
+    "Pain moisi" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:trash_bin",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 52,
+  "y" : 67,
+  "z" : 259
+ },
+ {
+  "contenus" : [
+   {},
+   {
+    "Touchonka" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 39,
+  "y" : 79,
+  "z" : 264
+ },
+ {
+  "contenus" : [
+   {
+    "Cigarette Sobriety" : 1,
+    "Pain de seigle" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik",
+  "raids" : 1,
+  "titre" : "Gribnik",
+  "type" : "corps",
+  "x" : 42,
+  "y" : 68,
+  "z" : 261
+ },
+ {
+  "contenus" : [
+   {
+    "Bouteille d'eau" : 1,
+    "Pain moisi" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 42,
+  "y" : 68,
+  "z" : 261
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:tractor_wreck",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 33,
+  "y" : 67,
+  "z" : 266
+ },
+ {
+  "contenus" : [
+   {
+    "Couteau suisse" : 1,
+    "Pain de seigle" : 1,
+    "Pain moisi" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (survivor)",
+  "raids" : 1,
+  "titre" : "Gribnik (survivor)",
+  "type" : "corps",
+  "x" : 37,
+  "y" : 70,
+  "z" : 272
+ },
+ {
+  "contenus" : [
+   {
+    "Boussole Cassée" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (hunter)",
+  "raids" : 1,
+  "titre" : "Gribnik (hunter)",
+  "type" : "corps",
+  "x" : 37,
+  "y" : 70,
+  "z" : 271
+ },
+ {
+  "contenus" : [
+   {
+    "Chocolat Alionka" : 1,
+    "Ration IRP" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:ration_crate",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Caisse",
+  "type" : "decor",
+  "x" : 52,
+  "y" : 67,
+  "z" : 290
+ },
+ {
+  "contenus" : [
+   {
+    "Coffre de Vovan" : 1
+   },
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:filing_cabinet",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 61,
+  "y" : 67,
+  "z" : 290
+ },
+ {
+  "contenus" : [
+   {
+    "Allumettes" : 1,
+    "Briquet" : 1,
+    "Clé Rouillée" : 1
+   },
+   {
+    "Chocolat Alionka" : 1,
+    "Cigarette Sobriety" : 1,
+    "Clé Rouillée" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:jacket_on_hook",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 52,
+  "y" : 68,
+  "z" : 284
+ },
+ {
+  "contenus" : [
+   {
+    "Pansements" : 1
+   },
+   {
+    "Pile" : 1,
+    "Écrous et boulons" : 5
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:medical_cabinet",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 57,
+  "y" : 68,
+  "z" : 254
+ },
+ {
+  "contenus" : [
+   {
+    "Limonade Bouratino" : 1,
+    "Ration IRP" : 1
+   },
+   {
+    "Bocal de kacha" : 1,
+    "Sprats à l'huile" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:ration_crate",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Caisse",
+  "type" : "decor",
+  "x" : 60,
+  "y" : 67,
+  "z" : 254
+ },
+ {
+  "contenus" : [
+   {},
+   {
+    "Balles 9x18" : 8,
+    "Chevrotine calibre 12" : 1,
+    "Montre" : 1,
+    "Paquet de Lucky Strife" : 4
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:steel_locker",
+  "nom" : "",
+  "raids" : 2,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 55,
+  "y" : 67,
+  "z" : 242
+ },
+ {
+  "contenus" : [
+   {
+    "Boîte de Sobriety vide" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 112,
+  "y" : 66,
+  "z" : 411
+ },
+ {
+  "contenus" : [
+   {
+    "Briquet" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (old woman)",
+  "raids" : 1,
+  "titre" : "Gribnik (old woman)",
+  "type" : "corps",
+  "x" : 104,
+  "y" : 66,
+  "z" : 402
+ },
+ {
+  "contenus" : [
+   {
+    "Chevrotine calibre 12" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Gribnik (hunter)",
+  "raids" : 1,
+  "titre" : "Gribnik (hunter)",
+  "type" : "corps",
+  "x" : 103,
+  "y" : 66,
+  "z" : 395
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "minecraft:barrier",
+  "x" : 121,
+  "y" : 66,
+  "z" : 384
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:ambulance_uaz",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 104,
+  "y" : 65,
+  "z" : 364
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:uaz_van_grey",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 77,
+  "y" : 65,
+  "z" : 342
+ },
+ {
+  "contenus" : [
+   {
+    "Clou Tordu" : 2,
+    "Clé du bureau du président" : 1,
+    "Câble Emmêlé" : 1,
+    "Ruban adhésif" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:tool_box",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 63,
+  "y" : 67,
+  "z" : 315
+ },
+ {
+  "contenus" : [
+   {
+    "Bandage" : 1,
+    "Limonade Bouratino" : 1,
+    "Sprats à l'huile" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:ration_crate",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Caisse",
+  "type" : "decor",
+  "x" : 61,
+  "y" : 66,
+  "z" : 325
+ },
+ {
+  "contenus" : [
+   {
+    "Bandana" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 62,
+  "y" : 67,
+  "z" : 324
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:office_desk",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 62,
+  "y" : 66,
+  "z" : 327
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:filing_cabinet",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 64,
+  "y" : 66,
+  "z" : 328
+ },
+ {
+  "contenus" : [
+   {
+    "Tube en cuivre" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:tractor_wreck",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 58,
+  "y" : 66,
+  "z" : 320
+ },
+ {
+  "contenus" : [
+   {
+    "Bottes de la Militsiya" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:steel_locker",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 52,
+  "y" : 66,
+  "z" : 326
+ },
+ {
+  "contenus" : [
+   {}
+  ],
+  "corps" : false,
+  "modele" : "hideout:ground_stash",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 31,
+  "y" : 67,
+  "z" : 317
+ },
+ {
+  "contenus" : [
+   {
+    "Cigarette Sobriety" : 1,
+    "Médaille du courage" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 22,
+  "y" : 70,
+  "z" : 285
+ },
+ {
+  "contenus" : [
+   {
+    "Cigarette Lucky Strife" : 1,
+    "Pied-de-biche renforcé" : 1,
+    "Sac de Chelnok" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:duffel_bag",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 15,
+  "y" : 71,
+  "z" : 292
+ },
+ {
+  "contenus" : [
+   {
+    "Cigarette Sobriety" : 1,
+    "Clé Rouillée" : 1
+   }
+  ],
+  "corps" : true,
+  "modele" : "corps",
+  "nom" : "Rager",
+  "raids" : 1,
+  "titre" : "Rager",
+  "type" : "corps",
+  "x" : 51,
+  "y" : 68,
+  "z" : 272
+ },
+ {
+  "contenus" : [
+   {
+    "Carte" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:filing_cabinet",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 50,
+  "y" : 67,
+  "z" : 290
+ },
+ {
+  "contenus" : [
+   {
+    "Briquet" : 1,
+    "Circuit imprimé" : 1,
+    "Pile" : 1,
+    "Ruban adhésif" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:office_desk",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 47,
+  "y" : 67,
+  "z" : 285
+ },
+ {
+  "contenus" : [
+   {
+    "Cartouche éclairante 26 mm" : 2
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:safe",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Coffre-fort",
+  "type" : "decor",
+  "x" : 46,
+  "y" : 67,
+  "z" : 290
+ },
+ {
+  "contenus" : [
+   {
+    "Briquet" : 1,
+    "Circuit imprimé" : 1,
+    "Pile" : 1
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:kitchen_chair",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 48,
+  "y" : 67,
+  "z" : 284
+ },
+ {
+  "contenus" : [
+   {
+    "Paquet de Carlboro" : 1,
+    "Paquet de Lucky Strife" : 4
+   }
+  ],
+  "corps" : false,
+  "modele" : "hideout:floor_stash",
+  "nom" : "",
+  "raids" : 1,
+  "titre" : "Conteneur",
+  "type" : "decor",
+  "x" : 19,
+  "y" : 67,
+  "z" : 243
+ }
+]

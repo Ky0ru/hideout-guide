@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "fr.hideoutguide.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ContainerScreenMixin", "MinecraftMixin", "ScreenMixin", "OptionsMixin", "StringWidgetMixin", "HudMixin", "TooltipMixin", "ChatMixin", "DamageMixin", "BossAccessor", "SpriteAccessor", "DialogAccessor", "LanguageAccessor", "TabAccessor", "DialogScreenMixin", "DebugRendererMixin", "LayersAccessor", "LayerAccessor", "GraphicsAccessor", "HudAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

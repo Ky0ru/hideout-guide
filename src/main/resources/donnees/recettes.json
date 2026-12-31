@@ -1,0 +1,72 @@
+{
+ "adhesive_plaster" : [
+  {
+   "avec" : {
+    "insulating_tape" : 1,
+    "rags" : 1
+   },
+   "n" : 10
+  }
+ ],
+ "bandage" : [
+  {
+   "avec" : {
+    "soap" : 1,
+    "towel" : 1
+   },
+   "n" : 1
+  }
+ ],
+ "disinfectant" : [
+  {
+   "avec" : {
+    "samogon" : 2
+   },
+   "n" : 1
+  }
+ ],
+ "glass_jar" : [
+  {
+   "avec" : {
+    "pickles_jar" : 1
+   },
+   "n" : 1
+  }
+ ],
+ "medkit" : [
+  {
+   "avec" : {
+    "bandage" : 1,
+    "painkiller" : 1
+   },
+   "n" : 1
+  }
+ ],
+ "nail_baseball_bat" : [
+  {
+   "avec" : {
+    "baseball_bat" : 1,
+    "bent_nail" : 8,
+    "duct_tape" : 1
+   },
+   "n" : 1
+  }
+ ],
+ "paracord" : [
+  {
+   "avec" : {
+    "tangled_wire" : 2
+   },
+   "n" : 1
+  }
+ ],
+ "tourniquet" : [
+  {
+   "avec" : {
+    "bent_nail" : 2,
+    "paracord" : 2
+   },
+   "n" : 1
+  }
+ ]
+}

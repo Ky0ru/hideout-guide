@@ -1,0 +1,2449 @@
+{
+  "prixLe": 1798630079339,
+  "donneesLe": 1798630079339,
+  "langue": "en",
+  "vendeurs": {
+    "abalakov_rucksack": {
+      "The Komendant": {
+        "achat": 30000,
+        "vente": 15000,
+        "troc": [
+          "2× Amphotericin B",
+          "2× Fuel Canister",
+          "2× Vodka"
+        ]
+      }
+    },
+    "activated_charcoal": {
+      "Tamara Ivanovna": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "adhesive_plaster": {
+      "Tamara Ivanovna": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "ai2_kit": {
+      "Tamara Ivanovna": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "ak74": {
+      "Kulibin": {
+        "vente": 7500
+      }
+    },
+    "aks74u": {
+      "Kulibin": {
+        "achat": 9000,
+        "vente": 4500
+      }
+    },
+    "ammo_12ga_buckshot": {
+      "Kulibin": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "ammo_12ga_flechette": {
+      "Kulibin": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "ammo_12ga_slug": {
+      "Kulibin": {
+        "achat": 33,
+        "vente": 17
+      }
+    },
+    "ammo_26mm_flare": {
+      "Kulibin": {
+        "achat": 60,
+        "vente": 30
+      }
+    },
+    "ammo_26mm_shot": {
+      "Kulibin": {
+        "achat": 70,
+        "vente": 35
+      }
+    },
+    "ammo_545x39": {
+      "Kulibin": {
+        "achat": 35,
+        "vente": 17
+      }
+    },
+    "ammo_545x39_bp": {
+      "Kulibin": {
+        "achat": 90,
+        "vente": 45
+      }
+    },
+    "ammo_762x54r": {
+      "Kulibin": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "ammo_9x18": {
+      "Kulibin": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "antibiotics": {
+      "Tamara Ivanovna": {
+        "vente": 600
+      }
+    },
+    "antifungal_ampoule": {
+      "Tamara Ivanovna": {
+        "achat": 4000,
+        "vente": 2000
+      },
+      "Zhanna": {
+        "achat": 6000,
+        "vente": 1320
+      }
+    },
+    "antifungal_tablets": {
+      "Tamara Ivanovna": {
+        "achat": 800,
+        "vente": 400
+      }
+    },
+    "antiseptic_cream": {
+      "Tamara Ivanovna": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "armored_trousers": {
+      "The Komendant": {
+        "achat": 1500,
+        "vente": 750
+      }
+    },
+    "army_boots": {
+      "The Komendant": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "army_helmet": {
+      "The Komendant": {
+        "achat": 3000,
+        "vente": 1500
+      }
+    },
+    "army_kneepads": {
+      "The Komendant": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "army_ration": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "army_vest": {
+      "The Komendant": {
+        "achat": 10000,
+        "vente": 5000,
+        "troc": [
+          "1× Amphotericin B",
+          "1× Fuel Canister"
+        ]
+      }
+    },
+    "assault_vest": {
+      "The Komendant": {
+        "vente": 5000
+      }
+    },
+    "avoska": {
+      "The Komendant": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "axe": {
+      "Kulibin": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "backpack": {
+      "The Komendant": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "bandage": {
+      "Tamara Ivanovna": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "bandana": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "baseball_bat": {
+      "Kulibin": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "battery": {
+      "Kulibin": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "beanie": {
+      "The Komendant": {
+        "vente": 50
+      }
+    },
+    "bent_nail": {
+      "Kulibin": {
+        "vente": 1
+      }
+    },
+    "bike_helmet": {
+      "The Komendant": {
+        "vente": 200
+      }
+    },
+    "binoculars": {
+      "The Komendant": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "blueprint": {
+      "Kulibin": {
+        "vente": 1000
+      }
+    },
+    "bolt_cutters": {
+      "Kulibin": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "bolt_steel": {
+      "Kulibin": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "bolts": {
+      "Kulibin": {
+        "vente": 5
+      },
+      "The Komendant": {
+        "achat": 15
+      }
+    },
+    "bow": {
+      "Kulibin": {
+        "achat": 450,
+        "vente": 225
+      }
+    },
+    "brass_knuckles": {
+      "Kulibin": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "brezent_jacket": {
+      "The Komendant": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "brezent_trousers": {
+      "The Komendant": {
+        "achat": 500,
+        "vente": 250
+      }
+    },
+    "broken_chain": {
+      "Kulibin": {
+        "vente": 25
+      }
+    },
+    "canned_food_soup": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "canned_meat": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "canned_vegetables": {
+      "The Komendant": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "car_battery": {
+      "Kulibin": {
+        "vente": 1500
+      }
+    },
+    "car_keys": {
+      "Zhanna": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "cargo_pants": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "cement_bag": {
+      "The Komendant": {
+        "achat": 1500,
+        "vente": 500
+      }
+    },
+    "chainsaw": {
+      "Kulibin": {
+        "achat": 4000,
+        "vente": 2000
+      }
+    },
+    "circuit_board": {
+      "Kulibin": {
+        "vente": 150
+      }
+    },
+    "cognac": {
+      "Zhanna": {
+        "vente": 1000
+      }
+    },
+    "combat_helmet": {
+      "The Komendant": {
+        "achat": 3000,
+        "vente": 1500
+      }
+    },
+    "compass": {
+      "The Komendant": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "copper_tube": {
+      "Kulibin": {
+        "vente": 150
+      }
+    },
+    "crossbow": {
+      "Kulibin": {
+        "achat": 700,
+        "vente": 350
+      }
+    },
+    "crossbow_bolt": {
+      "Kulibin": {
+        "achat": 33,
+        "vente": 17
+      }
+    },
+    "crowbar": {
+      "Kulibin": {
+        "achat": 500,
+        "vente": 250
+      }
+    },
+    "deck_of_cards": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "disinfectant": {
+      "Tamara Ivanovna": {
+        "achat": 500,
+        "vente": 250
+      }
+    },
+    "dollar_bundle": {
+      "Zhanna": {
+        "vente": 3000
+      }
+    },
+    "dp5_radiometer": {
+      "Kulibin": {
+        "vente": 7000
+      }
+    },
+    "duct_tape": {
+      "Kulibin": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "electric_motor": {
+      "Kulibin": {
+        "vente": 500
+      }
+    },
+    "energy_bar": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "faded_coin": {
+      "Kulibin": {
+        "vente": 1
+      }
+    },
+    "field_telephone_ta57": {
+      "Kulibin": {
+        "vente": 5000
+      }
+    },
+    "filter_cartridge": {
+      "The Komendant": {
+        "vente": 500
+      }
+    },
+    "fire_extinguisher": {
+      "Kulibin": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "fire_starter": {
+      "The Komendant": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "fizzy_drink": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "flashlight": {
+      "Kulibin": {
+        "achat": 800,
+        "vente": 400
+      }
+    },
+    "frag_grenade": {
+      "Kulibin": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "fuel_canister": {
+      "Kulibin": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "fuse": {
+      "Kulibin": {
+        "vente": 150
+      }
+    },
+    "gas_mask": {
+      "The Komendant": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "geiger_counter": {
+      "The Komendant": {
+        "achat": 4000,
+        "vente": 2000
+      },
+      "Zhanna": {
+        "vente": 1320,
+        "troc": [
+          "2× Locket",
+          "2× Komandirskie Watch"
+        ]
+      }
+    },
+    "glass_jar": {
+      "Tamara Ivanovna": {
+        "vente": 25
+      }
+    },
+    "gold_crowns_tin": {
+      "Zhanna": {
+        "vente": 15000
+      }
+    },
+    "grapple_hook": {
+      "Kulibin": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "haloperidol": {
+      "Tamara Ivanovna": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "hammer": {
+      "Kulibin": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "harmonica": {
+      "The Komendant": {
+        "vente": 100
+      }
+    },
+    "hat": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "hazmat_boots": {
+      "The Komendant": {
+        "achat": 2500,
+        "vente": 1250
+      }
+    },
+    "hazmat_chestplate": {
+      "The Komendant": {
+        "achat": 2500,
+        "vente": 1250
+      }
+    },
+    "hazmat_helmet": {
+      "The Komendant": {
+        "achat": 2500,
+        "vente": 1250
+      }
+    },
+    "hazmat_leggings": {
+      "The Komendant": {
+        "achat": 2500,
+        "vente": 1250
+      }
+    },
+    "heavy_helmet": {
+      "The Komendant": {
+        "achat": 10000,
+        "vente": 5000,
+        "troc": [
+          "1× Fuel Canister",
+          "2× Vodka"
+        ]
+      }
+    },
+    "homemade_arrow": {
+      "Kulibin": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "hoodie": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "insulating_tape": {
+      "Kulibin": {
+        "achat": 300,
+        "vente": 100
+      }
+    },
+    "ir_thermometer": {
+      "Tamara Ivanovna": {
+        "achat": 5000,
+        "vente": 2500
+      }
+    },
+    "izh43": {
+      "Kulibin": {
+        "achat": 1200,
+        "vente": 600
+      }
+    },
+    "izh81": {
+      "Kulibin": {
+        "achat": 3000,
+        "vente": 1500
+      }
+    },
+    "jeans": {
+      "The Komendant": {
+        "vente": 100
+      }
+    },
+    "kasha_jar": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "kedr": {
+      "Kulibin": {
+        "achat": 4000,
+        "vente": 2000
+      }
+    },
+    "key_d03_armoury": {
+      "Zhanna": {
+        "vente": 1500
+      }
+    },
+    "key_d03_cashier": {
+      "Zhanna": {
+        "vente": 300
+      }
+    },
+    "key_d03_cellar_14": {
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "key_d03_cellar_9": {
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "key_d03_cells": {
+      "Zhanna": {
+        "vente": 300
+      }
+    },
+    "key_d03_chairman": {
+      "Zhanna": {
+        "vente": 400
+      }
+    },
+    "key_d03_chief_office": {
+      "Zhanna": {
+        "vente": 500
+      }
+    },
+    "key_d03_director": {
+      "Zhanna": {
+        "vente": 400
+      }
+    },
+    "key_d03_dispatcher": {
+      "Zhanna": {
+        "vente": 300
+      }
+    },
+    "key_d03_dom11_flat_27": {
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "key_d03_dom14_flat_14": {
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "key_d03_dom7_flat_17": {
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "key_d03_dom9_flat_10": {
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "key_d03_garage_12": {
+      "Zhanna": {
+        "vente": 150
+      }
+    },
+    "key_d03_garage_7": {
+      "Zhanna": {
+        "vente": 150
+      }
+    },
+    "key_d03_garage_9": {
+      "Zhanna": {
+        "vente": 150
+      }
+    },
+    "key_d03_morgue": {
+      "Zhanna": {
+        "vente": 300
+      }
+    },
+    "key_d03_payroll": {
+      "Zhanna": {
+        "vente": 750
+      }
+    },
+    "key_d03_pharmacy": {
+      "Zhanna": {
+        "vente": 1250
+      }
+    },
+    "key_d03_roof": {
+      "Zhanna": {
+        "vente": 200
+      }
+    },
+    "key_d03_sacristy": {
+      "Zhanna": {
+        "vente": 600
+      }
+    },
+    "key_d03_security": {
+      "Zhanna": {
+        "vente": 1250
+      }
+    },
+    "key_d03_snt_board": {
+      "Zhanna": {
+        "vente": 250
+      }
+    },
+    "key_d03_substation": {
+      "Zhanna": {
+        "vente": 750
+      }
+    },
+    "key_d03_warehouse_cage": {
+      "Zhanna": {
+        "vente": 300
+      }
+    },
+    "leather_gloves": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "light_bulb": {
+      "Kulibin": {
+        "achat": 75,
+        "vente": 25
+      }
+    },
+    "lighter": {
+      "The Komendant": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "locket": {
+      "Zhanna": {
+        "vente": 600
+      }
+    },
+    "lockpick": {
+      "Zhanna": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "machete": {
+      "Kulibin": {
+        "achat": 500,
+        "vente": 250
+      }
+    },
+    "machine_oil": {
+      "Kulibin": {
+        "vente": 150
+      }
+    },
+    "makarov": {
+      "Kulibin": {
+        "achat": 800,
+        "vente": 400
+      }
+    },
+    "map": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "matches": {
+      "The Komendant": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "medal_courage": {
+      "Zhanna": {
+        "vente": 1000
+      }
+    },
+    "medic_kit": {
+      "Tamara Ivanovna": {
+        "achat": 4000,
+        "vente": 2000
+      },
+      "Zhanna": {
+        "achat": 6000,
+        "vente": 1320
+      }
+    },
+    "medical_scissors": {
+      "Tamara Ivanovna": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "medkit": {
+      "Tamara Ivanovna": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "militsiya_boots": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "militsiya_helmet": {
+      "The Komendant": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "militsiya_trousers": {
+      "The Komendant": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "militsiya_vest": {
+      "The Komendant": {
+        "achat": 3000,
+        "vente": 1500
+      }
+    },
+    "miner_hard_hat": {
+      "The Komendant": {
+        "achat": 1200,
+        "vente": 600
+      }
+    },
+    "mk52_calculator": {
+      "Kulibin": {
+        "vente": 9000
+      }
+    },
+    "mosin": {
+      "Kulibin": {
+        "achat": 8000,
+        "vente": 4000
+      }
+    },
+    "mosin_obrez": {
+      "Kulibin": {
+        "achat": 6000,
+        "vente": 3000
+      },
+      "Zhanna": {
+        "vente": 1980,
+        "troc": [
+          "1× Armenian Brandy",
+          "4× Medal for Courage"
+        ]
+      }
+    },
+    "motorcycle_helmet": {
+      "The Komendant": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "multi_tool": {
+      "Kulibin": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "multimeter_ts4342": {
+      "Kulibin": {
+        "vente": 4000
+      }
+    },
+    "music_player": {
+      "Kulibin": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "nail_baseball_bat": {
+      "Kulibin": {
+        "achat": 500,
+        "vente": 250
+      }
+    },
+    "nail_strip": {
+      "Kulibin": {
+        "achat": 10,
+        "vente": 5
+      }
+    },
+    "nail_strip_hardened": {
+      "Kulibin": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "nailgun": {
+      "Kulibin": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "nanomachines_syringe": {
+      "Tamara Ivanovna": {
+        "vente": 4000
+      }
+    },
+    "night_vision_goggles": {
+      "Kulibin": {
+        "achat": 6000,
+        "vente": 3000
+      }
+    },
+    "old_boot": {
+      "Kulibin": {
+        "vente": 5
+      }
+    },
+    "optic_kashtan": {
+      "Kulibin": {
+        "achat": 3500,
+        "vente": 1750
+      }
+    },
+    "optic_posp": {
+      "Kulibin": {
+        "vente": 4500
+      }
+    },
+    "optic_posp_3_12": {
+      "Kulibin": {
+        "vente": 5500
+      }
+    },
+    "optic_pso1": {
+      "Kulibin": {
+        "vente": 3500
+      }
+    },
+    "optic_pu": {
+      "Kulibin": {
+        "achat": 4000,
+        "vente": 2000
+      }
+    },
+    "pack_carlboro": {
+      "Kulibin": {
+        "vente": 1000
+      },
+      "Nina Petrovna": {
+        "achat": 1100,
+        "vente": 1000
+      },
+      "Tamara Ivanovna": {
+        "vente": 1000
+      },
+      "The Komendant": {
+        "vente": 1000
+      },
+      "Zhanna": {
+        "vente": 1000
+      }
+    },
+    "pack_lucky_strife": {
+      "Kulibin": {
+        "vente": 100
+      },
+      "Nina Petrovna": {
+        "achat": 110,
+        "vente": 100
+      },
+      "Tamara Ivanovna": {
+        "vente": 100
+      },
+      "The Komendant": {
+        "vente": 100
+      },
+      "Zhanna": {
+        "vente": 100
+      }
+    },
+    "pack_sobriety": {
+      "Kulibin": {
+        "vente": 10000
+      },
+      "Nina Petrovna": {
+        "achat": 11000,
+        "vente": 10000
+      },
+      "Tamara Ivanovna": {
+        "vente": 10000
+      },
+      "The Komendant": {
+        "vente": 10000
+      },
+      "Zhanna": {
+        "vente": 10000
+      }
+    },
+    "painkiller": {
+      "Tamara Ivanovna": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "paracord": {
+      "Kulibin": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "petushok_beanie": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "pickles_jar": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "planks": {
+      "Kulibin": {
+        "vente": 25
+      },
+      "The Komendant": {
+        "achat": 75
+      }
+    },
+    "plate_carrier": {
+      "The Komendant": {
+        "vente": 2000
+      }
+    },
+    "pliers": {
+      "Kulibin": {
+        "vente": 200
+      }
+    },
+    "police_vest": {
+      "The Komendant": {
+        "vente": 1500
+      }
+    },
+    "prototype_grenade": {
+      "Kulibin": {
+        "vente": 3000
+      }
+    },
+    "prussian_blue": {
+      "Tamara Ivanovna": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "r159_radio": {
+      "Kulibin": {
+        "vente": 12000
+      }
+    },
+    "radio": {
+      "Kulibin": {
+        "achat": 3000,
+        "vente": 1500
+      }
+    },
+    "rags": {
+      "Tamara Ivanovna": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "raven_feather": {
+      "Kulibin": {
+        "vente": 5
+      }
+    },
+    "rd54_pack": {
+      "The Komendant": {
+        "achat": 10000,
+        "vente": 5000,
+        "troc": [
+          "1× Fuel Canister",
+          "3× Vodka"
+        ]
+      }
+    },
+    "rebar_club": {
+      "Kulibin": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "reel_tape_recorder": {
+      "Kulibin": {
+        "vente": 8000
+      }
+    },
+    "respirator": {
+      "The Komendant": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "riot_helmet": {
+      "The Komendant": {
+        "vente": 1000
+      }
+    },
+    "rope": {
+      "Kulibin": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "rubber_boots": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "rubber_hose": {
+      "Kulibin": {
+        "achat": 450,
+        "vente": 150
+      }
+    },
+    "rusty_key": {
+      "Zhanna": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "rye_bread": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "sable_juggernaut_plate": {
+      "The Komendant": {
+        "vente": 15000
+      }
+    },
+    "saiga12": {
+      "Kulibin": {
+        "achat": 7500,
+        "vente": 3750
+      }
+    },
+    "samogon": {
+      "Tamara Ivanovna": {
+        "vente": 100
+      }
+    },
+    "scarf": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "screwdriver": {
+      "Kulibin": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "seeds": {
+      "The Komendant": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "sgushchyonka": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "shashka": {
+      "Kulibin": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "sheet_metal": {
+      "Kulibin": {
+        "achat": 600,
+        "vente": 200
+      }
+    },
+    "sidor": {
+      "The Komendant": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "signal_flare": {
+      "Kulibin": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "sleeping_bag": {
+      "The Komendant": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "smoke_grenade": {
+      "Kulibin": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "soap": {
+      "Tamara Ivanovna": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "soft_vest": {
+      "The Komendant": {
+        "achat": 800,
+        "vente": 400
+      }
+    },
+    "solar_charger": {
+      "Kulibin": {
+        "achat": 2000,
+        "vente": 1000
+      }
+    },
+    "splint": {
+      "Tamara Ivanovna": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "sprats": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "spsh44": {
+      "Kulibin": {
+        "achat": 1500,
+        "vente": 750
+      }
+    },
+    "steel_pipe": {
+      "Kulibin": {
+        "achat": 300,
+        "vente": 100
+      }
+    },
+    "sugar": {
+      "The Komendant": {
+        "vente": 150
+      }
+    },
+    "sunglasses": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "survivor_boots": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "survivor_chestplate": {
+      "The Komendant": {
+        "achat": 2500,
+        "vente": 1250
+      }
+    },
+    "survivor_helmet": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "survivor_leggings": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "svd": {
+      "Kulibin": {
+        "vente": 9000
+      }
+    },
+    "swiss_army_knife": {
+      "Kulibin": {
+        "achat": 300,
+        "vente": 150
+      }
+    },
+    "syringe": {
+      "Tamara Ivanovna": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "tactical_boots": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "tangled_wire": {
+      "Kulibin": {
+        "vente": 25
+      }
+    },
+    "tarpaulin": {
+      "The Komendant": {
+        "achat": 600,
+        "vente": 200
+      }
+    },
+    "tent": {
+      "The Komendant": {
+        "achat": 4000,
+        "vente": 2000
+      }
+    },
+    "tin_cuirass": {
+      "Kulibin": {
+        "achat": 3000,
+        "vente": 1500
+      }
+    },
+    "tin_greaves": {
+      "Kulibin": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "tin_helm": {
+      "Kulibin": {
+        "achat": 800,
+        "vente": 400
+      }
+    },
+    "tin_shells": {
+      "Kulibin": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "toilet_paper": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "torn_shorts": {
+      "The Komendant": {
+        "achat": 50,
+        "vente": 25
+      }
+    },
+    "tourist_rucksack": {
+      "The Komendant": {
+        "achat": 4000,
+        "vente": 2000
+      }
+    },
+    "tourniquet": {
+      "Tamara Ivanovna": {
+        "achat": 600,
+        "vente": 300
+      }
+    },
+    "towel": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "track_pants": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "trail_mix": {
+      "The Komendant": {
+        "achat": 20,
+        "vente": 10
+      }
+    },
+    "tshirt": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "usb_stick": {
+      "Kulibin": {
+        "vente": 500
+      }
+    },
+    "ushanka": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "vacuum_sealed_pork": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "vacuum_tube": {
+      "Kulibin": {
+        "vente": 200
+      }
+    },
+    "vacuum_tubes_box": {
+      "Kulibin": {
+        "vente": 6000
+      }
+    },
+    "valenki": {
+      "The Komendant": {
+        "achat": 500,
+        "vente": 250
+      }
+    },
+    "varenki_jeans": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "vatnye_shtany": {
+      "The Komendant": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "vdv_beret": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "video_card": {
+      "Kulibin": {
+        "vente": 20000
+      }
+    },
+    "vodka": {
+      "Tamara Ivanovna": {
+        "vente": 150
+      }
+    },
+    "walkie_talkie": {
+      "Kulibin": {
+        "achat": 4000,
+        "vente": 2000
+      }
+    },
+    "watch": {
+      "Zhanna": {
+        "achat": 1000,
+        "vente": 500
+      }
+    },
+    "water_bottle": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "water_purification_tablet": {
+      "Tamara Ivanovna": {
+        "achat": 33,
+        "vente": 17
+      }
+    },
+    "whistle": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "windbreaker_jacket": {
+      "The Komendant": {
+        "achat": 100,
+        "vente": 50
+      }
+    },
+    "work_shirt": {
+      "The Komendant": {
+        "achat": 200,
+        "vente": 100
+      }
+    },
+    "wrench": {
+      "Kulibin": {
+        "achat": 400,
+        "vente": 200
+      }
+    },
+    "zip_tie": {
+      "Kulibin": {
+        "achat": 10,
+        "vente": 5
+      }
+    }
+  },
+  "marche": {},
+  "noms": {
+    "abalakov_rucksack": "Abalakov Expedition Rucksack",
+    "activated_charcoal": "Karbolen",
+    "adhesive_plaster": "Plasters",
+    "ai2_kit": "AI-2 Kit",
+    "airdrop_flare": "Airdrop Flare",
+    "ak74": "AK-74",
+    "aks74u": "AKS-74U",
+    "ammo_12ga_buckshot": "12 ga Buckshot",
+    "ammo_12ga_flechette": "12 ga Flechette",
+    "ammo_12ga_slug": "12 ga Slug",
+    "ammo_26mm_flare": "26 mm Signal Flare",
+    "ammo_26mm_shot": "26 mm Homemade Shot",
+    "ammo_545x39": "5.45x39 Rounds",
+    "ammo_545x39_bp": "5.45x39 BP Rounds",
+    "ammo_762x54r": "7.62x54R Rounds",
+    "ammo_9x18": "9x18 Rounds",
+    "antibiotics": "Antibiotics",
+    "antifungal_ampoule": "Amphotericin B",
+    "antifungal_tablets": "Fluconazole",
+    "antiseptic_cream": "Brilliant Green",
+    "armored_trousers": "Armoured Trousers",
+    "army_boots": "Kirza Boots",
+    "army_helmet": "6B7 Helmet",
+    "army_kneepads": "Afghanka Trousers",
+    "army_ration": "IRP Ration Pack",
+    "army_vest": "6B5 Vest",
+    "assault_vest": "Assault Vest",
+    "aurel_test_kit": "Aurel Test Kit",
+    "avoska": "String Bag",
+    "axe": "Fire Axe",
+    "backpack": "School Backpack",
+    "bandage": "Bandage",
+    "bandana": "Bandana",
+    "baseball_bat": "Baseball Bat",
+    "battery": "Battery",
+    "beanie": "Beanie",
+    "bent_nail": "Bent Nail",
+    "bike_helmet": "Bike Helmet",
+    "binoculars": "BPTs 10x50 Binoculars",
+    "blueprint": "Blueprint",
+    "bolt_cutters": "Bolt Cutters",
+    "bolt_steel": "Steel Bolt",
+    "bolts": "Nuts and Bolts",
+    "book": "Book",
+    "bow": "Bow",
+    "brass_knuckles": "Brass Knuckles",
+    "brezent_jacket": "Brezent Jacket",
+    "brezent_trousers": "Brezent Trousers",
+    "broken_chain": "Broken Chain",
+    "broken_compass": "Broken Compass",
+    "canned_food_soup": "Buckwheat with Beef",
+    "canned_meat": "Tushonka",
+    "canned_vegetables": "Squash Caviar",
+    "car_battery": "Car Battery",
+    "car_keys": "Car Keys",
+    "cargo_pants": "Cargo Pants",
+    "cement_bag": "Cement",
+    "chainsaw": "Chainsaw",
+    "cigarette_carlboro": "Carlboro Cigarette",
+    "cigarette_lucky_strife": "Lucky Strife Cigarette",
+    "cigarette_sobriety": "Sobriety Cigarette",
+    "circuit_board": "Circuit Board",
+    "cognac": "Armenian Brandy",
+    "combat_helmet": "Combat Helmet",
+    "compass": "Compass",
+    "copper_tube": "Copper Tube",
+    "crate_army": "Army Crate",
+    "crate_bag": "Chelnok's Bag",
+    "crate_key_army": "Crate Seal Key",
+    "crate_key_bag": "Bag Padlock Key",
+    "crate_key_strongbox": "Strongbox Key",
+    "crate_strongbox": "Vovan's Strongbox",
+    "crossbow": "Crossbow",
+    "crossbow_bolt": "Crossbow Bolt",
+    "crowbar": "Crowbar",
+    "cult_hood": "Cult Hood",
+    "cult_robe": "Cult Robe",
+    "deck_of_cards": "Deck Of Cards",
+    "diary": "Diary",
+    "disinfectant": "Spirt",
+    "dollar_bill": "Dollar Bill",
+    "dollar_bundle": "Bundle of Dollars",
+    "dp5_radiometer": "DP-5 Radiometer",
+    "duct_tape": "Duct Tape",
+    "electric_motor": "Electric Motor",
+    "energy_bar": "Alyonka Chocolate",
+    "extraction_flare": "Extraction Flare",
+    "faded_coin": "Old Coins",
+    "family_photos": "Family Photos",
+    "field_telephone_ta57": "TA-57 Field Telephone",
+    "filter_cartridge": "Filter Cartridge",
+    "fire_extinguisher": "Fire Extinguisher",
+    "fire_starter": "Fire Starter",
+    "fizzy_drink": "Buratino Lemonade",
+    "flashlight": "Flashlight",
+    "frag_grenade": "Frag Grenade",
+    "fuel_canister": "Fuel Canister",
+    "fuse": "Fuse",
+    "gas_mask": "Gas Mask",
+    "geiger_counter": "Geiger Counter",
+    "glass_jar": "Glass Jar",
+    "gold_crowns_tin": "Gold Crowns in a Tin",
+    "grapple_hook": "Grappling Hook",
+    "haloperidol": "Haloperidol",
+    "hammer": "Hammer",
+    "harmonica": "Harmonica",
+    "hat": "Hat",
+    "hazmat_boots": "Hazmat Boots",
+    "hazmat_chestplate": "Hazmat Jacket",
+    "hazmat_helmet": "Hazmat Hood",
+    "hazmat_leggings": "Hazmat Trousers",
+    "heavy_helmet": "Heavy Helmet",
+    "homemade_arrow": "Homemade Arrow",
+    "hoodie": "Hoodie",
+    "hv_fuse": "HV Fuse",
+    "insect_repellent": "Insect Repellent",
+    "insulating_tape": "Insulating Tape",
+    "ir_thermometer": "IR Thermometer",
+    "izh43": "IZh-43 Sawn-off",
+    "izh81": "IZh-81 Pump Shotgun",
+    "jeans": "Jeans",
+    "kasha_jar": "Jar of Kasha",
+    "kedr": "Kedr SMG",
+    "key_d03_armoury": "Armoury Key",
+    "key_d03_cashier": "Ticket Office Key",
+    "key_d03_cellar_14": "Dom 14 Cellar Key",
+    "key_d03_cellar_9": "Dom 9 Cellar Key",
+    "key_d03_cells": "Cell Keys",
+    "key_d03_chairman": "Chairman's Office Key",
+    "key_d03_chief_office": "Chief's Office Key",
+    "key_d03_director": "Director's Office Key",
+    "key_d03_dispatcher": "Dispatcher's Key",
+    "key_d03_dom11_flat_27": "Dom 11 Flat 27 Key",
+    "key_d03_dom14_flat_14": "Dom 14 Flat 14 Key",
+    "key_d03_dom7_flat_17": "Dom 7 Flat 17 Key",
+    "key_d03_dom9_flat_10": "Dom 9 Flat 10 Key",
+    "key_d03_garage_12": "Garage 12 Key",
+    "key_d03_garage_7": "Garage 7 Key",
+    "key_d03_garage_9": "Garage 9 Key",
+    "key_d03_morgue": "Morgue Padlock Key",
+    "key_d03_payroll": "Payroll Container Key",
+    "key_d03_pharmacy": "Pharmacy Store Key",
+    "key_d03_roof": "Roof Hatch Keys",
+    "key_d03_sacristy": "Sacristy Key",
+    "key_d03_security": "Security Room Key",
+    "key_d03_snt_board": "Board House Key",
+    "key_d03_substation": "Substation Key",
+    "key_d03_warehouse_cage": "Warehouse Cage Key",
+    "leather_gloves": "Leather Gloves",
+    "light_bulb": "Light Bulb",
+    "lighter": "Lighter",
+    "locket": "Locket",
+    "lockpick": "Lockpick",
+    "machete": "Machete",
+    "machine_oil": "Machine Oil",
+    "makarov": "Makarov Pistol",
+    "map": "Map",
+    "matches": "Matches",
+    "medal_courage": "Medal for Courage",
+    "medic_kit": "Surgical Kit",
+    "medical_scissors": "Medical Scissors",
+    "medkit": "Car First-Aid Kit",
+    "melted_candle": "Melted Candle",
+    "militsiya_boots": "Militsiya Boots",
+    "militsiya_helmet": "Sfera Helmet",
+    "militsiya_trousers": "Militsiya Trousers",
+    "militsiya_vest": "Militsiya Vest",
+    "miner_hard_hat": "Miner's Hard Hat",
+    "mk52_calculator": "Elektronika MK-52",
+    "moldy_bread": "Mouldy Bread",
+    "mosin": "Mosin Rifle",
+    "mosin_obrez": "Mosin Obrez",
+    "motorcycle_helmet": "Motorcycle Helmet",
+    "multi_tool": "Multi Tool",
+    "multimeter_ts4342": "Ts4342 Multimeter",
+    "music_player": "Music Player",
+    "nail_baseball_bat": "Nailed Bat",
+    "nail_strip": "Nail Strip",
+    "nail_strip_hardened": "Hardened Nail Strip",
+    "nailgun": "Nailgun",
+    "nanomachines_syringe": "Nanomachines Syringe",
+    "night_vision_goggles": "PNV-57 Night Vision Goggles",
+    "old_boot": "Old Boot",
+    "optic_kashtan": "1P78 \"Kashtan\" Scope",
+    "optic_posp": "POSP 8x42V Scope",
+    "optic_posp_3_12": "POSP 3-12x42V Scope",
+    "optic_pso1": "PSO-1 Scope",
+    "optic_pu": "PU Scope",
+    "pack_carlboro": "Pack of Carlboro",
+    "pack_carlboro_empty": "Empty Carlboro Box",
+    "pack_carlboro_open": "Opened Pack of Carlboro",
+    "pack_lucky_strife": "Pack of Lucky Strife",
+    "pack_lucky_strife_empty": "Empty Lucky Strife Box",
+    "pack_lucky_strife_open": "Opened Pack of Lucky Strife",
+    "pack_sobriety": "Pack of Sobriety",
+    "pack_sobriety_empty": "Empty Sobriety Box",
+    "pack_sobriety_open": "Opened Pack of Sobriety",
+    "painkiller": "Analgin",
+    "paracord": "Paracord",
+    "petushok_beanie": "Petushok Hat",
+    "pickles_jar": "Jar of Pickles",
+    "planks": "Planks",
+    "plate_carrier": "Plate Carrier",
+    "pliers": "Pliers",
+    "police_vest": "Police Vest",
+    "post_apo_shield": "Scrap Shield",
+    "prototype_grenade": "Prototype Grenade",
+    "prussian_blue": "Ferrocin",
+    "r159_radio": "R-159 Field Radio",
+    "radio": "Radio",
+    "rags": "Rags",
+    "raven_feather": "Raven Feather",
+    "rd54_pack": "RD-54 Paratrooper Pack",
+    "rebar_club": "Rebar Club",
+    "reel_tape_recorder": "Mayak Tape Recorder",
+    "respirator": "Lepestok Respirator",
+    "riot_helmet": "Riot Helmet",
+    "rope": "Rope",
+    "rubber_boots": "Rubber Boots",
+    "rubber_hose": "Rubber Hose",
+    "rusty_key": "Rusty Key",
+    "rye_bread": "Rye Bread",
+    "sable_juggernaut_plate": "Sable Juggernaut Plate",
+    "saiga12": "Saiga-12",
+    "samogon": "Samogon",
+    "scarf": "Scarf",
+    "screwdriver": "Screwdriver",
+    "scrip_note": "Scrip Note",
+    "seeds": "Seeds",
+    "sgushchyonka": "Condensed Milk",
+    "shashka": "Shashka",
+    "sheet_metal": "Sheet Metal",
+    "sidor": "Soldier's Duffel",
+    "signal_flare": "Signal Flare",
+    "sleeping_bag": "Sleeping Bag",
+    "smoke_grenade": "Smoke Grenade",
+    "soap": "Soap",
+    "soft_vest": "Soft Vest",
+    "solar_charger": "Solar Charger",
+    "splint": "Splint",
+    "sprats": "Sprats in Oil",
+    "spsh44": "SPSh-44 Flare Pistol",
+    "steel_pipe": "Steel Pipe",
+    "sugar": "Sugar",
+    "sunglasses": "Sunglasses",
+    "survivor_boots": "Survivor Boots",
+    "survivor_chestplate": "Survivor Jacket",
+    "survivor_helmet": "Survivor Hood",
+    "survivor_leggings": "Survivor Trousers",
+    "svd": "SVD Dragunov",
+    "swiss_army_knife": "Swiss Army Knife",
+    "syringe": "Promedol Syrette",
+    "tactical_boots": "Tactical Boots",
+    "tangled_wire": "Tangled Wire",
+    "tarpaulin": "Tarpaulin",
+    "teddy_bear": "Teddy Bear",
+    "tent": "Tent",
+    "tin_cuirass": "Road Sign Cuirass",
+    "tin_greaves": "Car Door Greaves",
+    "tin_helm": "Pot Helm",
+    "tin_shells": "Tin Shells",
+    "toilet_paper": "Toilet Paper",
+    "tooth_brush": "Tooth Brush",
+    "torn_shorts": "Torn Shorts",
+    "tourist_rucksack": "Ermak Tourist Rucksack",
+    "tourniquet": "Esmarch Tourniquet",
+    "towel": "Towel",
+    "track_pants": "Track Pants",
+    "trail_mix": "Semechki",
+    "trash_bag": "Trash Bag",
+    "tshirt": "Futbolka",
+    "usb_stick": "Usb Stick",
+    "ushanka": "Ushanka",
+    "vacuum_sealed_pork": "Salo",
+    "vacuum_tube": "Vacuum Tube",
+    "vacuum_tubes_box": "Box of Vacuum Tubes",
+    "valenki": "Valenki",
+    "varenki_jeans": "Varyonki Jeans",
+    "vatnye_shtany": "Quilted Trousers",
+    "vdv_beret": "Paratrooper Beret",
+    "video_card": "Video Card",
+    "vodka": "Vodka",
+    "walkie_talkie": "Walkie Talkie",
+    "watch": "Komandirskie Watch",
+    "water_bottle": "Bottle of Water",
+    "water_purification_tablet": "Pantocid",
+    "whistle": "Whistle",
+    "windbreaker_jacket": "Windbreaker Jacket",
+    "wooden_cross": "Wooden Cross",
+    "work_shirt": "Work Shirt",
+    "wrench": "Heavy Wrench",
+    "zip_tie": "Zip Tie"
+  },
+  "butins": {
+    "adhesive_plaster": [
+      {
+        "creature": "Rager",
+        "chance": 0.15
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.15
+      }
+    ],
+    "ammo_12ga_buckshot": [
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.18
+      }
+    ],
+    "ammo_9x18": [
+      {
+        "creature": "Cultist",
+        "chance": 0.04
+      }
+    ],
+    "antifungal_ampoule": [
+      {
+        "creature": "Cultist",
+        "chance": 0.03
+      },
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.03
+      }
+    ],
+    "antifungal_tablets": [
+      {
+        "creature": "Cultist",
+        "chance": 0.12
+      },
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.12
+      },
+      {
+        "creature": "Puffball",
+        "chance": 0.05
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.03
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.03
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.03
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.03
+      }
+    ],
+    "avoska": [
+      {
+        "creature": "Gribnik",
+        "chance": 0.05
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.05
+      }
+    ],
+    "bandage": [
+      {
+        "creature": "Rager",
+        "chance": 0.06
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.06
+      },
+      {
+        "creature": "Puffball",
+        "chance": 0.04
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.033
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.027
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.027
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.027
+      }
+    ],
+    "bandana": [
+      {
+        "creature": "Rager",
+        "chance": 0.25
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.25
+      }
+    ],
+    "bent_nail": [
+      {
+        "creature": "Climber",
+        "chance": 0.2
+      },
+      {
+        "creature": "Climber (hanging)",
+        "chance": 0.2
+      },
+      {
+        "creature": "Puffball",
+        "chance": 0.2
+      },
+      {
+        "creature": "Rager",
+        "chance": 0.15
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.15
+      }
+    ],
+    "binoculars": [
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.02
+      }
+    ],
+    "broken_compass": [
+      {
+        "creature": "Gribnik",
+        "chance": 0.1
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.1
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.1
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.08
+      }
+    ],
+    "cigarette_sobriety": [
+      {
+        "creature": "Rager",
+        "chance": 0.35
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.35
+      },
+      {
+        "creature": "Puffball",
+        "chance": 0.3
+      },
+      {
+        "creature": "Kapkan",
+        "chance": 0.25
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.18
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.15
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.15
+      },
+      {
+        "creature": "Climber",
+        "chance": 0.12
+      },
+      {
+        "creature": "Climber (hanging)",
+        "chance": 0.12
+      }
+    ],
+    "compass": [
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.05
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.03
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.03
+      }
+    ],
+    "cult_hood": [
+      {
+        "creature": "Cultist",
+        "chance": 0.08
+      },
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.08
+      }
+    ],
+    "cult_robe": [
+      {
+        "creature": "Cultist",
+        "chance": 0.06
+      },
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.06
+      }
+    ],
+    "diary": [
+      {
+        "creature": "The Lady",
+        "chance": 0.06
+      }
+    ],
+    "family_photos": [
+      {
+        "creature": "The Lady",
+        "chance": 0.4
+      },
+      {
+        "creature": "Rager",
+        "chance": 0.05
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.05
+      }
+    ],
+    "fire_starter": [
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.1
+      }
+    ],
+    "harmonica": [
+      {
+        "creature": "Drowner",
+        "chance": 0.04
+      }
+    ],
+    "kasha_jar": [
+      {
+        "creature": "The Lady",
+        "chance": 0.12
+      }
+    ],
+    "lighter": [
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.2
+      },
+      {
+        "creature": "Rager",
+        "chance": 0.15
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.15
+      },
+      {
+        "creature": "Drowner",
+        "chance": 0.12
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.1
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.08
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.08
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.08
+      }
+    ],
+    "locket": [
+      {
+        "creature": "The Lady",
+        "chance": 0.15
+      }
+    ],
+    "makarov": [
+      {
+        "creature": "Cultist",
+        "chance": 0.01
+      }
+    ],
+    "matches": [
+      {
+        "creature": "Kapkan",
+        "chance": 0.15
+      }
+    ],
+    "medal_courage": [
+      {
+        "creature": "The Lady",
+        "chance": 0.05
+      },
+      {
+        "creature": "Rager",
+        "chance": 0.03
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.03
+      }
+    ],
+    "melted_candle": [
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.6
+      },
+      {
+        "creature": "Cultist",
+        "chance": 0.4
+      }
+    ],
+    "moldy_bread": [
+      {
+        "creature": "Cultist",
+        "chance": 0.25
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.25
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.25
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.25
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.2
+      }
+    ],
+    "old_boot": [
+      {
+        "creature": "Drowner",
+        "chance": 0.08
+      }
+    ],
+    "pack_sobriety_empty": [
+      {
+        "creature": "Rager",
+        "chance": 0.2
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.2
+      }
+    ],
+    "pack_sobriety_open": [
+      {
+        "creature": "Drowner",
+        "chance": 0.15
+      }
+    ],
+    "paracord": [
+      {
+        "creature": "Drowner",
+        "chance": 0.1
+      }
+    ],
+    "pickles_jar": [
+      {
+        "creature": "The Lady",
+        "chance": 0.2
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.08
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.08
+      }
+    ],
+    "rope": [
+      {
+        "creature": "Cultist",
+        "chance": 0.15
+      }
+    ],
+    "rusty_key": [
+      {
+        "creature": "The Lady",
+        "chance": 0.6
+      },
+      {
+        "creature": "Kapkan",
+        "chance": 0.12
+      },
+      {
+        "creature": "Rager",
+        "chance": 0.12
+      },
+      {
+        "creature": "Rager (asleep)",
+        "chance": 0.12
+      },
+      {
+        "creature": "Puffball",
+        "chance": 0.1
+      },
+      {
+        "creature": "Climber",
+        "chance": 0.06
+      },
+      {
+        "creature": "Climber (hanging)",
+        "chance": 0.06
+      }
+    ],
+    "rye_bread": [
+      {
+        "creature": "Cultist",
+        "chance": 0.45
+      },
+      {
+        "creature": "Cultist (censer)",
+        "chance": 0.35
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.15
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.15
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.15
+      },
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.12
+      },
+      {
+        "creature": "The Lady",
+        "chance": 0.1
+      },
+      {
+        "creature": "Kapkan",
+        "chance": 0.1
+      }
+    ],
+    "samogon": [
+      {
+        "creature": "Drowner",
+        "chance": 0.08
+      },
+      {
+        "creature": "The Lady",
+        "chance": 0.08
+      },
+      {
+        "creature": "Kapkan",
+        "chance": 0.05
+      }
+    ],
+    "scarf": [
+      {
+        "creature": "Gribnik",
+        "chance": 0.06
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.06
+      }
+    ],
+    "scrip_note": [
+      {
+        "creature": "Puffball",
+        "chance": 0.1
+      }
+    ],
+    "sgushchyonka": [
+      {
+        "creature": "The Lady",
+        "chance": 0.25
+      }
+    ],
+    "sprats": [
+      {
+        "creature": "Drowner",
+        "chance": 0.35
+      }
+    ],
+    "swiss_army_knife": [
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.25
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.2
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.2
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.2
+      }
+    ],
+    "tangled_wire": [
+      {
+        "creature": "Climber",
+        "chance": 0.15
+      },
+      {
+        "creature": "Climber (hanging)",
+        "chance": 0.15
+      },
+      {
+        "creature": "Puffball",
+        "chance": 0.15
+      },
+      {
+        "creature": "Kapkan",
+        "chance": 0.1
+      }
+    ],
+    "vodka": [
+      {
+        "creature": "Drowner",
+        "chance": 0.12
+      }
+    ],
+    "watch": [
+      {
+        "creature": "Drowner",
+        "chance": 0.05
+      }
+    ],
+    "water_bottle": [
+      {
+        "creature": "Gribnik (hunter)",
+        "chance": 0.12
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.1
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.1
+      },
+      {
+        "creature": "Gribnik (survivor)",
+        "chance": 0.1
+      }
+    ],
+    "wooden_cross": [
+      {
+        "creature": "The Lady",
+        "chance": 0.06
+      },
+      {
+        "creature": "Gribnik",
+        "chance": 0.04
+      },
+      {
+        "creature": "Gribnik (old woman)",
+        "chance": 0.04
+      }
+    ]
+  }
+}

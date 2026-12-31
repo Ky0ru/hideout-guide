@@ -1,0 +1,26 @@
+[
+ {
+  "consigne" : "Clé rouillée ou crochet",
+  "message" : "Verrouillé : une clé, ou un crochet et de la patience.",
+  "raids" : 1,
+  "x" : 46,
+  "y" : 67,
+  "z" : 290
+ },
+ {
+  "consigne" : "Lattes mal fixées : un pied-de-biche les soulève",
+  "message" : "",
+  "raids" : 1,
+  "x" : 19,
+  "y" : 67,
+  "z" : 243
+ },
+ {
+  "consigne" : "Clés de voiture ou pied-de-biche",
+  "message" : "Verrouillé : les clés, ou un pied-de-biche.",
+  "raids" : 1,
+  "x" : 308,
+  "y" : 65,
+  "z" : 451
+ }
+]
