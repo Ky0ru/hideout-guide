@@ -121,7 +121,9 @@ public final class StatsScreen extends Screen {
                 for (Stats.Sight s : sights) by.computeIfAbsent(s.mob(), k -> new ArrayList<>()).add(s);
                 by.entrySet().stream().sorted((a, b) -> b.getValue().size() - a.getValue().size()).forEach(e -> {
                     int n = e.getValue().size(), r = (int) e.getValue().stream().mapToLong(Stats.Sight::raid).distinct().count();
-                    out.add(new Row(Mobs.title(e.getKey()), Lang.t("croisé ", "met ") + n + Lang.t(" fois · ", n > 1 ? " times · " : " time · ") + raids(r), Mobs.icon(e.getKey()), null, e.getKey()));
+                    Containers.Kind k = Containers.bodies(Mobs.title(e.getKey()));
+                    String searched = k == null ? "" : " · " + k.opened() + (k.opened() > 1 ? Lang.t(" corps fouillés, vides ", " bodies searched, empty ") : Lang.t(" corps fouillé, vide ", " body searched, empty ")) + k.empty() + "/" + k.opened();
+                    out.add(new Row(Mobs.title(e.getKey()), Lang.t("croisé ", "met ") + n + Lang.t(" fois · ", n > 1 ? " times · " : " time · ") + raids(r) + searched, Mobs.icon(e.getKey()), null, e.getKey()));
                 });
             }
             default -> { }
@@ -280,9 +282,10 @@ public final class StatsScreen extends Screen {
     /** Un type de coffre : son nom, le nombre de fouilles, puis ses items du plus au moins fréquent. */
     static void loot(GuiGraphicsExtractor g, Font font, Containers.Kind k, int x, int y, int w, int names, int mouseX, int mouseY) {
         g.fill(x, y, x + w, y + 24, 0xFF22241D);
-        g.text(font, RaidLog.cut(font, k.name(), names - 8), x + 5, y + 3, Ui.TEXT);
-        g.text(font, k.opened() + (k.opened() > 1 ? Lang.t(" fouilles", " searches") : Lang.t(" fouille", " search")), x + 5, y + 14, Ui.MUTED);
-        int ix = x + names;
+        g.text(font, RaidLog.cut(font, k.name(), names - 8), x + 27, y + 3, Ui.TEXT);
+        g.text(font, k.opened() + (k.opened() > 1 ? Lang.t(" fouilles", " searches") : Lang.t(" fouille", " search")), x + 27, y + 14, Ui.MUTED);
+        Looted.icon(g, k.model(), 22, x + 1, y + 1);
+        int ix = x + names + 22;
         // Les fouilles sans rien d'abord : elles comptent dans tous les taux de la ligne.
         String none = k.items().isEmpty() ? Lang.t("toujours vide", "always empty") : Lang.t("Vide ", "Empty ") + (k.opened() < 5 ? k.empty() + "/" + k.opened() : Math.round(100f * k.empty() / k.opened()) + "%");
         g.text(font, none, ix, y + 8, k.empty() > 0 ? 0xFFFF9A5C : Ui.MUTED);

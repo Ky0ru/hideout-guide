@@ -17,3 +17,5 @@
 112 500 | Sortie payante, 100 kopecks | 258 80 | 1798671625328
 112 500 | Sortie sans sac | 373 362 | 1798671625328
 112 500 | Sortie gratuite | 4 240 | 1798678655622
+330 18 | Sortie gratuite | 420 301 | 1798685073354
+497 468 | Sortie gratuite | 507 129 | 1798687438066

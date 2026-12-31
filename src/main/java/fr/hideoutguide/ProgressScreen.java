@@ -457,7 +457,12 @@ public final class ProgressScreen extends Screen {
         String worth = r.sorti ? RaidLog.signed(r.valeur) + " kop." : r.perdu > 0 ? "-" + ItemBase.format(r.perdu) + " kop." : "";
         g.text(font, worth, x + 11 + font.width(result) + 10, y + 7, Ui.TEXT);
         double walked = r.distance();
-        g.text(font, date(r.fin) + " · " + r.minutes + " min" + (walked > 0 ? " · " + Math.round(walked) + " m" : ""), x + 11, y + 22, Ui.MUTED);
+        String when = date(r.fin) + " · " + r.minutes + " min" + (walked > 0 ? " · " + Math.round(walked) + " m" : ""), with = Allies.label(r.groupe);
+        g.text(font, when, x + 11, y + 22, Ui.MUTED);
+        int tx = x + 11 + font.width(result) + 10 + font.width(worth) + 10;
+        with = cut(with, 110);
+        g.text(font, with, tx, y + 7, Allies.tone(r.groupe));
+        int texts = Math.max(tx + font.width(with), x + 11 + font.width(when)) + 8;
         // Rien à montrer pour un compteur à zéro.
         int ix = x + w - 8;
         Object[][] counts = {{Run.CHEST, net.minecraft.world.item.Items.CHEST, Lang.t("Conteneurs fouillés", "Containers searched")}, {Run.BODY, net.minecraft.world.item.Items.SKELETON_SKULL, Lang.t("Corps fouillés", "Bodies searched")},
@@ -475,7 +480,7 @@ public final class ProgressScreen extends Screen {
             if (mouseX >= ix && mouseX < ix + 26 && mouseY >= y + 9 && mouseY < y + 29) g.setComponentTooltipForNextFrame(font, List.of(Component.literal(c[2] + " : " + n)), mouseX, mouseY);
             ix -= 9;
         }
-        int room = Math.min(r.utiles.size(), Math.max(0, (ix - x - 200) / 22));
+        int room = Math.min(r.utiles.size(), Math.max(0, (ix - texts) / 22));
         for (var e : r.utiles.entrySet().stream().limit(room).toList()) {
             ix -= 22;
             Ui.item(g, font, ItemIcons.find(e.getKey()), e.getValue(), false, ix, y + 9);

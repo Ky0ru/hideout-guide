@@ -20,7 +20,7 @@ final class Looted {
     /** Côté du carré noir ; le logo en occupe l'intérieur. */
     static final int BOX = 15;
 
-    record Spot(int x, int z, String name, String model, String mob, List<Map<String, Integer>> found) {}
+    record Spot(int x, int z, String name, String model, List<Map<String, Integer>> found) {}
 
     private record Group(int x, int y, List<Spot> spots) {}
 
@@ -55,7 +55,7 @@ final class Looted {
         }
         Group over = null;
         for (Group o : groups) {
-            icon(g, o.spots.getFirst(), o.x - BOX / 2, o.y - BOX / 2);
+            icon(g, o.spots.getFirst().model, BOX, o.x - BOX / 2, o.y - BOX / 2);
             if (o.spots.size() > 1) g.text(font, "" + o.spots.size(), o.x + BOX / 2 + 2 - font.width("" + o.spots.size()), o.y + 1, Ui.TEXT);
             if (Math.abs(mouseX - o.x) <= BOX / 2 && Math.abs(mouseY - o.y) <= BOX / 2) over = o;
         }
@@ -65,18 +65,14 @@ final class Looted {
         return true;
     }
 
-    private static void icon(GuiGraphicsExtractor g, Spot s, int x, int y) {
-        g.fill(x, y, x + BOX, y + BOX, 0xFF000000);
-        if (!s.mob.isEmpty() && !Mobs.icon(s.mob).isEmpty()) {
-            g.fill(x + 1, y + 1, x + BOX - 1, y + BOX - 1, 0xFF565B4C);
-            Mobs.draw(g, s.mob, x + 1, y + 1, BOX - 2);
-            return;
-        }
-        ItemStack icon = new ItemStack(s.model.equals("corps") ? Items.SKELETON_SKULL : Items.CHEST);
-        if (s.model.startsWith("hideout:")) icon.set(DataComponents.ITEM_MODEL, Identifier.parse(s.model));
+    /** Logo d'un lieu de fouille ; un coffre quand le serveur n'a pas de décor connu. */
+    static void icon(GuiGraphicsExtractor g, String model, int box, int x, int y) {
+        g.fill(x, y, x + box, y + box, 0xFF000000);
+        ItemStack icon = new ItemStack(Items.CHEST);
+        if (model.startsWith("hideout:")) icon.set(DataComponents.ITEM_MODEL, Identifier.parse(model));
         g.pose().pushMatrix();
         g.pose().translate(x + 1, y + 1);
-        g.pose().scale((BOX - 2) / 16f, (BOX - 2) / 16f);
+        g.pose().scale((box - 2) / 16f, (box - 2) / 16f);
         g.item(icon, 0, 0);
         g.pose().popMatrix();
     }

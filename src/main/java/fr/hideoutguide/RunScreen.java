@@ -319,6 +319,7 @@ public final class RunScreen extends Screen {
         else g.fill(x0, 9, x0 + font.width(outcome) + 8, 22, tone);
         g.text(font, outcome, x0 + 4, 12, raid.extracted() ? tone : Ui.TEXT);
         g.text(font, raid.minutes + " min", x0 + font.width(outcome) + 16, 12, Ui.MUTED);
+        g.text(font, Allies.label(raid.groupe), x0 + font.width(outcome) + 16 + font.width(raid.minutes + " min") + 10, 12, Allies.tone(raid.groupe));
         String worth = raid.extracted() ? RaidLog.signed(raid.valeur) + " kop." : (kept().isEmpty() ? Lang.t("Tout perdu : −", "All lost: −") : Lang.t("Perdu : −", "Lost: −")) + ItemBase.format(raid.fini == null ? raid.perdu : worth(raid.fini)) + " kop.";
         g.text(font, worth, width - SIDE - font.width(worth), 12, raid.extracted() && raid.valeur >= 0 ? Ui.GREEN : Ui.RED);
         String[][] stats = {{Lang.t("Mobs tués", "Mobs killed"), "" + raid.count(Run.KILL)}, {Lang.t("Corps", "Bodies"), "" + raid.count(Run.BODY)}, {Lang.t("Conteneurs", "Containers"), "" + raid.count(Run.CHEST)},

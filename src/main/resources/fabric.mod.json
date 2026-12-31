@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "hideoutguide",
-  "version": "0.22.0",
+  "version": "0.22.1",
   "name": "Hideout Guide",
   "description": "Indique en raid si un item est à garder, à garder pour plus tard ou à vendre.",
   "environment": "client",

@@ -24,6 +24,19 @@ public class BonusTest {
         check(Bonus.columns(List.of(p(0, 10, "Cuisine - Niveau 1/3"), p(2, 4, "Travaux"), p(3, 20, "Kacha"))).isEmpty(), "la page des travaux n'est pas prise pour des bonus");
         var n = Bonus.read(List.of(p(0, 0, "Alambic - Niveau 1"), p(3, 0, "→"), p(3, 13, "Consomme 1 de courant"), p(5, 4, "Fabrication"), p(6, 4, ""), p(6, 5, "\u0002Samogon"), p(7, 5, "\u0002Samogon"), p(9, 0, "Retour")));
         check(n != null && n.bonus().stream().map(Bonus.Line::texte).toList().equals(List.of("Consomme 1 de courant", "Fabrique : Samogon")), "rangée « Fabrication » : noms des items, sans carrés " + n);
+        check(new Bonus.Fuel("Kennel", 1, "Touchonka", "24h").equals(Bonus.fuel("Kennel", 1, "Fonctionne avec Touchonka (24h)")), "le chenil tourne à la Touchonka");
+        check(Bonus.fuel("Generator", 1, "Fonctionne avec Jerrican d'essence (120h) à pleine charge, moins si peu de courant est tiré").item().equals("Jerrican d'essence"), "carburant du générateur");
+        check(Bonus.fuel("Kennel", 1, "Fabrique : Ruban adhésif") == null, "une fabrication n'est pas un carburant");
+        var mob = box(10, Map.of("Vodka", 1)); mob.corps = true; var piece = box(10, Map.of("Vodka", 1)); piece.modele = "hideout:skin_figure/right_forearm";
+        check(Containers.moving(mob) && Containers.moving(piece) && !Containers.moving(box(10, Map.of("Vodka", 1))), "un mob n'est pas un lieu de fouille");
+        var car = new fr.hideoutguide.Locks.Lock(); car.consigne = "Clés de voiture ou pied-de-biche"; var door = new fr.hideoutguide.Locks.Lock(); door.consigne = "Clé rouillée ou crochet";
+        check(!fr.hideoutguide.Locks.sure(car, List.of()) && fr.hideoutguide.Locks.sure(car, List.of(car)) && fr.hideoutguide.Locks.sure(door, List.of()), "voiture fermée : seulement pour le raid en cours");
+        var team = new java.util.TreeSet<String>();
+        for (String s : List.of("Moi est prêt !", "Ami_1 est prêt !", "Ennemi est tombé", "Autre: Ennemi est prêt !", "Ennemi a rejoint la partie")) fr.hideoutguide.Allies.read(team, s, "Moi");
+        check(team.equals(java.util.Set.of("Ami_1")), "allié : seulement un membre du groupe prêt " + team);
+        fr.hideoutguide.Allies.read(team, "Ami_1 a quitté ton groupe.", "Moi");
+        check(team.isEmpty(), "allié parti du groupe : retiré");
+        check(fr.hideoutguide.Allies.label(null).isEmpty() && fr.hideoutguide.Allies.label(List.of()).equals("Solo") && fr.hideoutguide.Allies.label(List.of("A", "B")).equals("Avec A, B"), "raid solo ou à plusieurs");
         // Fouilles du mod et du joueur réunies, sans compter deux fois celles qui viennent de lui.
         var one = box(10, Map.of("Vodka", 1)); var both = box(10, Map.of("Vodka", 1)); both.contenus.add(Map.of("Fusible", 2)); var other = box(10, Map.of("Sucre", 1));
         var same = Containers.together(List.of(both), List.of(one));

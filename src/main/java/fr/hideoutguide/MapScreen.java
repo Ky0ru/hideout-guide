@@ -134,6 +134,7 @@ public final class MapScreen extends MapView {
             // Les départs seront nombreux : leur nom ne s'affiche qu'au survol.
             if (!p.spawn() || hovered) label(g, Exits.name(p), "", 0, px, py, hovered);
         }
+        Allies.big(minecraft, g, font, map);
         if (minecraft.player != null && GuideMap.active()) GuideMap.player(minecraft, g, map, 0, 0);
         // L'item cherché passe au-dessus de tout le reste.
         if (item != null) Looted.draw(g, font, map, 0, 0, width, height, null, item, inside(mouseX, mouseY) ? mouseX : -99, mouseY);

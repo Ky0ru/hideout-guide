@@ -100,6 +100,7 @@ public final class GuideMap {
 
     /** Le serveur vient d'annoncer le début du raid. */
     static void raidStarted(Minecraft mc) {
+        Allies.raidStarted();
         raid = mc.level;
     }
 
@@ -122,6 +123,7 @@ public final class GuideMap {
             if (level != null) save();
             level = mc.level;
             if (raid != level) raid = null;
+            if (known) Allies.raidOver();
             Exits.reset();
             Details.reset();
             Containers.reset();
@@ -138,7 +140,10 @@ public final class GuideMap {
         ticks++;
         scan(mc);
         arrive(mc.player.position());
-        if (!active()) return;
+        if (!active()) {
+            Containers.outside(mc);
+            return;
+        }
         if (arrival != null && atlas.current() != null) {
             BlockPos at = BlockPos.containing(arrival);
             arrival = null;
@@ -343,6 +348,7 @@ public final class GuideMap {
             }
         }
         if (HideoutGuide.data().soundMode() == 1) Echo.map(g, left + size() / 2f, top + size() / 2f, size() / 2f - 5);
+        Allies.mini(mc, g, mini, left, top, size());
         player(mc, g, mini, left, top);
         text(g, mc.font, mc.player.getBlockX() + " / " + mc.player.getBlockZ(), left, top + size() + 4, Hud.quiet());
     }

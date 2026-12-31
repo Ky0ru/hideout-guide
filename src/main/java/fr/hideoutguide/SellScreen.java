@@ -235,6 +235,34 @@ public final class SellScreen extends Screen {
     private static Map<String, List<Selling.Item>> plan;
     private static Map<String, Long> worth = Map.of();
 
+    private static long greeted;
+    private static int greets;
+    private static String greeting = "";
+
+    /** Marchand prévu que le joueur vise, à portée de main : la touche F est faite pour lui. Il en faut trois sur le serveur (il parle avant), six au plus. */
+    private static void greet(Minecraft mc, Screen screen) {
+        String who = null;
+        if (plan != null && screen == null && mc.player != null && mc.hitResult instanceof net.minecraft.world.phys.EntityHitResult hit) {
+            for (String t : plan.keySet()) {
+                Shelter.Mark m = Shelter.trader(t);
+                if (m != null && Math.hypot(m.x() - hit.getEntity().getX(), m.z() - hit.getEntity().getZ()) < 1.5 && Math.abs(m.y() - hit.getEntity().getY()) < 3) who = t;
+            }
+        }
+        if (who == null) {
+            greeting = "";
+            return;
+        }
+        long now = System.currentTimeMillis();
+        if (!who.equals(greeting)) {
+            greeting = who;
+            greets = 0;
+        }
+        if (greets >= 6 || now - greeted < 900) return;
+        greets++;
+        greeted = now;
+        net.minecraft.client.KeyMapping.click(com.mojang.blaze3d.platform.InputConstants.getKey(mc.options.keySwapOffhand.saveString()));
+    }
+
     static void message(String line) {
         if (running != null) running.message(line);
     }
@@ -251,7 +279,10 @@ public final class SellScreen extends Screen {
                 last = screen;
             }
         }
-        if (running == null) return;
+        if (running == null) {
+            greet(mc, screen);
+            return;
+        }
         if (mc.player == null || !(screen instanceof DialogScreen<?> menu)) running.stop(Lang.t("menu fermé", "menu closed"));
         else {
             if (screen != last) running.refreshed();
@@ -262,6 +293,8 @@ public final class SellScreen extends Screen {
         if (!running.over()) return;
         Selling r = running;
         running = null;
+        // Tout s'est bien passé : le menu se referme comme avec Échap.
+        if (r.problem() == null && mc.gui.screen() instanceof DialogScreen<?> done) done.onClose();
         HideoutGuide.toast(r.problem() == null ? Lang.t("Vente terminée", "Sale done") : Lang.t("Vente arrêtée : ", "Sale stopped: ") + r.problem(),
                 r.sold() + Lang.t(" vendus, +", " sold, +") + ItemBase.format(r.earned()) + " kop." + (r.left().isEmpty() ? "" : Lang.t(", reste ", ", left ") + r.left().size()));
     }
@@ -298,7 +331,7 @@ public final class SellScreen extends Screen {
             stops.add(new Stop(way + who + " · " + ItemBase.format(worth.getOrDefault(who, 0L)) + " kop.", far));
         });
         stops.sort(java.util.Comparator.comparingDouble(Stop::far));
-        String title = Lang.t("Vente prête : ouvre ces marchands", "Sale ready: open these traders");
+        String title = Lang.t("Vente prête : vise ces marchands de près", "Sale ready: look at these traders up close");
         int w = Math.max(mc.font.width(title), stops.stream().mapToInt(s -> mc.font.width(s.text)).max().orElse(0)) + 16, x = (g.guiWidth() - w) / 2, y = 24;
         Hud.panel(g, x, y, w, 18 + stops.size() * 11);
         g.text(mc.font, title, x + 8, y + 5, Ui.TITLE);

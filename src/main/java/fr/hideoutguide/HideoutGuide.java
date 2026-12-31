@@ -362,6 +362,7 @@ public final class HideoutGuide implements ClientModInitializer {
         if (mc.player == null) return;
         String line = text.replaceAll("§.|[\\p{Co}\\p{Cn}\\p{Cs}]", "").strip();
         SellScreen.message(line);
+        Allies.read(mc, line);
         if (line.matches("(?s)(Si tu meurs ou si ton temps|If you die or).*")) GuideMap.raidStarted(mc);
         else if (line.matches(java.util.regex.Pattern.quote(mc.getUser().getName()) + " (s'est extrait|(has )?extracted).*")) RaidLog.extracted(mc);
         else if (GuideMap.active()) {
@@ -447,12 +448,29 @@ public final class HideoutGuide implements ClientModInitializer {
         return !ids.isEmpty() && ids.stream().noneMatch(base::obtainable);
     }
 
+    /** Module déjà construit que cet item fait tourner, null sinon. */
+    static Bonus.Fuel feeds(String name) {
+        List<String> ids = null;
+        for (Bonus.Fuel f : Bonus.fuels()) {
+            if (progress.level(f.module()) < f.level()) continue;
+            if (GuideData.normalize(f.item()).equals(GuideData.normalize(name))) return f;
+            if (ids == null) ids = ItemIcons.ids(name);
+            if (ItemIcons.ids(f.item()).stream().anyMatch(ids::contains)) return f;
+        }
+        return null;
+    }
+
+    private static String feeding(Bonus.Fuel f) {
+        return Lang.t("Fait tourner : ", "Keeps running: ") + progress.shownModule(f.module()) + " (" + f.time() + ")";
+    }
+
     static Verdict verdict(String name) {
         List<Progress.Need> needs = progress.needs(name);
         if (!needs.isEmpty() && lootOnly(name)) return Verdict.IMPORTANT;
         if (!needs.isEmpty()) return needs.getFirst().now() ? Verdict.GARDER : Verdict.PLUS_TARD;
         GuideData.Entry e = data.find(name);
         if (e != null && e.verdict != null) return e.verdict;
+        if (feeds(name) != null) return Verdict.GARDER;
         if (!base.swaps(name).isEmpty()) return lootOnly(name) ? Verdict.ECHANGE : null;
         return useless(ItemIcons.ids(name)) ? Verdict.INUTILE : null;
     }
@@ -484,7 +502,9 @@ public final class HideoutGuide implements ClientModInitializer {
         int often = progress.levels(name);
         if (often >= 3) return Lang.t("Sert souvent : ", "Often needed: ") + often + Lang.t(" améliorations", " upgrades");
         Verdict v = verdict(name);
-        return v != null && v.wanted() ? v.label() : null;
+        if (v == null || !v.wanted()) return null;
+        Bonus.Fuel f = feeds(name);
+        return f != null ? feeding(f) : v.label();
     }
 
     static boolean trading() {
@@ -530,6 +550,8 @@ public final class HideoutGuide implements ClientModInitializer {
             String use = quest && build ? Lang.t("Utile pour quête et construction", "Needed for a quest and building") : quest ? Lang.t("Utile pour quête", "Needed for a quest") : Lang.t("Utile pour construction", "Needed for building");
             extra.add(Component.literal(use + (ItemIcons.ids(name).stream().anyMatch(base::later) ? Lang.t(", pas encore en vente chez toi", ", not on sale for you yet") : Lang.t(", aucun marchand n'en vend", ", no trader sells it"))).withStyle(s -> s.withColor(Verdict.IMPORTANT.color & 0xFFFFFF)));
         }
+        Bonus.Fuel feeds = feeds(name);
+        if (feeds != null) extra.add(Component.literal(feeding(feeds)).withStyle(s -> s.withColor(Verdict.GARDER.color & 0xFFFFFF)));
         List<String> swaps = base.swaps(name);
         if (!swaps.isEmpty()) extra.add(Component.literal(Lang.t("Trade : ", "Trade: ") + String.join(", ", swaps.stream().limit(open ? 6 : 2).toList()) + (!open && swaps.size() > 2 ? "…" : "")).withStyle(s -> s.withColor(Verdict.ECHANGE.color & 0xFFFFFF)));
         List<String> crafts = Recipes.brief(ids), made = Recipes.made(ids);
@@ -608,7 +630,18 @@ public final class HideoutGuide implements ClientModInitializer {
         return owned(like.getHoverName().getString());
     }
 
+    /** Sur le joueur, conteneur sécurisé compris. */
     static int owned(String name) {
+        int n = carried(name);
+        var safe = quests.safe();
+        if (safe == null) return n;
+        String key = GuideData.normalize(name);
+        for (var e : safe.entrySet()) if (GuideData.normalize(e.getKey()).equals(key)) n += e.getValue();
+        return n;
+    }
+
+    /** Dans l'inventaire seulement. */
+    static int carried(String name) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.player == null) return 0;
         String key = GuideData.normalize(name);

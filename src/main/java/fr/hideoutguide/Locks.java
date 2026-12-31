@@ -40,7 +40,8 @@ public final class Locks {
         public int raids = 1;
         public long dernier;
 
-        boolean car() {
+        /** L'état d'une voiture change à chaque raid ; celui d'une porte reste. */
+        public boolean car() {
             return icon(consigne + " " + message).equals("hideout:car_keys");
         }
     }
@@ -172,11 +173,21 @@ public final class Locks {
         }
     }
 
+    /** Une voiture vue fermée dans un autre raid peut être ouverte dans celui-ci. */
+    public static boolean sure(Lock l, List<Lock> session) {
+        return !l.car() || session.contains(l);
+    }
+
+    /** Voiture fouillée : elle n'est plus fermée, ou ne l'était pas. */
+    static void opened(int x, int y, int z) {
+        seen.removeIf(l -> l.car() && Math.abs(l.y - y) <= 3 && Math.hypot(l.x - x, l.z - z) <= 5);
+    }
+
     static List<Lock> here() {
         var area = GuideMap.atlas.current();
         if (area == null) return List.of();
-        List<Lock> out = new ArrayList<>(locks.stream().filter(l -> l.carte == area.id).toList());
-        for (Lock b : bundled) if (b.carte == area.id && out.stream().noneMatch(o -> same(o, b))) out.add(b);
+        List<Lock> out = new ArrayList<>(locks.stream().filter(l -> l.carte == area.id && sure(l, seen)).toList());
+        for (Lock b : bundled) if (!b.car() && b.carte == area.id && out.stream().noneMatch(o -> same(o, b))) out.add(b);
         return out;
     }
 
@@ -212,7 +223,7 @@ public final class Locks {
         }
         if (over == null) return;
         List<Component> tip = new ArrayList<>();
-        tip.add(Component.literal(Lang.t("Fermé", "Locked")).withStyle(ChatFormatting.GOLD));
+        tip.add(Component.literal(over.car() ? Lang.t("Fermée dans ce raid", "Locked this raid") : Lang.t("Fermé", "Locked")).withStyle(ChatFormatting.GOLD));
         if (!over.consigne.isEmpty()) tip.add(Component.literal(over.consigne));
         if (!over.message.isEmpty()) tip.add(Component.literal(over.message));
         tip.add(Component.literal(over.x + " / " + over.z + Lang.t(" · vu dans ", " · seen in ") + over.raids + (over.raids > 1 ? " raids" : " raid")).withStyle(ChatFormatting.GRAY));

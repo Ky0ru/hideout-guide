@@ -22,7 +22,7 @@ public final class RaidLog {
     private static long lastValue;
     /** Dernier inventaire vu pendant le raid, même menu ouvert. */
     private static Map<String, Integer> carried = Map.of();
-    private static Map<String, Integer> safeAtStart;
+    private static Map<String, Integer> safeAtStart, safeSeen;
     /** Raid perdu dont il reste à retirer ce que le joueur a gardé, et quand le faire. */
     private static Quests.Raid dead;
     private static long keptAt;
@@ -51,7 +51,8 @@ public final class RaidLog {
             startValue = lastValue = Bag.value();
             carried = start;
             safeAtStart = HideoutGuide.quests().safe();
-            dead = null;
+            dead = unchecked = null;
+            safeSeen = safeAtStart;
             seen.clear();
             seen.putAll(start);
         }
@@ -71,9 +72,12 @@ public final class RaidLog {
         Map<String, Integer> before = new HashMap<>(seen);
         seen.clear();
         seen.putAll(now);
+        // Un item sorti du conteneur sécurisé n'est pas une trouvaille.
+        Map<String, Integer> safe = HideoutGuide.quests().safe(), back = safe == null || safeSeen == null ? Map.of() : minus(safeSeen, safe);
+        safeSeen = safe;
         Map<String, Integer> gained = new HashMap<>();
         now.forEach((name, n) -> {
-            int more = n - before.getOrDefault(name, 0);
+            int more = n - before.getOrDefault(name, 0) - back.getOrDefault(name, 0);
             if (more <= 0) return;
             gained.put(name, more);
             picked(name, n);
@@ -104,6 +108,7 @@ public final class RaidLog {
     /** Le raid s'arrête sans extraction : mort, temps écoulé ou départ. */
     private static void lost() {
         Quests.Raid r = new Quests.Raid();
+        r.groupe = Allies.raid();
         r.fin = System.currentTimeMillis();
         r.minutes = (int) ((r.fin - startedAt) / 60_000);
         r.sorti = false;
@@ -143,13 +148,34 @@ public final class RaidLog {
         return out;
     }
 
+    /** Dernier raid, tant que le conteneur sécurisé n'a pas été rouvert depuis. */
+    private static Quests.Raid unchecked;
+
+    /** Première ouverture après un raid : c'est exactement ce que le conteneur contenait à la fin. */
+    static void secured(Map<String, Integer> items) {
+        Quests.Raid r = unchecked;
+        unchecked = null;
+        if (r == null || items.equals(r.securise)) return;
+        r.valeur -= sheltered(r);
+        store(r, items);
+        HideoutGuide.saveQuests();
+    }
+
+    /** Ce que valent les items mis à l'abri pendant le raid, moins ceux qui en ont été sortis. */
+    private static long sheltered(Quests.Raid r) {
+        return r.securise == null || safeAtStart == null ? 0 : RunScreen.worth(minus(r.securise, safeAtStart)) - RunScreen.worth(minus(safeAtStart, r.securise));
+    }
+
+    private static void store(Quests.Raid r, Map<String, Integer> items) {
+        r.securise = items;
+        // Un item mis à l'abri n'est plus sur le joueur, mais il l'a bien ramené.
+        if (items != null && safeAtStart != null) r.mis = minus(items, safeAtStart);
+        r.valeur += sheltered(r);
+    }
+
     private static void keep(Quests.Raid r) {
-        r.securise = HideoutGuide.quests().safe();
-        if (r.securise != null && safeAtStart != null) {
-            // Un item mis à l'abri n'est plus sur le joueur, mais il l'a bien ramené.
-            r.mis = minus(r.securise, safeAtStart);
-            r.valeur += RunScreen.worth(r.mis) - RunScreen.worth(minus(safeAtStart, r.securise));
-        }
+        store(r, HideoutGuide.quests().safe());
+        unchecked = r;
         Run.finish(r);
         r.carte = lastMap;
         reportAt = r.fin + 4000;
@@ -160,7 +186,7 @@ public final class RaidLog {
 
     /** Le joueur en a moins qu'au début du raid. */
     static boolean used(String name) {
-        return start != null && start.getOrDefault(name, 0) > HideoutGuide.owned(name);
+        return start != null && start.getOrDefault(name, 0) > HideoutGuide.carried(name);
     }
 
     private static Map<String, Integer> counts(Minecraft mc) {
@@ -181,6 +207,7 @@ public final class RaidLog {
     static void extracted(Minecraft mc) {
         if (start == null || mc.player == null) return;
         Quests.Raid r = new Quests.Raid();
+        r.groupe = Allies.raid();
         r.fin = System.currentTimeMillis();
         r.minutes = (int) ((r.fin - startedAt) / 60_000);
         r.valeur = Bag.value() - startValue;

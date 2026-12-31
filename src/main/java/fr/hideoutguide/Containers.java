@@ -61,7 +61,7 @@ public final class Containers {
     /** Part des fouilles où l'item était présent. */
     public record Rate(String item, int hits, int percent) {}
 
-    public record Kind(String name, int opened, int places, int empty, List<Rate> items) {}
+    public record Kind(String name, int opened, int places, int empty, List<Rate> items, String model) {}
 
     /** Fouille en cours : premier contenu vu dans chaque case, sans ce que le joueur y dépose. */
     private static Box open;
@@ -94,9 +94,14 @@ public final class Containers {
         }
     }
 
+    /** Mob, joueur ou airdrop : il change de place, l'endroit de son corps ne dit rien du lieu. */
+    public static boolean moving(Box b) {
+        return b.corps || b.modele.contains("skin_figure") || airdrop(b.titre);
+    }
+
     /** Coffres connus, sans les corps. */
     static long count() {
-        return all().stream().filter(b -> !b.corps).count();
+        return all().stream().filter(b -> !moving(b)).count();
     }
 
     static void reset() {
@@ -250,9 +255,15 @@ public final class Containers {
         }
     }
 
-    /** Le conteneur sécurisé garde ses items même après une mort. */
+    /** Hors raid, seul le conteneur sécurisé est lu : le joueur le range au hub et dans l'abri. */
+    static void outside(Minecraft mc) {
+        if (mc.gui.screen() instanceof AbstractContainerScreen<?> s && safe(title(s))) secure(mc, s);
+        else secured = 0;
+    }
+
+    /** Le conteneur sécurisé garde ses items même après une mort. En raid, le serveur coupe son titre : « Toi · Conteneur sécuri... ». */
     public static boolean safe(String title) {
-        return title.matches("(?i)(?:conteneur sécurisé|secure container).*");
+        return title.matches("(?i)(?:(?:toi|you)+ · )?(?:conteneur sécuri|secure contai).*");
     }
 
     private static int secured;
@@ -270,6 +281,7 @@ public final class Containers {
             ItemIcons.saw(name, slot.getItem());
             items.merge(name, slot.getItem().getCount(), Integer::sum);
         }
+        if (!GuideMap.active()) RaidLog.secured(items);
         if (items.equals(HideoutGuide.quests().safe())) return;
         HideoutGuide.quests().safe(items);
         HideoutGuide.saveQuests();
@@ -304,7 +316,18 @@ public final class Containers {
     private static boolean shown(AbstractContainerScreen<?> s) {
         String tab = tab(s);
         String dead = dead(tab);
-        return !bar(s) || !tab.isEmpty() && title(s).startsWith(dead.isEmpty() ? tab : dead);
+        return !bar(s) || !tab.isEmpty() && titled(title(s), dead.isEmpty() ? tab : dead);
+    }
+
+    /** Le serveur coupe les longs noms dans le titre : « Caisse de ravitaill... ». */
+    public static boolean titled(String title, String name) {
+        int cut = title.replace("…", "...").indexOf("...");
+        return title.startsWith(name) || cut > 3 && name.startsWith(title.substring(0, cut));
+    }
+
+    /** Caisse larguée : elle ne tombe jamais deux fois au même endroit. */
+    public static boolean airdrop(String name) {
+        return name.matches("(?i)airdrop.*|caisse de ravitaill.*|supply (?:crate|drop|box).*");
     }
 
     private static String title(Screen s) {
@@ -325,6 +348,11 @@ public final class Containers {
         target = null;
         if (b == null || !GuideMap.active() || System.currentTimeMillis() - usedAt > DELAY || targetAt.distanceTo(mc.player.position()) > 8) return;
         b.titre = bar(menu) ? tab(menu) : title(screen);
+        if (airdrop(b.titre)) {
+            b.corps = false;
+            b.nom = "";
+            b.modele = "hideout:airdrop_flare";
+        }
         b.corps |= corpse(b.titre);
         b.dernier = System.currentTimeMillis();
         // Un corps sans nom porte celui de la créature tuée au même endroit.
@@ -336,6 +364,7 @@ public final class Containers {
         if (RaidLog.running()) {
             moment = b.corps ? Run.body(mc, "", label(b)) : Run.chest(mc, label(b), b.modele, b.x, b.y, b.z);
         }
+        if (vehicle(b.modele)) Locks.opened(b.x, b.y, b.z);
         LOG.info("Fouille notée : {} {} {} « {} » {} {}{}", b.x, b.y, b.z, b.titre, b.type, b.modele, b.corps ? " (corps)" : "");
     }
 
@@ -421,6 +450,7 @@ public final class Containers {
     /** Nom lisible : celui du décor dans la langue du jeu, sinon le titre du menu. */
     private static String label(Box b) {
         if (b.corps && !b.nom.isEmpty()) return b.nom;
+        if (airdrop(b.titre)) return "Airdrop";
         if (Lang.french && vehicle(b.modele)) return car(b.modele);
         String key = "qore.items." + b.modele.substring(b.modele.indexOf(':') + 1) + ".name";
         if (!b.modele.isEmpty() && Language.getInstance().has(key)) return Language.getInstance().getOrDefault(key).replaceAll("\\s*\\((searchable|fouillable)\\)", "");
@@ -511,21 +541,31 @@ public final class Containers {
 
     /** Nombre de lieux où le joueur a trouvé cet item. */
     static int places(String item) {
-        return (int) boxes.stream().filter(b -> b.contenus.stream().anyMatch(c -> c.containsKey(item))).count();
+        return (int) boxes.stream().filter(b -> !moving(b) && b.contenus.stream().anyMatch(c -> c.containsKey(item))).count();
     }
 
     /** Lieux fouillés par le joueur sur cette carte, sans ceux des autres. */
     static List<Looted.Spot> mine(int carte) {
         List<Looted.Spot> out = new ArrayList<>();
         for (Box b : boxes) {
-            if (b.carte != carte || b.contenus.isEmpty()) continue;
-            String name = label(b), mob = !b.corps ? "" : Silhouette.known.keySet().stream().filter(k -> Mobs.title(k).equals(b.nom)).findFirst().orElse("");
-            out.add(new Looted.Spot(b.x, b.z, name, b.corps ? "corps" : b.modele, mob, List.copyOf(b.contenus)));
+            if (b.carte != carte || b.contenus.isEmpty() || moving(b)) continue;
+            out.add(new Looted.Spot(b.x, b.z, label(b), b.modele, List.copyOf(b.contenus)));
         }
         return out;
     }
 
+    /** Types de lieux fouillés, sans les mobs. */
     static List<Kind> kinds() {
+        return kinds(all().stream().filter(b -> !moving(b)).toList(), Containers::label);
+    }
+
+    /** Fouilles des corps d'un mob, null s'il n'y en a pas. */
+    static Kind bodies(String mob) {
+        return kinds(all().stream().filter(b -> b.corps && b.nom.equals(mob)).toList(), Containers::label).stream().findFirst().orElse(null);
+    }
+
+    /** Avec les mobs : ce qu'ils portent reste utile pour savoir qui a un item. */
+    private static List<Kind> sources() {
         return kinds(all(), Containers::label);
     }
 
@@ -541,7 +581,8 @@ public final class Containers {
             List<Rate> rates = new ArrayList<>();
             hits.forEach((i, n) -> rates.add(new Rate(i, n, Math.round(100f * n / opened))));
             rates.sort((a, b) -> b.hits() - a.hits());
-            out.add(new Kind(name, opened, l.size(), (int) l.stream().flatMap(b -> b.contenus.stream()).filter(Map::isEmpty).count(), rates));
+            out.add(new Kind(name, opened, l.size(), (int) l.stream().flatMap(b -> b.contenus.stream()).filter(Map::isEmpty).count(), rates,
+                    l.stream().map(b -> b.modele).filter(m -> m.startsWith("hideout:") && !m.contains("/")).findFirst().orElse("")));
         });
         out.sort((a, b) -> b.opened() - a.opened());
         return out;
@@ -550,7 +591,7 @@ public final class Containers {
     /** Types de conteneurs où l'item a été trouvé, du meilleur taux au moins bon. */
     static List<Map.Entry<Kind, Rate>> rates(String item) {
         String name = GuideData.clean(item);
-        return kinds().stream().flatMap(k -> k.items().stream().filter(r -> r.item().equals(name)).map(r -> Map.entry(k, r)))
+        return sources().stream().flatMap(k -> k.items().stream().filter(r -> r.item().equals(name)).map(r -> Map.entry(k, r)))
                 .sorted((a, b) -> b.getValue().percent() - a.getValue().percent()).toList();
     }
 
@@ -558,13 +599,13 @@ public final class Containers {
     static List<String> where(String item) {
         String name = GuideData.clean(item.replaceAll("[\\p{Co}\\p{Cn}\\p{Cs}]", "")).strip();
         List<String> out = new ArrayList<>();
-        kinds().stream().flatMap(k -> k.items().stream().filter(r -> r.item().equals(name)).map(r -> Map.entry(k, r)))
+        sources().stream().flatMap(k -> k.items().stream().filter(r -> r.item().equals(name)).map(r -> Map.entry(k, r)))
                 .sorted((a, b) -> b.getValue().percent() - a.getValue().percent()).limit(3)
                 .forEach(e -> out.add(Lang.t("Trouvé : ", "Found: ") + e.getKey().name() + " " + e.getValue().percent() + "% (" + e.getValue().hits() + "/" + e.getKey().opened() + ")"));
         Box best = null;
         double rate = 0;
         for (Box b : all()) {
-            if (b.corps || b.contenus.size() < 2) continue;
+            if (moving(b) || b.contenus.size() < 2) continue;
             double r = b.contenus.stream().filter(c -> c.containsKey(name)).count() / (double) b.contenus.size();
             if (r > rate) {
                 rate = r;

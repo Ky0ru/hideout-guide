@@ -132,6 +132,7 @@ public final class Bonus {
 
     static void load(Path dir, String json) throws IOException {
         file = dir.resolve("bonus.json");
+        fuels = null;
         bundled = parse(json);
         if (Files.exists(file)) learned = parse(Files.readString(file));
         // Pages lues par une version qui recopiait les icônes en carrés : elles seront relues.
@@ -153,6 +154,30 @@ public final class Bonus {
         } catch (JsonParseException e) {
             throw new IOException("bonus.json invalide : " + e.getMessage(), e);
         }
+    }
+
+    /** Ce qui fait tourner un module : « Fonctionne avec Touchonka (24h) ». */
+    public record Fuel(String module, int level, String item, String time) {}
+
+    private static final java.util.regex.Pattern FUEL = java.util.regex.Pattern.compile("(?:Fonctionne avec|Runs on|Works with|Powered by) (.+?) \\((\\d+ ?h)\\).*");
+    private static List<Fuel> fuels;
+
+    public static Fuel fuel(String module, int level, String text) {
+        var m = FUEL.matcher(text);
+        return m.matches() ? new Fuel(module, level, m.group(1), m.group(2)) : null;
+    }
+
+    /** Lu dans toutes les langues relevées : la page du joueur peut manquer dans la sienne. */
+    static List<Fuel> fuels() {
+        if (fuels != null) return fuels;
+        List<Fuel> out = new ArrayList<>();
+        for (var all : List.of(learned, bundled)) for (var modules : all.values()) modules.forEach((name, levels) -> levels.forEach((n, page) -> {
+            for (Line l : page.bonus) {
+                Fuel f = fuel(name, n, l.texte);
+                if (f != null && !out.contains(f)) out.add(f);
+            }
+        }));
+        return fuels = out;
     }
 
     private static String lang() {
@@ -249,6 +274,7 @@ public final class Bonus {
 
     private static boolean keep(String name, int number, Page page) {
         if (page.equals(of(name, number))) return false;
+        fuels = null;
         learned.computeIfAbsent(lang(), k -> new TreeMap<>()).computeIfAbsent(name, k -> new TreeMap<>()).put(number, page);
         LOG.info("Bonus de {} {} : {}", name, number, page);
         return true;

@@ -75,6 +75,9 @@
   "marchands" : {
    "Dépôt" : {
     "vente" : 10000
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 6600
    }
   },
   "nom" : "AK-74",
@@ -347,7 +350,8 @@
   "stats" : {
    "Poids" : "1.8 kg"
   },
-  "type" : "BOTTES"
+  "type" : "BOTTES",
+  "valeur" : 150
  },
  "army_helmet" : {
   "marchands" : {
@@ -388,6 +392,9 @@
  },
  "army_ration" : {
   "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 132
+   },
    "Les réserves du Komendant" : {
     "achat" : 400,
     "vente" : 200
@@ -507,6 +514,9 @@
    "1 Chaleur"
   ],
   "marchands" : {
+   "Komendant" : {
+    "vente" : 50
+   },
    "Le conteneur de Zhanna" : {
     "vente" : 33
    },
@@ -772,6 +782,9 @@
  },
  "canned_meat" : {
   "marchands" : {
+   "Komendant" : {
+    "vente" : 50
+   },
    "Le conteneur de Zhanna" : {
     "vente" : 33
    },
@@ -1135,6 +1148,9 @@
  },
  "energy_bar" : {
   "marchands" : {
+   "Komendant" : {
+    "vente" : 50
+   },
    "Le conteneur de Zhanna" : {
     "vente" : 33
    },
@@ -1168,7 +1184,8 @@
   "stats" : {
    "Poids" : "0.3 kg"
   },
-  "type" : "RESSOURCE"
+  "type" : "RESSOURCE",
+  "valeur" : 1
  },
  "filter_cartridge" : {
   "marchands" : {
@@ -1288,7 +1305,11 @@
   "type" : "RESSOURCE"
  },
  "fuse" : {
-  "marchands" : {},
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 99
+   }
+  },
   "nom" : "Fusible",
   "stats" : {
    "Poids" : "20 g"
@@ -2034,7 +2055,11 @@
   "type" : "RESSOURCE"
  },
  "light_bulb" : {
-  "marchands" : {},
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 16
+   }
+  },
   "nom" : "Ampoule",
   "stats" : {
    "Poids" : "30 g"
@@ -2133,7 +2158,7 @@
   "nom" : "Pistolet Makarov",
   "stats" : {
    "Cadence de tir" : "200 coups/min",
-   "Chargeur" : "8",
+   "Chargeur" : "8 · Balles 9x18",
    "Munitions" : "Balles 9x18",
    "Poids" : "0.8 kg",
    "Portée" : "20 m",
@@ -2344,16 +2369,19 @@
    "Dépôt" : {
     "achat" : 11000,
     "vente" : 5500
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 3630
    }
   },
   "nom" : "Fusil Mosin",
   "stats" : {
    "Cadence de tir" : "40 coups/min",
-   "Chargeur" : "5",
+   "Chargeur" : "5 · Cartouches 7.62x54R",
    "Munitions" : "Cartouches 7.62x54R",
-   "Poids" : "4.5 kg",
+   "Poids" : "4.8 kg",
    "Portée" : "192 m",
-   "Rechargement" : "2.5 s"
+   "Rechargement" : "0.7 s / balle"
   },
   "type" : "ARME",
   "valeur" : 5500
@@ -2531,7 +2559,8 @@
    "Grossissement" : "2.8x",
    "Poids" : "0.5 kg"
   },
-  "type" : "ACCESSOIRE"
+  "type" : "ACCESSOIRE",
+  "valeur" : 2250
  },
  "optic_posp" : {
   "marchands" : {
@@ -2571,7 +2600,8 @@
    "Grossissement" : "4x",
    "Poids" : "0.6 kg"
   },
-  "type" : "ACCESSOIRE"
+  "type" : "ACCESSOIRE",
+  "valeur" : 3500
  },
  "optic_pu" : {
   "marchands" : {
@@ -3081,7 +3111,8 @@
    "Pénétration" : "22",
    "Vitesse d'attaque" : "2.8/s"
   },
-  "type" : "ARME"
+  "type" : "ARME",
+  "valeur" : 50
  },
  "seeds" : {
   "marchands" : {
@@ -3108,7 +3139,8 @@
   "stats" : {
    "Poids" : "0.4 kg"
   },
-  "type" : "CONSOMMABLE"
+  "type" : "CONSOMMABLE",
+  "valeur" : 50
  },
  "shashka" : {
   "marchands" : {
@@ -3244,6 +3276,9 @@
    "Infirmerie" : {
     "achat" : 200,
     "vente" : 100
+   },
+   "Le conteneur de Zhanna" : {
+    "vente" : 66
    }
   },
   "nom" : "Attelle",
@@ -3674,7 +3709,8 @@
   "stats" : {
    "Poids" : "0.4 kg"
   },
-  "type" : "JAMBIÈRES"
+  "type" : "JAMBIÈRES",
+  "valeur" : 50
  },
  "trail_mix" : {
   "marchands" : {

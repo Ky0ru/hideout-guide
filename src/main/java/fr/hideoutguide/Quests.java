@@ -81,6 +81,8 @@ public final class Quests {
         public String trajet = "";
         /** Sorties montrées par le serveur, par genre : « x,z ». Null pour les anciens raids. */
         public Map<String, String> sorties;
+        /** Alliés de ce raid : vide en solo, null si on ne sait pas. Reste sur le PC du joueur. */
+        public List<String> groupe;
 
         boolean extracted() {
             return sorti;
