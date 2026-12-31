@@ -14,6 +14,7 @@ public class GuideDataTest {
         Path dir = Files.createTempDirectory("guide"), f = dir.resolve("items.json");
         Files.writeString(f, "{\"items\":[{\"nom\":\"Vis à bois\",\"verdict\":\"VENDRE\"}]}");
         GuideData d = new GuideData(f);
+        check(!d.soft(), "nouveau joueur : interface avec fond");
         d.load();
         check(d.find("§a\uE001 VIS  a bois").verdict == Verdict.VENDRE, "nom retrouvé malgré couleur, icône, casse, accent");
         check(d.find("Vis") == null && d.find("\uE001") == null, "ni correspondance partielle, ni nom vide");

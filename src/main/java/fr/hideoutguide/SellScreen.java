@@ -262,7 +262,8 @@ public final class SellScreen extends Screen {
         if (!(screen instanceof DialogScreen<?>) || running == null && (!allowed() || !HideoutGuide.trading() || !Shelter.inHub())) return;
         Font font = Minecraft.getInstance().font;
         String s = running != null ? running.label() + Lang.t(" · clique pour arrêter", " · click to stop") : Lang.t("Tout vendre…", "Sell all…");
-        int w = font.width(s) + 20, x = (screen.width - w) / 2, y = 4;
+        // À gauche de l'icône d'avertissement du jeu, au milieu en haut.
+        int w = font.width(s) + 20, x = Math.max(4, screen.width / 2 - 16 - w), y = 4;
         boolean lit = mouseX >= x && mouseX < x + w && mouseY >= y && mouseY < y + 20;
         Ui.panel(g, x, y, w, 20);
         g.text(font, s, x + 10, y + 6, lit ? Ui.TITLE : Ui.TEXT);

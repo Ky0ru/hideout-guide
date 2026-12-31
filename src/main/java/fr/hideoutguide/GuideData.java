@@ -53,7 +53,7 @@ public final class GuideData {
         /** Portes et coffres fermés sur la grande carte. */
         boolean portes = true;
         /** Affichage en jeu sans cadres. */
-        boolean discret = true;
+        boolean discret = false;
         Map<String, int[]> affichage = new HashMap<>();
         Map<String, Integer> tailles = new HashMap<>();
         /** Direction des bruits : 0 non, 1 sur la carte, 2 autour du viseur. */

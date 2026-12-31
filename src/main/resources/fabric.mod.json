@@ -7,5 +7,5 @@
   "environment": "client",
   "entrypoints": { "client": ["fr.hideoutguide.HideoutGuide"] },
   "mixins": ["hideoutguide.mixins.json"],
-  "depends": { "fabricloader": ">=0.21.0", "minecraft": "~26.3", "java": ">=25" }
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.3", "java": ">=25" }
 }
