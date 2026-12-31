@@ -34,20 +34,11 @@
  },
  "adhesive_plaster" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 6
-   },
    "Infirmerie" : {
     "achat" : 20,
     "vente" : 10
    },
    "Le conteneur de Zhanna" : {
-    "vente" : 6
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 6
-   },
-   "Ruban adhésif" : {
     "vente" : 6
    }
   },
@@ -89,10 +80,9 @@
   "nom" : "AK-74",
   "stats" : {
    "Cadence de tir" : "600 coups/min",
-   "Chargeur" : "30 · Cartouches 5.45x39",
+   "Chargeur" : "30",
    "Munitions" : "Cartouches 5.45x39, Cartouches 5.45x39 BP",
-   "Optique" : "Lunette 1P78 \"Kachtan\"",
-   "Poids" : "3.8 kg",
+   "Poids" : "3.3 kg",
    "Portée" : "120 m",
    "Rechargement" : "2.2 s"
   },
@@ -517,6 +507,9 @@
    "1 Chaleur"
   ],
   "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
    "Les réserves du Komendant" : {
     "achat" : 100,
     "vente" : 50
@@ -548,7 +541,11 @@
   "valeur" : 150
  },
  "battery" : {
-  "marchands" : {},
+  "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 16
+   }
+  },
   "nom" : "Pile",
   "stats" : {
    "Poids" : "0.3 kg"
@@ -679,27 +676,12 @@
  },
  "bow" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 148
-   },
    "Dépôt" : {
     "achat" : 450,
     "vente" : 225
    },
-   "Huile machine" : {
-    "vente" : 225
-   },
    "Le conteneur de Zhanna" : {
     "vente" : 148
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 148
-   },
-   "Ruban adhésif" : {
-    "vente" : 148
-   },
-   "Tuyau en caoutchouc" : {
-    "vente" : 225
    }
   },
   "nom" : "Arc",
@@ -760,19 +742,10 @@
  },
  "broken_chain" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 16
-   },
    "Dépôt" : {
     "vente" : 25
    },
    "Le conteneur de Zhanna" : {
-    "vente" : 16
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 16
-   },
-   "Ruban adhésif" : {
     "vente" : 16
    }
   },
@@ -799,6 +772,9 @@
  },
  "canned_meat" : {
   "marchands" : {
+   "Le conteneur de Zhanna" : {
+    "vente" : 33
+   },
    "Les réserves du Komendant" : {
     "achat" : 100,
     "vente" : 50
@@ -869,9 +845,6 @@
  },
  "cement_bag" : {
   "marchands" : {
-   "Graines" : {
-    "vente" : 500
-   },
    "Les réserves du Komendant" : {
     "achat" : 1500,
     "vente" : 500
@@ -1138,9 +1111,6 @@
    "Dépôt" : {
     "achat" : 400,
     "vente" : 200
-   },
-   "Huile machine" : {
-    "vente" : 200
    }
   },
   "nom" : "Ruban adhésif",
@@ -1165,21 +1135,12 @@
  },
  "energy_bar" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 33
-   },
    "Le conteneur de Zhanna" : {
     "vente" : 33
    },
    "Les réserves du Komendant" : {
     "achat" : 100,
     "vente" : 50
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 33
-   },
-   "Ruban adhésif" : {
-    "vente" : 33
    }
   },
   "nom" : "Chocolat Alionka",
@@ -1249,21 +1210,12 @@
  },
  "fizzy_drink" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 33
-   },
    "Le conteneur de Zhanna" : {
     "vente" : 33
    },
    "Les réserves du Komendant" : {
     "achat" : 100,
     "vente" : 50
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 33
-   },
-   "Ruban adhésif" : {
-    "vente" : 33
    }
   },
   "nom" : "Limonade Bouratino",
@@ -2092,21 +2044,12 @@
  },
  "lighter" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 99
-   },
    "Le conteneur de Zhanna" : {
     "vente" : 99
    },
    "Les réserves du Komendant" : {
     "achat" : 300,
     "vente" : 150
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 99
-   },
-   "Ruban adhésif" : {
-    "vente" : 99
    }
   },
   "nom" : "Briquet",
@@ -2120,9 +2063,6 @@
  "locket" : {
   "marchands" : {
    "Le conteneur de Zhanna" : {
-    "vente" : 600
-   },
-   "Ruban adhésif" : {
     "vente" : 600
    }
   },
@@ -2193,7 +2133,7 @@
   "nom" : "Pistolet Makarov",
   "stats" : {
    "Cadence de tir" : "200 coups/min",
-   "Chargeur" : "8 · Balles 9x18",
+   "Chargeur" : "8",
    "Munitions" : "Balles 9x18",
    "Poids" : "0.8 kg",
    "Portée" : "20 m",
@@ -2232,9 +2172,6 @@
  "medal_courage" : {
   "marchands" : {
    "Le conteneur de Zhanna" : {
-    "vente" : 1000
-   },
-   "Ruban adhésif" : {
     "vente" : 1000
    }
   },
@@ -2412,11 +2349,11 @@
   "nom" : "Fusil Mosin",
   "stats" : {
    "Cadence de tir" : "40 coups/min",
-   "Chargeur" : "5 · Cartouches 7.62x54R",
+   "Chargeur" : "5",
    "Munitions" : "Cartouches 7.62x54R",
-   "Poids" : "4.8 kg",
+   "Poids" : "4.5 kg",
    "Portée" : "192 m",
-   "Rechargement" : "0.7 s / balle"
+   "Rechargement" : "2.5 s"
   },
   "type" : "ARME",
   "valeur" : 5500
@@ -2719,12 +2656,6 @@
    },
    "Les réserves du Komendant" : {
     "vente" : 10000
-   },
-   "Ruban adhésif" : {
-    "vente" : 10000
-   },
-   "Tuyau en caoutchouc" : {
-    "vente" : 10000
    }
   },
   "nom" : "Paquet de Sobriety",
@@ -2813,9 +2744,6 @@
     "vente" : 25
    },
    "Les réserves du Komendant" : {
-    "achat" : 75
-   },
-   "Écrous et boulons" : {
     "achat" : 75
    }
   },
@@ -3003,12 +2931,6 @@
    },
    "Le conteneur de Zhanna" : {
     "vente" : 99
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 99
-   },
-   "Ruban adhésif" : {
-    "vente" : 99
    }
   },
   "nom" : "Corde",
@@ -3050,17 +2972,8 @@
  },
  "rusty_key" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 50
-   },
    "Le conteneur de Zhanna" : {
     "achat" : 100,
-    "vente" : 50
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 50
-   },
-   "Ruban adhésif" : {
     "vente" : 50
    }
   },
@@ -3505,24 +3418,12 @@
  },
  "swiss_army_knife" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 99
-   },
    "Dépôt" : {
     "achat" : 300,
     "vente" : 150
    },
    "Le conteneur de Zhanna" : {
     "vente" : 99
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 99
-   },
-   "Ruban adhésif" : {
-    "vente" : 99
-   },
-   "Tuyau en caoutchouc" : {
-    "vente" : 150
    }
   },
   "nom" : "Couteau suisse",
@@ -3908,19 +3809,10 @@
  },
  "vodka" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 99
-   },
    "Infirmerie" : {
     "vente" : 150
    },
    "Le conteneur de Zhanna" : {
-    "vente" : 99
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 99
-   },
-   "Ruban adhésif" : {
     "vente" : 99
    }
   },
@@ -3956,24 +3848,12 @@
  },
  "water_bottle" : {
   "marchands" : {
-   "Clé de cadenas" : {
-    "vente" : 33
-   },
-   "Graines" : {
-    "vente" : 50
-   },
    "Le conteneur de Zhanna" : {
     "vente" : 33
    },
    "Les réserves du Komendant" : {
     "achat" : 100,
     "vente" : 50
-   },
-   "Paquet de Sobriety" : {
-    "vente" : 33
-   },
-   "Ruban adhésif" : {
-    "vente" : 33
    }
   },
   "nom" : "Bouteille d'eau",

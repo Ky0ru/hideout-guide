@@ -57,6 +57,7 @@ public final class Shelter {
         }
     };
     private static final Map<String, Mark> marks = new LinkedHashMap<>();
+    private static final java.util.Set<String> traders = new java.util.HashSet<>();
     /** Hauteur du sol dessiné, colonne par colonne. */
     private static final Map<Long, int[]> feet = new HashMap<>();
     private static final List<int[]> order = new java.util.ArrayList<>();
@@ -76,6 +77,19 @@ public final class Shelter {
     /** Au hub, là où sont les marchands : ni planque, ni raid. */
     static boolean inHub() {
         return hub && !bunker && active();
+    }
+
+    /** Le marchand juste devant le joueur, null s'il n'y en a pas. */
+    static String trader() {
+        var p = Minecraft.getInstance().player;
+        if (p == null || !inHub()) return null;
+        return marks.values().stream().filter(m -> traders.contains(m.name) && Math.hypot(m.x - p.getX(), m.z - p.getZ()) < 7 && Math.abs(m.y - p.getY()) < 4)
+                .min(java.util.Comparator.comparingDouble(m -> Math.hypot(m.x - p.getX(), m.z - p.getZ()))).map(Mark::name).orElse(null);
+    }
+
+    /** Place d'un marchand d'après le nom de ses prix (« Kulibin (Dépôt) »), null s'il n'a pas encore été vu. */
+    static Mark trader(String name) {
+        return traders.stream().filter(name::contains).map(marks::get).filter(java.util.Objects::nonNull).findFirst().orElse(null);
     }
 
     static String title() {
@@ -216,6 +230,7 @@ public final class Shelter {
             Matcher m = TRADER.matcher(model);
             if (m.matches()) {
                 String name = Character.toUpperCase(m.group(1).charAt(0)) + m.group(1).substring(1);
+                traders.add(name);
                 found.putIfAbsent(name, new Mark(name, "", e.getX(), e.getY(), e.getZ(), false));
             }
         }
@@ -276,6 +291,7 @@ public final class Shelter {
     }
 
     public static void hud(GuiGraphicsExtractor g) {
+        SellScreen.hud(g);
         Minecraft mc = Minecraft.getInstance();
         if (!active() || mc.player == null || !Hud.editing && mc.gui.screen() != null || GuideMap.atlas.minimap().equals("masquée")) return;
         String corner = GuideMap.atlas.corner();

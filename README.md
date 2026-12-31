@@ -11,7 +11,6 @@ Mod Fabric client pour **Hideout** (playhideout.com), Minecraft 26.3. Projet com
 - Bilan de chaque raid et liste de ce que tu peux rendre.
 - Mini-carte et waypoints, uniquement en raid ; la carte s’arrête aux bordures du terrain.
 - Sorties retenues au fil des raids : flèche verte pour celles de ce raid, rouge et transparente pour les autres. Au survol d’un départ sur la carte : les sorties déjà obtenues depuis là.
-- Radio : attente exacte en grand sous la minimap.
 - Points de départ, en carré bleu sur la grande carte.
 - Relevé des fouilles en raid (coffres, meubles, corps avec le nom du mob) : coordonnées et contenu, gardés sur ton PC dans `config/hideoutguide/conteneurs.json`.
 - Taux de loot calculés d’après tes propres fouilles, par type de coffre : onglet Raids, ou Maj sur un item.

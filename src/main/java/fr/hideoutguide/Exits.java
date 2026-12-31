@@ -48,113 +48,12 @@ public final class Exits {
         return l;
     }
 
-    private static final Pattern WAIT = Pattern.compile("(?i)\\[Alisa\\][^\\[·]*?\\b(\\d+) ?s\\b");
 
     /** Distance écrite sur un repère, même sous un prix (« 100 kopecks », puis « 345m ») ; -1 s'il n'y en a pas. */
     public static int distance(String label) {
         Matcher m = LABEL.matcher(label);
         return m.matches() ? Integer.parseInt(m.group(1)) : -1;
     }
-
-    /** Attente annoncée par la radio (« Rappelle dans 30 s. »), 0 si elle est libre. */
-    public static int wait(String text) {
-        Matcher m = WAIT.matcher(text);
-        return m.find() ? Integer.parseInt(m.group(1)) : 0;
-    }
-
-    /** Attente entre deux appels, corrigée dès que la radio la donne. */
-    private static int pause = 62;
-    /** Vrai dès que la page TAB donne l'état de la radio. */
-    private static boolean told;
-    private static final Pattern STATE = Pattern.compile("(?i)radio d.extraction|extraction radio");
-    private static final Pattern LEFT = Pattern.compile("(\\d+):(\\d\\d)");
-
-    /** État écrit juste avant « Radio d'extraction » dans la page TAB : « 0:43 », « Prêt », « Hors ligne » ; vide si absent. */
-    public static String state(List<String> parts) {
-        String before = "";
-        for (String p : parts) {
-            String s = p.replaceAll("[\\p{Co}\\p{Cn}\\p{Cs}]", "").strip();
-            if (s.isEmpty()) continue;
-            if (STATE.matcher(s).matches()) return before;
-            before = s;
-        }
-        return "";
-    }
-
-    private static void tab(Minecraft mc) {
-        var header = ((fr.hideoutguide.mixin.TabAccessor) mc.gui.hud.getTabList()).hideoutguide$header();
-        if (header == null) return;
-        List<String> parts = new java.util.ArrayList<>();
-        header.visit(s -> {
-            parts.add(s);
-            return java.util.Optional.empty();
-        });
-        String s = state(parts);
-        long now = System.currentTimeMillis();
-        Matcher m = LEFT.matcher(s);
-        if (m.matches()) {
-            told = true;
-            long at = now + (Integer.parseInt(m.group(1)) * 60 + Integer.parseInt(m.group(2))) * 1000L;
-            // La page ne change qu'une fois par seconde : on ne corrige que les vrais écarts.
-            if (Math.abs(at - readyAt) > 1500) readyAt = at;
-        } else if (s.matches("(?i)pr[êe]te?|ready")) {
-            told = true;
-            // Juste après un appel, la page peut encore dire « Prêt ».
-            if (now - calledAt > 3000 && readyAt > now) readyAt = now;
-        } else if (!s.isEmpty()) told = false;
-    }
-    private static long calledAt, readyAt;
-
-    /** État de la radio sous la minimap ; vide tant que le joueur ne s'en est pas servi. */
-    static String radio() {
-        if (calledAt == 0 && !told) return Hud.editing ? "24 s" : "";
-        long left = readyAt - System.currentTimeMillis();
-        return left > 0 ? (left + 999) / 1000 + " s" : Lang.t("Prête", "Ready");
-    }
-
-    /** Hauteur du bandeau. */
-    static int banner() {
-        return 24;
-    }
-
-    /** Place prise par la radio et son écart ; 0 quand elle n'est pas affichée. */
-    static int space() {
-        return radio().isEmpty() || Hud.placed(Hud.RADIO) ? 0 : Hud.scaled(Hud.RADIO, banner()) + 2;
-    }
-
-    /** Bandeau de la radio : son logo, l'attente en grand et une barre qui se remplit. */
-    static void banner(GuiGraphicsExtractor g, net.minecraft.client.gui.Font font, int x, int y, int w) {
-        String text = radio();
-        if (text.isEmpty()) return;
-        long now = System.currentTimeMillis(), left = readyAt - now;
-        boolean wait = left > 0, fresh = !wait && readyAt > 0 && left > -6000;
-        int color = wait ? Ui.TITLE : Ui.GREEN;
-        int[] at = Hud.begin(g, Hud.RADIO, w, banner(), x, y);
-        x = at[0];
-        y = at[1];
-        Hud.panel(g, x, y, w, banner());
-        if (fresh && now / 400 % 2 == 0) {
-            g.fill(x + 2, y + 2, x + w - 2, y + banner() - 2, Ui.GREEN);
-            color = 0xFF101110;
-        }
-        if (icon == null) {
-            icon = new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.PAPER);
-            icon.set(net.minecraft.core.component.DataComponents.ITEM_MODEL, net.minecraft.resources.Identifier.parse("hideout:radio"));
-        }
-        g.item(icon, x + 5, y + 3);
-        // Même taille que les lignes au-dessus : le logo, la couleur et la barre suffisent à la repérer.
-        int ty = y + Math.round((wait ? 11 : 12) - 4 * GuideMap.zoom());
-        GuideMap.text(g, font, Lang.t("Radio", "Radio"), x + 25, ty, fresh ? color : Ui.TEXT);
-        GuideMap.text(g, font, text, x + w - 6 - Math.round(font.width(text) * GuideMap.zoom()), ty, color);
-        if (wait) {
-            int full = w - 6, done = (int) (full * (1 - Math.min(1, left / (pause * 1000.0))));
-            if (!Hud.soft()) g.fill(x + 3, y + banner() - 4, x + 3 + full, y + banner() - 2, 0xFF090B08);
-            g.fill(x + 3, y + banner() - 4, x + 3 + done, y + banner() - 2, Ui.TITLE);
-        }
-        Hud.end(g);
-    }
-
-    private static net.minecraft.world.item.ItemStack icon;
 
     /** Sorties du dernier raid, par genre : « x,z ». */
     static Map<String, String> found() {
@@ -171,21 +70,9 @@ public final class Exits {
 
     private static Map<String, String> last = Map.of();
 
-    static boolean waiting() {
-        return System.currentTimeMillis() < readyAt;
-    }
-
     /** Radio ouverte : une sortie déjà connue à la bonne distance est ouverte pour ce raid. */
     static void menu(Minecraft mc, String text) {
         List<Offer> l = radio(text);
-        int left = l.isEmpty() || !GuideMap.active() ? 0 : wait(text);
-        if (left > 0) {
-            long now = System.currentTimeMillis();
-            if (calledAt > 0 && now - calledAt < 180_000) pause = (int) ((now - calledAt) / 1000) + left;
-            else calledAt = now;
-            readyAt = now + left * 1000L;
-            LOG.info("Radio : encore {} s, attente totale {} s", left, pause);
-        }
         if (l.isEmpty() || !GuideMap.active()) return;
         offers = l;
         for (Offer o : l) {
@@ -227,18 +114,15 @@ public final class Exits {
         current = null;
         logged = false;
         kind = offers.stream().filter(o -> Math.abs(o.distance - asked) <= 3).min(java.util.Comparator.comparingInt(o -> Math.abs(o.distance - asked))).map(Offer::kind).orElse("");
-        calledAt = System.currentTimeMillis();
-        readyAt = calledAt + pause * 1000L;
         return true;
     }
 
     static void reset() {
         last = kinds();
-        told = false;
         mine.clear();
         sure.clear();
         offers = List.of();
-        until = calledAt = readyAt = 0;
+        until = 0;
         found = null;
         current = null;
         kind = "";
@@ -262,7 +146,6 @@ public final class Exits {
     static void tick(Minecraft mc) {
         long now = System.currentTimeMillis();
         if (mc.player == null) return;
-        tab(mc);
         leaving(mc);
         if (found != null && GuideMap.atlas.current() != null) remember();
         if (now > until) return;

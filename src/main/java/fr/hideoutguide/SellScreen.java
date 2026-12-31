@@ -20,14 +20,14 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-/** « Tout vendre » : liste de l'inventaire à valider avant la vente chez le marchand ouvert. */
+/** « Tout vendre » : liste validée une fois dans l'inventaire, chaque item au marchand qui le paie le mieux. */
 public final class SellScreen extends Screen {
     private static final int ROW = 22, TOP = 44, FOOT = 34;
     /** Choix faits à la main, gardés jusqu'à la fermeture du jeu. */
     private static final Map<String, Boolean> CHOICES = new HashMap<>();
 
     private static final class Row {
-        String id, name, why;
+        String id, name, why, trader;
         ItemStack icon;
         int count, price;
         boolean kit, worn;
@@ -38,16 +38,15 @@ public final class SellScreen extends Screen {
     }
 
     private final Screen parent;
-    private final String shop;
     private final List<Row> rows = new ArrayList<>();
     private int scroll;
     private boolean sure;
     private Ui.Themed sell;
 
-    SellScreen(Screen parent, String shop) {
+    SellScreen(Screen parent) {
         super(Component.literal(Lang.t("Tout vendre", "Sell all")));
         this.parent = parent;
-        this.shop = shop;
+        plan = null;
         collect();
     }
 
@@ -97,7 +96,10 @@ public final class SellScreen extends Screen {
         for (Row r : all.values()) {
             r.why = r.kit ? Lang.t("Item du kit : invendable", "Kit item: cannot be sold") : r.worn ? Lang.t("Équipé sur toi", "Equipped") : HideoutGuide.keepReason(r.name);
             var prices = HideoutGuide.base().prices(r.id, false);
-            r.price = prices.stream().filter(p -> shop == null || same(p.trader(), shop)).mapToInt(ItemBase.Price::price).findFirst().orElse(0);
+            if (!prices.isEmpty()) {
+                r.price = prices.getFirst().price();
+                r.trader = prices.getFirst().trader();
+            }
             rows.add(r);
         }
         // À vendre d'abord, puis ce qui est gardé, puis le kit.
@@ -138,10 +140,10 @@ public final class SellScreen extends Screen {
     private void relabel() {
         List<Row> l = chosen();
         long worth = l.stream().mapToLong(r -> (long) r.price * r.count).sum();
-        sell.active = shop != null && !l.isEmpty();
+        sell.active = !l.isEmpty();
         sell.selected = sure;
         String what = l.size() + Lang.t(l.size() > 1 ? " items, " : " item, ", l.size() > 1 ? " items, " : " item, ") + ItemBase.format(worth) + " kop.";
-        sell.setMessage(Component.literal(shop == null ? Lang.t("Va chez un marchand pour vendre", "Go to a trader to sell") : l.isEmpty() ? Lang.t("Rien à vendre ici", "Nothing to sell here")
+        sell.setMessage(Component.literal(l.isEmpty() ? Lang.t("Rien à vendre", "Nothing to sell")
                 : sure ? Lang.t("Confirmer la vente : ", "Confirm sale: ") + what : Lang.t("Vendre ", "Sell ") + what));
     }
 
@@ -151,9 +153,13 @@ public final class SellScreen extends Screen {
             relabel();
             return;
         }
-        running = new Selling(chosen().stream().map(r -> new Selling.Item(r.id, r.name, r.count)).toList());
-        last = parent;
-        minecraft.gui.setScreen(parent);
+        plan = new LinkedHashMap<>();
+        worth = new HashMap<>();
+        for (Row r : chosen()) {
+            plan.computeIfAbsent(r.trader, k -> new ArrayList<>()).add(new Selling.Item(r.id, r.name, r.count));
+            worth.merge(r.trader, (long) r.price * r.count, Long::sum);
+        }
+        minecraft.gui.setScreen(null);
     }
 
     @Override
@@ -185,7 +191,7 @@ public final class SellScreen extends Screen {
     public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float delta) {
         super.extractRenderState(g, mouseX, mouseY, delta);
         int x = x() + 10, w = w() - 20;
-        Ui.title(g, font, getTitle().getString() + (shop == null ? "" : " · " + shop), x, 16, w);
+        Ui.title(g, font, getTitle().getString(), x, 16, w);
         g.text(font, Lang.t("Clique sur un item pour le garder ou le vendre", "Click an item to keep or sell it"), x, 31, Ui.MUTED);
         g.enableScissor(x, TOP, x + w, bottom());
         for (int i = 0; i < rows.size(); i++) {
@@ -204,19 +210,11 @@ public final class SellScreen extends Screen {
         g.outline(x + 4, y + 6, 9, 9, r.kit ? Ui.MUTED : sold ? Ui.GREEN : Ui.TEXT);
         if (sold) g.fill(x + 6, y + 8, x + 11, y + 13, Ui.GREEN);
         g.item(r.icon, x + 18, y + 2);
-        String right = sold ? ItemBase.format((long) r.price * r.count) + " kop." : on ? shop == null ? Lang.t("prix inconnu", "unknown price") : Lang.t("pas repris ici", "not bought here") : Lang.t("gardé", "kept");
+        String right = sold ? ItemBase.format((long) r.price * r.count) + " kop." : on ? Lang.t("aucun marchand connu", "no known trader") : Lang.t("gardé", "kept");
         g.text(font, right, x + w - 4 - font.width(right), y + 2, sold ? Ui.TITLE : Ui.MUTED);
         g.text(font, RaidLog.cut(font, r.name + (r.count > 1 ? " x" + r.count : ""), w - 48 - font.width(right)), x + 38, y + 2, sold ? Ui.TEXT : Ui.MUTED);
-        String note = r.why != null ? r.why : better(r);
+        String note = r.why != null ? r.why : r.trader;
         if (note != null) g.text(font, RaidLog.cut(font, note, w - 42), x + 38, y + 11, r.why != null && !r.kit ? Verdict.PLUS_TARD.color : Ui.MUTED);
-    }
-
-    /** Un autre marchand le paie plus cher. */
-    private String better(Row r) {
-        var l = HideoutGuide.base().prices(r.id, false);
-        if (l.isEmpty()) return null;
-        var p = l.getFirst();
-        return shop == null ? p.trader() : p.price() > r.price ? Lang.t("Mieux payé : ", "Pays more: ") + p.trader() + ", " + ItemBase.format(p.price()) + " kop." : null;
     }
 
     @Override
@@ -233,15 +231,27 @@ public final class SellScreen extends Screen {
 
     private static Selling running;
     private static Screen last;
-    private static int[] button;
+    /** Ventes validées qui restent à faire, par marchand, et ce qu'elles doivent rapporter. */
+    private static Map<String, List<Selling.Item>> plan;
+    private static Map<String, Long> worth = Map.of();
 
     static void message(String line) {
         if (running != null) running.message(line);
     }
 
     static void tick(Minecraft mc) {
-        if (running == null) return;
         Screen screen = mc.gui.screen();
+        if (plan != null && (plan.isEmpty() || !Shelter.inHub() || !allowed())) plan = null;
+        // Le menu d'un marchand de la liste vient de s'ouvrir : sa part, déjà validée, se vend toute seule.
+        String shop = HideoutGuide.shop();
+        if (running == null && plan != null && shop != null && screen instanceof DialogScreen<?>) {
+            String who = plan.keySet().stream().filter(t -> same(t, shop)).findFirst().orElse(null);
+            if (who != null) {
+                running = new Selling(plan.remove(who));
+                last = screen;
+            }
+        }
+        if (running == null) return;
         if (mc.player == null || !(screen instanceof DialogScreen<?> menu)) running.stop(Lang.t("menu fermé", "menu closed"));
         else {
             if (screen != last) running.refreshed();
@@ -258,27 +268,47 @@ public final class SellScreen extends Screen {
 
     /** Bouton en haut de l'écran du marchand, ou avancement de la vente. */
     public static void draw(Screen screen, GuiGraphicsExtractor g, int mouseX, int mouseY) {
-        button = null;
-        if (!(screen instanceof DialogScreen<?>) || running == null && (!allowed() || !HideoutGuide.trading() || !Shelter.inHub())) return;
+        if (!(screen instanceof DialogScreen<?>) || running == null) return;
         Font font = Minecraft.getInstance().font;
-        String s = running != null ? running.label() + Lang.t(" · clique pour arrêter", " · click to stop") : Lang.t("Tout vendre…", "Sell all…");
+        String s = running.label() + Lang.t(" · clique pour arrêter", " · click to stop");
         // À gauche de l'icône d'avertissement du jeu, au milieu en haut.
         int w = font.width(s) + 20, x = Math.max(4, screen.width / 2 - 16 - w), y = 4;
         boolean lit = mouseX >= x && mouseX < x + w && mouseY >= y && mouseY < y + 20;
         Ui.panel(g, x, y, w, 20);
         g.text(font, s, x + 10, y + 6, lit ? Ui.TITLE : Ui.TEXT);
-        button = new int[]{x, y, x + w, y + 20};
     }
 
     /** Pendant une vente, n'importe quel clic l'arrête. */
     public static boolean clicked(Screen screen, MouseButtonEvent e) {
-        if (running != null) {
-            running.stop(Lang.t("arrêtée par toi", "stopped by you"));
-            return true;
-        }
-        if (button == null || e.button() != Ui.LEFT || e.x() < button[0] || e.x() >= button[2] || e.y() < button[1] || e.y() >= button[3]) return false;
-        Minecraft.getInstance().gui.setScreen(new SellScreen(screen, HideoutGuide.shop()));
+        if (running == null) return false;
+        running.stop(Lang.t("arrêtée par toi", "stopped by you"));
         return true;
+    }
+
+    /** Marchands à voir pour finir la vente, le plus proche en premier. */
+    static void hud(GuiGraphicsExtractor g) {
+        Minecraft mc = Minecraft.getInstance();
+        if (plan == null || plan.isEmpty() || mc.player == null || mc.gui.screen() != null) return;
+        record Stop(String text, double far) {}
+        List<Stop> stops = new ArrayList<>();
+        plan.forEach((who, l) -> {
+            Shelter.Mark m = Shelter.trader(who);
+            double far = m == null ? 1e6 : Math.hypot(m.x() - mc.player.getX(), m.z() - mc.player.getZ());
+            String way = m == null ? "" : arrow(m.x() - mc.player.getX(), m.z() - mc.player.getZ(), mc.player.getYRot()) + " " + Math.round(far) + " m · ";
+            stops.add(new Stop(way + who + " · " + ItemBase.format(worth.getOrDefault(who, 0L)) + " kop.", far));
+        });
+        stops.sort(java.util.Comparator.comparingDouble(Stop::far));
+        String title = Lang.t("Vente prête : ouvre ces marchands", "Sale ready: open these traders");
+        int w = Math.max(mc.font.width(title), stops.stream().mapToInt(s -> mc.font.width(s.text)).max().orElse(0)) + 16, x = (g.guiWidth() - w) / 2, y = 24;
+        Hud.panel(g, x, y, w, 18 + stops.size() * 11);
+        g.text(mc.font, title, x + 8, y + 5, Ui.TITLE);
+        for (int i = 0; i < stops.size(); i++) g.text(mc.font, stops.get(i).text, x + 8, y + 17 + i * 11, Ui.TEXT);
+    }
+
+    /** Flèche vers (dx, dz) pour un joueur tourné de yaw degrés. */
+    public static String arrow(double dx, double dz, float yaw) {
+        double turn = Math.toDegrees(Math.atan2(-dx, dz)) - yaw;
+        return "↑↗→↘↓↙←↖".substring(Math.floorMod(Math.round(turn / 45), 8), Math.floorMod(Math.round(turn / 45), 8) + 1);
     }
 
     /** Boutons sous l'inventaire : le stockage au hub et dans la planque, la vente au hub seulement. */
@@ -297,8 +327,8 @@ public final class SellScreen extends Screen {
         mc.player.connection.sendCommand("enderchest");
     }
 
-    /** Depuis l'inventaire : on prépare la liste, la vente se fait chez un marchand. */
+    /** Rouvrir la liste annule la vente prévue : elle se valide de nouveau. */
     public static void open(Screen inventory) {
-        Minecraft.getInstance().gui.setScreen(new SellScreen(inventory, null));
+        Minecraft.getInstance().gui.setScreen(new SellScreen(inventory));
     }
 }

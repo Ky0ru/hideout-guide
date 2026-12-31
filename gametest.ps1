@@ -1,5 +1,5 @@
 ﻿# Lance Minecraft 26.3 avec le mod dans build\run (dossier isolé) et joue le scénario de test.
-param([switch]$CompileOnly, [switch]$Teintes, [switch]$Recap, [switch]$Pilote, [switch]$Abri)
+param([switch]$CompileOnly, [switch]$Teintes, [switch]$Recap, [switch]$Pilote, [switch]$Abri, [switch]$Vente)
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
 $mc = "$env:APPDATA\.minecraft"
@@ -41,7 +41,7 @@ $extra = Get-ChildItem "$env:APPDATA\games.qore.launcher\instances\qore-optimize
     Where-Object { $_.Name -notmatch "^(meteor|voicechat|qore-games|hideout-guide|hg-pilote|hg-carte3d)" } | ForEach-Object { ";" + $_.FullName }
 if ($Pilote) { $extra = @($extra) + ";$PWD\build\hg-pilote-dev.jar" }
 if (Test-Path ..\carte-3d\build\hg-carte3d-dev.jar) { $extra = @($extra) + ";$((Resolve-Path ..\carte-3d\build\hg-carte3d-dev.jar).Path)" }
-$args2 = @("-Dhgtest.teintes=$Teintes", "-Dhgtest.recap=$Recap", "-Dhgtest.pilote=$Pilote", "-Dhgtest.abri=$Abri", '-Xmx3G', '--enable-native-access=ALL-UNNAMED', '--add-exports', 'java.base/jdk.internal.misc=ALL-UNNAMED', '-Dstdout.encoding=UTF-8', '-Dhideoutguide.donnees=http://127.0.0.1:9/', '-Dhideoutguide.serveur=http://127.0.0.1:8787/decouvertes',
+$args2 = @("-Dhgtest.teintes=$Teintes", "-Dhgtest.recap=$Recap", "-Dhgtest.pilote=$Pilote", "-Dhgtest.abri=$Abri", "-Dhgtest.vente=$Vente", '-Xmx3G', '--enable-native-access=ALL-UNNAMED', '--add-exports', 'java.base/jdk.internal.misc=ALL-UNNAMED', '-Dstdout.encoding=UTF-8', '-Dhideoutguide.donnees=http://127.0.0.1:9/', '-Dhideoutguide.serveur=http://127.0.0.1:8787/decouvertes',
   "-Dfabric.addMods=$((Get-Item build\hideout-guide-*.jar).FullName);$PWD\build\hgtest.jar$(-join $extra)", '-cp', $cp, 'net.fabricmc.loader.impl.launch.knot.KnotClient',
   '--username', 'Testeur', '--version', '26.3', '--gameDir', "$PWD\build\run", '--assetsDir', "$env:USERPROFILE\.lunarclient\shared\assets",
   '--assetIndex', '34', '--uuid', '00000000000000000000000000000000', '--accessToken', '0', '--width', '1280', '--height', '720')

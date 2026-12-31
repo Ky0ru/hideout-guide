@@ -14,7 +14,7 @@ public final class HudScreen extends Screen {
     private static final int SNAP = 5, GAP = 2;
     private static final Map<String, String[]> NAMES = Map.of(
             Hud.MAP, new String[]{"Minimap", "Minimap"}, Hud.BAG, new String[]{"Valeur du sac", "Bag value"}, Hud.QUEST, new String[]{"Items de quête", "Quest items"},
-            Hud.RADIO, new String[]{"Radio", "Radio"}, Hud.ALERTS, new String[]{"Alertes de santé", "Health alerts"}, Hud.NOTICES, new String[]{"Notifications", "Notifications"},
+            Hud.ALERTS, new String[]{"Alertes de santé", "Health alerts"}, Hud.NOTICES, new String[]{"Notifications", "Notifications"},
             Hud.SHELTER, new String[]{"Plan du bunker", "Bunker map"});
 
     private final Screen parent;

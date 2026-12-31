@@ -53,6 +53,6 @@ if ($failed) { throw "Tests en échec : $($failed -join ', ')" }
 Copy-Item src\main\resources\* build\classes -Recurse
 # Fabric Loader exigé : fixe, un changement de version du mod ne doit pas y toucher (sinon le jeu ne démarre pas).
 if ((Get-Content src\main\resources\fabric.mod.json -Raw | ConvertFrom-Json).depends.fabricloader -ne ">=0.19.0") { throw "Fabric Loader exigé modifié" }
-& "$jdk\jar.exe" --create --file build\hideout-guide-0.21.0.jar -C build\classes .
+& "$jdk\jar.exe" --create --file build\hideout-guide-0.22.0.jar -C build\classes .
 if ($LASTEXITCODE) { throw 'Échec de la création du jar' }
-Write-Output 'OK : build\hideout-guide-0.21.0.jar'
+Write-Output 'OK : build\hideout-guide-0.22.0.jar'

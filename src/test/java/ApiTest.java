@@ -118,7 +118,6 @@ public class ApiTest {
         check(t.drop().equals("Plume") && t.price() == 50 && t.perKg() == 5000 && t.full(), "sac plein : le moins rentable par case : " + t);
         check(Mobs.key("qore.bestiary.hideout_hostqore.bestiary.hideout_hostToiToi").equals("host") && Mobs.key("qore.bestiary.hideout_rager_sleeper · Corps").equals("rager") && Mobs.name("qore:fpv_host_face/jaw").equals("Host") && Mobs.name("qore:fpv_gun_bow/gun").isEmpty(), "nom du mob lu dans le titre du corps et quand il agrippe");
         check(Containers.dead("Corps de qore.bestiary.hideout_host").equals("qore.bestiary.hideout_host") && Containers.dead("Conteneur").isEmpty(), "corps reconnu à son onglet");
-        check(Exits.wait("Radio [Alisa] Rappelle dans 30 s. Marquer une sortie gratuite · 296 m") == 30 && Exits.wait("Radio Alisa 144.30 MHz Marquer une sortie gratuite · 296 m") == 0, "attente de la radio lue");
         check(Mobs.name("qore:mob_infected_rager_2/arm_l").equals("Rager") && Mobs.name("qore:mob_cult_cultist_censer/head").equals("Cultist (censer)") && Mobs.name("qore:alisa_npc/head").isEmpty(), "nom des créatures tiré de leur modèle");
         var l = new java.util.ArrayList<Shelter.Line>();
         for (String w : List.of("", "[hideout:item/sprites/hideout/soap@items]", "Éclairage", "[hideout:item/sprites/hideout/soap@items]", "Niveau 1", "0/2", "[light_bulb]", "1/1", "", "Donner les matériaux")) l.add(new Shelter.Line(9.9, 65.6, -17.5, w));
@@ -144,7 +143,6 @@ public class ApiTest {
         check(marks.size() == 3 && marks.stream().anyMatch(m -> m.name().equals("Éclairage") && m.detail().equals("Niveau 1 · 1/2") && !m.ready()) && marks.stream().anyMatch(m -> m.name().equals("Générateur") && m.ready()) && marks.stream().anyMatch(m -> m.name().equals("Raid")), "marqueurs du bunker et du hub : " + marks);
         check(Shelter.bundled().size() == 13 && Shelter.bundled().get(3).name().equals("Générateur"), "modules du bunker livrés : " + Shelter.bundled().size());
         check(fr.hideoutguide.KeepPanel.beside(312, 100, 100, 80, 300, 400, 90, 500, 200) == 188 && fr.hideoutguide.KeepPanel.beside(212, 100, 100, 80, 200, 400, 90, 500, 200) == 212 && fr.hideoutguide.KeepPanel.beside(112, 100, 300, 80, 100, 400, 90, 500, 200) == 4, "infobulle à côté du panneau, jamais dessus");
-        check(Exits.state(java.util.List.of("Léger", " ", "0:43", "\uDB85\uDDBC", "Radio d'extraction", "9")).equals("0:43") && Exits.state(java.util.List.of("Prêt", "Radio d'extraction")).equals("Prêt") && Exits.state(java.util.List.of("0:43")).isEmpty(), "attente de la radio lue dans la page TAB");
         check(fr.hideoutguide.LastRaid.seconds("Dernier raid Échec de l'extraction Le Quartier · 3:39 Ennemis éliminés 2") == 219 && fr.hideoutguide.LastRaid.seconds("Radio Alisa 144.30 MHz") == -1, "écran « Dernier raid » reconnu");
         var links = java.util.List.of(fr.hideoutguide.Links.parse("112 500 | Sortie gratuite | 2 240"), fr.hideoutguide.Links.parse("112 501 | Sortie gratuite | 4 241"), fr.hideoutguide.Links.parse("30 180 | Sortie gratuite | 268 509"));
         var from = fr.hideoutguide.Links.from(links, 113, 500);

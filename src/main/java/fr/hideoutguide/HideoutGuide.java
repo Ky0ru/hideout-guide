@@ -721,7 +721,9 @@ public final class HideoutGuide implements ClientModInitializer {
 
     /** Ajoute à la base les items d'un marchand ; renvoie true s'il y en a à vendre ou à acheter. */
     private static String shopName(Dialog dialog) {
-        return DialogCapture.texts(dialog).stream().map(GuideData::clean).filter(s -> GuideData.normalize(s).length() >= 4).findFirst().orElse("?");
+        String first = DialogCapture.texts(dialog).stream().map(GuideData::clean).filter(s -> GuideData.normalize(s).length() >= 4).findFirst().orElse(null);
+        // Le menu arrive parfois sans titre : le premier texte est alors un item, et le marchand est celui devant le joueur.
+        return first == null || isItemName(first) ? Shelter.trader() : first;
     }
 
     private static boolean learnItems(Dialog dialog, boolean asked) {
@@ -733,7 +735,7 @@ public final class HideoutGuide implements ClientModInitializer {
                 if (r == 2) fresh++;
                 if (r > 0) changed++;
                 ItemBase.Item i = base.get(f.id());
-                if (i != null && i.marchands.containsKey(shop)) offers++;
+                if (i != null && shop != null && i.marchands.containsKey(shop)) offers++;
             }
             if (changed > 0) base.save();
             if (offers > 0 && (asked || changed > 0)) {

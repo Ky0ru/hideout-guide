@@ -297,8 +297,7 @@ public final class GuideMap {
                 quest(g, mc.font, 5, y);
                 if (!Hud.placed(Hud.QUEST)) y += Hud.scaled(Hud.QUEST, 9 + RaidLog.height()) + 2;
             }
-            Exits.banner(g, mc.font, 5, y, size() + 12);
-            Vitals.hud(g, mc.font, 5, y + Exits.space(), size() + 12, false);
+            Vitals.hud(g, mc.font, 5, y, size() + 12, false);
             return;
         }
         String corner = atlas.corner();
@@ -318,8 +317,7 @@ public final class GuideMap {
         if (HideoutGuide.bagVisible() && !bag) bag(g, mc.font, 0, 0);
         if (!quest && RaidLog.height() > 0) quest(g, mc.font, 0, 0);
         Hud.panel(g, left - 6, top - 6, size() + 12, panel);
-        Exits.banner(g, mc.font, left - 6, low ? top - 8 - Hud.scaled(Hud.RADIO, Exits.banner()) : top - 4 + panel, size() + 12);
-        Vitals.hud(g, mc.font, left - 6, low ? top - 8 - Exits.space() : top - 4 + panel + Exits.space(), size() + 12, low);
+        Vitals.hud(g, mc.font, left - 6, low ? top - 8 : top - 4 + panel, size() + 12, low);
         if (bag) {
             int y = top + size() + 4 + line();
             Hud.inside = bagFont;

@@ -8,7 +8,7 @@ import java.util.Map;
 
 /** Place et style des éléments affichés en jeu. Sans réglage, ils s'empilent sous la minimap. */
 public final class Hud {
-    static final String MAP = "carte", BAG = "sac", QUEST = "quete", RADIO = "radio", ALERTS = "alertes", NOTICES = "notifications", SHELTER = "abri";
+    static final String MAP = "carte", BAG = "sac", QUEST = "quete", ALERTS = "alertes", NOTICES = "notifications", SHELTER = "abri";
     /** Écart gardé avec les bords de l'écran. */
     static final int EDGE = 5;
     /** Vrai pendant que l'éditeur dessine : les éléments absents montrent un exemple. */

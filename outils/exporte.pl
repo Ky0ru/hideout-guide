@@ -23,6 +23,8 @@ for my $f("base.json","chantiers.json"){my $old=$js->decode(get("$r/donnees/$f")
  # Un prix déjà livré que le nouveau relevé ne montre plus est gardé.
  if($f eq "base.json"){for my $i(keys %$new){my $a=($old->{$i}||{})->{marchands}||{};for my $t(keys %$a){my $b=$new->{$i}{marchands}{$t}||={};for my $p(keys %{$a->{$t}}){$b->{$p}=$a->{$t}{$p} unless defined $b->{$p}}}}}
  $old->{$_}=$f eq "base.json"?$new->{$_}:{%{$old->{$_}||{}},%{$new->{$_}}} for keys %$new;
+ # Un nom d'item pris pour un marchand : écarté.
+ if($f eq "base.json"){my %n=map{($_->{nom}=>1)}grep{defined $_->{nom}}values %$old;for my $o(values %$old){delete $o->{marchands}{$_} for grep{$n{$_}||$_ eq "?"}keys %{$o->{marchands}||{}}}}
  # Prix relevés sur une pile ou un objet usé : ramenés à un exemplaire neuf.
  if($f eq "base.json"){my $api=-e "$c/api.json"?$js->decode(get("$c/api.json"))->{vendeurs}:{};
   my $qui=sub{$_[0]=~/(Komendant|Zhanna|Tamara|Nina)/?$1:$_[0]=~/Kulibin|D.p.t/?"Kulibin":$_[0]=~/Infirmerie/?"Tamara":$_[0]};

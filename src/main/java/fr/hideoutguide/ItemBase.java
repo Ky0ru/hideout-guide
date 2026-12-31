@@ -127,6 +127,7 @@ public final class ItemBase {
 
     public void shared(Map<String, Item> items) {
         changed();
+        clean(items);
         shared = items;
     }
 
@@ -291,6 +292,7 @@ public final class ItemBase {
         try {
             Map<String, Item> m = GSON.fromJson(Files.readString(file), new TypeToken<TreeMap<String, Item>>() {}.getType());
             if (m != null) items = m;
+            clean(items);
             changed();
         } catch (JsonParseException e) {
             throw new IOException("base.json invalide : " + e.getMessage(), e);
@@ -301,6 +303,13 @@ public final class ItemBase {
         Path tmp = file.resolveSibling("base.json.tmp");
         Files.writeString(tmp, GSON.toJson(items));
         Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING);
+    }
+
+    /** Des relevés plus anciens ont pris le nom d'un item pour celui d'un marchand : ces prix sont écartés. */
+    static void clean(Map<String, Item> all) {
+        java.util.Set<String> names = new java.util.HashSet<>();
+        for (Item i : all.values()) if (i.nom != null) names.add(GuideData.normalize(i.nom));
+        for (Item i : all.values()) i.marchands.keySet().removeIf(t -> t.equals("?") || names.contains(GuideData.normalize(t)));
     }
 
     public int size() {

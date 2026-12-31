@@ -97,6 +97,16 @@ public class ShopTest {
         r.refreshed();
         sure(r.step(menu.apply(both, "Pile"), 1500, i -> 1) == null && r.over() && r.problem() == null && r.left().size() == 1, "laisse ce que le marchand ne reprend pas");
 
+        sure(fr.hideoutguide.SellScreen.arrow(0, 5, 0).equals("↑") && fr.hideoutguide.SellScreen.arrow(-5, 0, 0).equals("→") && fr.hideoutguide.SellScreen.arrow(0, -5, 0).equals("↓") && fr.hideoutguide.SellScreen.arrow(0, 5, 90).equals("←") && fr.hideoutguide.SellScreen.arrow(0, 5, 720).equals("↑"), "flèche vers le marchand");
+        try {
+            var file = java.nio.file.Files.createTempFile("base", ".json");
+            java.nio.file.Files.writeString(file, "{\"tape\":{\"nom\":\"Ruban adhésif\",\"stats\":{},\"marchands\":{\"Ruban adhésif\":{\"vente\":9},\"Dépôt\":{\"vente\":5}}}}");
+            var base = new fr.hideoutguide.ItemBase(file);
+            base.load();
+            sure(base.prices("tape", false).size() == 1 && base.sale("tape") == 5, "un item n'est jamais un marchand");
+        } catch (java.io.IOException e) {
+            throw new AssertionError(e);
+        }
         sure(fr.hideoutguide.Selling.kit(java.util.List.of("\uDB80\uDC4B KIT  ARME ", "Dégâts 30-45")) && !fr.hideoutguide.Selling.kit(java.util.List.of("FIR  CONSOMMABLE", "Kit de soin")), "badge KIT reconnu");
     }
 }
